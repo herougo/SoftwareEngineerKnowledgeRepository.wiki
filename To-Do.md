@@ -14,6 +14,10 @@
   - grokking the systems design interview
   - https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
 - Make and organize AWS notes
+- gather and answer job interview questions
+  - python backend
+  - C# backend
+  - ASP .Net
 
 ### Questions
 
