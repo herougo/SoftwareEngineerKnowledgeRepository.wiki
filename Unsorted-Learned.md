@@ -16,3 +16,7 @@ def foo(f):
 async def boo(*args, **kwargs):
     pass
 ```
+
+- Quart: https://medium.com/snaptravel/how-we-optimized-service-performance-using-the-python-quart-asgi-framework-and-reduced-costs-by-1362dc365a0
+
+  - Personal notes: CPU context switching: CPU saves the thread state and does something else.
