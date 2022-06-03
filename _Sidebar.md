@@ -1,5 +1,5 @@
-- [To Do](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/To-Do): 
-- [Learned](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Learned): 
+- [To Do](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/To-Do)
+- [Learned](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Learned)
   - [Systems Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design)
   - [AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AWS)
   - [Stress/Load Testing](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Stress-Load-Testing)
