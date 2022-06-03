@@ -1,0 +1,9 @@
+- [To Do](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/To-Do): 
+- [Learned](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Learned): 
+  - [Systems Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design)
+  - [AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AWS)
+  - [Stress/Load Testing](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Stress-Load-Testing)
+  - [Automation Details](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Automation-Details)
+  - [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
+  - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
+- [Job Interview Questions and Answers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Interview-Questions-and-Answers)
