@@ -1,0 +1,13 @@
+### Topics
+
+Main Goals
+
+- [Systems Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design)
+- [AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AWS)
+- [Stress/Load Testing](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Stress-Load-Testing)
+- [Automation Details](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Automation-Details)
+- [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
+
+Other
+
+- [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
