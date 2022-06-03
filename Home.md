@@ -1,0 +1,7 @@
+Welcome to the SoftwareEngineerKnowledgeRepository wiki!
+
+Core pages:
+
+- [To Do](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/To-Do): Check this out for a list of generic goals as well as specific tasks I'm working on.
+- [Learned](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Learned): Here is the documentation of the things I have learned.
+- [Job Interview Questions and Answers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Interview-Questions-and-Answers): self-explanatory
