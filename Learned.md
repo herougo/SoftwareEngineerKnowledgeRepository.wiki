@@ -1,6 +1,4 @@
-### Topics
-
-Main Goals
+### Main Goals
 
 - [Systems Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design)
 - [AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AWS)
@@ -8,6 +6,6 @@ Main Goals
 - [Automation Details](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Automation-Details)
 - [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
 
-Other
+### Other Topics
 
 - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
