@@ -20,3 +20,8 @@ async def boo(*args, **kwargs):
 - Quart: https://medium.com/snaptravel/how-we-optimized-service-performance-using-the-python-quart-asgi-framework-and-reduced-costs-by-1362dc365a0
 
   - Personal notes: CPU context switching: CPU saves the thread state and does something else.
+
+### Job Hunting
+
+- aspects of a good portfolio project (https://www.youtube.com/watch?v=oC483DTjRXU)
+  - design pattern, clean UI, CRUD functionality, authentication and authorization, database, solve a business problem
