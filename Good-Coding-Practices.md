@@ -1,0 +1,68 @@
+# Example PR comments
+
+- basic
+  - magic variables
+  - unecessary computation (ie unzip dict and back)
+  - changing a function and forgetting to update other places that use it
+  - hacky solution (the tests pass, but it does not address the real feature)
+- hard to read
+  - missing comments
+  - overly pythonic
+  - PR usually cap length at 50-200 (otherwise split into separate PRs)
+  - long variable names instead of a comment
+  - when reading a test case, you should be able to understand it wuthout going to helper functions
+    - possibly bad: assertEqual in helper function
+  - pretty print json in snapshot for easier readability
+- code style
+  - not use snapshot for small arrays (easier review and prevents the snapshot files getting clogged)
+- specific
+  - modifying protos is wrong
+
+# Clean Code Guidelines
+
+Clem 1 (https://www.youtube.com/watch?v=HcijbAI4eB0)
+- name class variables which leaves little ambiguity for the type (e.g. expired to is_expired or expiry_date_string)
+- break complicated conditions into human-readable steps ([example](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices-Clem-1-2-example))
+- avoid negative boolean names (e.g. is_not_blocked)
+
+Clem 2 (https://www.youtube.com/watch?v=OHQoytCkQUY)
+- prefer if then continue instead of indenting an else block
+- consistency (e.g. naming variables button vs btn)
+- add comments for logic that may not make sense at first glance (e.g. weight JS tricks to get desired behaviour)
+
+Nick Chapsas guidelines (C#) (https://www.youtube.com/watch?v=gyrSiY4SHxI)
+
+3. treating primitive obsession with ValueObjects (C#)
+
+  - e.g. Temperature should not be a double, it should be a ValueObject which throws an exception if it is below absolute zero
+  - ValueObject comparison uses values and not the references
+
+4. Consider replacing dictionaries with custom classes built specifically for that purpose
+5. One dot per line ([example](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices-Nick-5-example))
+
+  - easier debugging
+
+6. Don't abbreviate
+
+  - bad: com class variable (should be class_per_mille)
+  - redundant: UserService.addUser()
+
+7. keep entities small: be wary of class files with more than 250 lines.
+
+# Rejected
+
+Nick Chapsas guidelines (C#)
+
+1. At most 1 level of indentation (e.g. 1 if block, but no nested if blocks)
+2. Don't use else ??
+7. keep entities small
+  - what people say
+    - keep classes under 100-150 lines
+    - keep folders at at most 10 files
+    - keep functions/methods under 10 lines
+    - keep classes under 5 methods
+  - his opinion (not rejected)
+    - do what you want as long as you don't violate single responsibility rule
+    - be wary of class files being > lines
+8. no classes with more than 2 instance variables
+9. No getters/setters/properties
