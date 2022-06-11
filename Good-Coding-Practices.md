@@ -34,18 +34,18 @@ Nick Chapsas guidelines (C#) (https://www.youtube.com/watch?v=gyrSiY4SHxI)
 
 3. treating primitive obsession with ValueObjects (C#)
 
-  - e.g. Temperature should not be a double, it should be a ValueObject which throws an exception if it is below absolute zero
-  - ValueObject comparison uses values and not the references
+   - e.g. Temperature should not be a double, it should be a ValueObject which throws an exception if it is below absolute zero
+   - ValueObject comparison uses values and not the references
 
 4. Consider replacing dictionaries with custom classes built specifically for that purpose
 5. One dot per line ([example](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices-Nick-5-example))
 
-  - easier debugging
+   - easier debugging
 
 6. Don't abbreviate
 
-  - bad: com class variable (should be class_per_mille)
-  - redundant: UserService.addUser()
+   - bad: com class variable (should be class_per_mille)
+   - redundant: UserService.addUser()
 
 7. keep entities small: be wary of class files with more than 250 lines.
 
@@ -56,13 +56,13 @@ Nick Chapsas guidelines (C#)
 1. At most 1 level of indentation (e.g. 1 if block, but no nested if blocks)
 2. Don't use else ??
 7. keep entities small
-  - what people say
-    - keep classes under 100-150 lines
-    - keep folders at at most 10 files
-    - keep functions/methods under 10 lines
-    - keep classes under 5 methods
-  - his opinion (not rejected)
-    - do what you want as long as you don't violate single responsibility rule
-    - be wary of class files being > lines
+   - what people say
+     - keep classes under 100-150 lines
+     - keep folders at at most 10 files
+     - keep functions/methods under 10 lines
+     - keep classes under 5 methods
+   - his opinion (not rejected)
+     - do what you want as long as you don't violate single responsibility rule
+     - be wary of class files being > lines
 8. no classes with more than 2 instance variables
 9. No getters/setters/properties
