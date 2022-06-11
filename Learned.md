@@ -8,5 +8,6 @@
 
 ### Other Topics
 
+- [Good Coding Practices](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices)
 - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
 - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
