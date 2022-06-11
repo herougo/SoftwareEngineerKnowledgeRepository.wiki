@@ -20,6 +20,12 @@
 
 # Clean Code Guidelines
 
+Web Dev Simplified (https://www.youtube.com/watch?v=5B587bQ-TNg)
+
+- JavaScript: avoid nested callbacks and use promise and wait
+- look for repeated code and generalize
+- example: separate save_user and validate_user into separate functions
+
 Clem 1 (https://www.youtube.com/watch?v=HcijbAI4eB0)
 - name class variables which leaves little ambiguity for the type (e.g. expired to is_expired or expiry_date_string)
 - break complicated conditions into human-readable steps ([example](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices-Clem-1-2-example))
