@@ -4,6 +4,8 @@ Sources:
 
 - https://www.c-sharpcorner.com/UploadFile/damubetha/solid-principles-in-C-Sharp/
 - https://www.brainstobytes.com/the-single-responsibility-principle/
+- https://www.brainstobytes.com/the-liskov-substitution-principle/
+- https://www.section.io/engineering-education/introduction-to-solid-principle/#:~:text=Benefits%20of%20SOLID%20principle&text=The%20SOLID%20Principle%20ensures%20easy,the%20risks%20of%20unintended%20inheritance.
 
 ## Single-Responsibility Principle
 
@@ -80,7 +82,7 @@ public class UserService
 
 Benefits of this principle:
 
-- 
+- Classes, software components and microservices that have only one responsibility are much easier to explain, understand and implement than the ones that provide a solution for everything.
 
 Ways to apply this principle:
 
@@ -247,6 +249,39 @@ public class SqlFileManager
    }  
 }
 ```
+### Example 2 - [link](https://www.brainstobytes.com/the-liskov-substitution-principle/)
+
+```python
+class Rectangle:
+    width = None
+    height = None
+    def set_width(self, width):
+        self.width = width
+    def set_height(self, height):
+        self.height = height
+    def get_area(self):
+        return self.height * self.width
+
+class Square(Rectangle):
+    def set_width(self, width):
+        self.set_side(width)
+    def set_height(self, height):
+        self.set_side(height)
+    def set_side(self, side_length):
+        self.width = side_length
+        self.height = side_length
+        
+rectangle = Square()
+rectangle.set_height(5)
+rectangle.set_width(4)
+assert rectangle.get_area == 20, "Area calculation is off"
+```
+Problems with this code:
+
+- We used rectangle in a way it was intended to be used, but by implementing Square, Square does not follow the principle
+
+Proposed code: not provided in the link ?????
+
 Benefits of this principle:
 
 - 
@@ -343,3 +378,150 @@ Benefits of this principle:
 Ways to apply this principle:
 
 - split up interfaces
+
+## Dependency Inversion Principle
+
+This means:
+
+- High-level modules/classes should not depend on low-level modules/classes. Both should depend upon abstractions. Secondly, abstractions should not depend upon details. Details should depend upon abstractions.
+
+Example 1 - [link](https://www.c-sharpcorner.com/UploadFile/damubetha/solid-principles-in-C-Sharp/)
+
+```C#
+public class DbLogger  
+{  
+   public void LogMessage(string aMessage)  
+   {  
+      //Code to write message in database.  
+   }  
+}  
+public class FileLogger  
+{  
+   public void LogMessage(string aStackTrace)  
+   {  
+      //code to log stack trace into a file.  
+   }  
+}  
+public class ExceptionLogger  
+{  
+   public void LogIntoFile(Exception aException)  
+   {  
+      FileLogger objFileLogger = new FileLogger();  
+      objFileLogger.LogMessage(GetUserReadableMessage(aException));  
+   }  
+   public void LogIntoDataBase(Exception aException)  
+   {  
+      DbLogger objDbLogger = new DbLogger();  
+      objDbLogger.LogMessage(GetUserReadableMessage(aException));  
+   }  
+   private string GetUserReadableMessage(Exception ex)  
+   {  
+      string strMessage = string.Empty;  
+      //code to convert Exception's stack trace and message to user readable format.  
+      ....  
+      return strMessage;  
+   }  
+}  
+public class DataExporter  
+{  
+   public void ExportDataFromFile()  
+   {  
+      try {  
+         //code to export data from files to database.  
+      }  
+      catch(IOException ex)  
+      {  
+         new ExceptionLogger().LogIntoDataBase(ex);  
+      }  
+      catch(Exception ex)  
+      {  
+         new ExceptionLogger().LogIntoFile(ex);  
+      }  
+   }  
+}
+```
+Problem with this code:
+
+- Essentially, ExceptionLogger has N methods for logging (where N is the number of ways it can log), which depend on N classes. Instead, we can depend on a single interface, and provide that instance of the interface to the Logger in the constructor.
+  - In other words, instead of depending on N concrete classes, we can depend on 1 interface.
+
+Proposed code:
+
+```C#
+public interface ILogger  
+{  
+   void LogMessage(string aString);  
+}
+public class DbLogger: ILogger  
+{  
+   public void LogMessage(string aMessage)  
+   {  
+      //Code to write message in database.  
+   }  
+}  
+public class FileLogger: ILogger  
+{  
+   public void LogMessage(string aStackTrace)  
+   {  
+      //code to log stack trace into a file.  
+   }  
+}
+public class ExceptionLogger  
+{  
+   private ILogger _logger;  
+   public ExceptionLogger(ILogger aLogger)  
+   {  
+      this._logger = aLogger;  
+   }  
+   public void LogException(Exception aException)  
+   {  
+      string strMessage = GetUserReadableMessage(aException);  
+      this._logger.LogMessage(strMessage);  
+   }  
+   private string GetUserReadableMessage(Exception aException)  
+   {  
+      string strMessage = string.Empty;  
+      //code to convert Exception's stack trace and message to user readable format.  
+      ....  
+      ....  
+      return strMessage;  
+   }  
+}  
+public class DataExporter  
+{  
+   public void ExportDataFromFile()  
+   {  
+      ExceptionLogger _exceptionLogger;  
+      try {  
+         //code to export data from files to database.  
+      }  
+      catch(IOException ex)  
+      {  
+         _exceptionLogger = new ExceptionLogger(new DbLogger());  
+         _exceptionLogger.LogException(ex);  
+      }  
+      catch(Exception ex)  
+      {  
+         _exceptionLogger = new ExceptionLogger(new FileLogger());  
+         _exceptionLogger.LogException(ex);  
+      }  
+   }  
+}
+```
+Benefits of this principle:
+
+- 
+
+Ways to apply this principle:
+
+- Generalize a group of methods into an interface (like example 1).
+
+## Concluding Remarks
+
+Benefits of these principles ([link](https://www.section.io/engineering-education/introduction-to-solid-principle/#:~:text=Benefits%20of%20SOLID%20principle&text=The%20SOLID%20Principle%20ensures%20easy,the%20risks%20of%20unintended%20inheritance.)):
+
+- Accessibility: ensures easy access and control to object entities
+- Ease of refactoring
+- Easier Extensibility
+- Readability
+- Debugging
