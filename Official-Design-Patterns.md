@@ -13,7 +13,8 @@ source (great explanations): [https://refactoring.guru/design-patterns/](https:/
 - Adapter - e.g. XML to JSON (making a square fit into a round hole)
 - Bridge (abstraction and implementation; remote abstraction vs device implementation)
 - Decorator
-- Facade/Wrapper - used when a simpler interface is desired
+- Facade - simplifies the interface by wrapping around multiple modules (e.g. VideoConverter makes use of MPEG4CompressionCodec, AudioMixer, etc)
+- Wrapper - makes an existing interface usable (e.g. Youtube API wrapper)
 - Flyweight - store large, immutable data in has a (e.g. sprites)
 - Proxy - (see diagram), owns a service; after the proxy finishes its processing (e.g., lazy initialization, logging, access control, caching, etc.), it passes the request to the service object.
 
