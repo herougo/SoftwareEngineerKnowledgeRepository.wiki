@@ -51,6 +51,11 @@ Nick Chapsas guidelines (C#) (https://www.youtube.com/watch?v=gyrSiY4SHxI)
 
 # Rejected
 
+Nick Chapsas
+
+- don't throw exceptions, return a result instead (https://www.youtube.com/watch?v=a1ye9eGTB98)
+  - Youtube comment quote: "I've tried this approach in a production system. The code rapidly becomes unwieldy because you have to check the result at every exit and if the return type of the calling method is different you have to transform that result as well. The deeper the call stack, the more overhead / boiler plate / noise you add to the code purely to avoid throwing an exception. I don't think the maintenance overhead is worth the trade-off unless you desperately need the  performance. I went with throwing useful exceptions and mapping them to problem details in middleware. It was easy to understand and follow and even easier to use and maintain the surrounding code in the call stack."
+
 Nick Chapsas guidelines (C#)
 
 1. At most 1 level of indentation (e.g. 1 if block, but no nested if blocks)
