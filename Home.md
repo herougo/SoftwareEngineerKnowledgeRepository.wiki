@@ -1,5 +1,10 @@
 Welcome to the SoftwareEngineerKnowledgeRepository wiki!
 
+Goals with this wiki:
+
+- always provide sources
+- make sure that the notes (and the sources if necessary) are sufficient to recall a concept
+
 Core pages:
 
 - [To Do](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/To-Do): Check this out for a list of generic goals as well as specific tasks I'm working on.
