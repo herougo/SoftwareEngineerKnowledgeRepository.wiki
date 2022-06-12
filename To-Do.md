@@ -17,6 +17,9 @@
   - https://github.com/binhnguyennus/awesome-scalability
 - https://github.com/arialdomartini/Back-End-Developer-Interview-Questions
 - Make and organize AWS notes
+- C#
+  - https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap
+  - https://github.com/Elfocrash/clean-minimal-api
 - gather and answer job interview questions
   - python backend
   - C# backend
