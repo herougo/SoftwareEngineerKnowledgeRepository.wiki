@@ -153,6 +153,7 @@ Benefits of this principle:
 Ways to apply this principle:
 
 - As seen above, take a calculation class and turn it into a method for each input class to implement.
+- Look for switch statements, or long if-elif statements (e.g. https://www.youtube.com/watch?v=-ptMtJAdj40).
 
 ## Liskov Substitution Principle
 
