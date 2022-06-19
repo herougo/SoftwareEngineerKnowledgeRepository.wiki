@@ -74,6 +74,7 @@ Networking metrics
 - **Throughput**: actual amount of data transferred / time
 - **Latency** how long it takes to go from one end to the other
 
+## Various Sources
 
 ### Consistent Hashing
 
@@ -95,3 +96,39 @@ Note: in the case of collisions (e.g. hash function 3 Modulo M for server 1 matc
 
 Source:
 - https://github.com/donnemartin/system-design-primer
+
+### System design topics: start here
+
+Sources:
+
+- (optional) https://www.youtube.com/watch?v=-W9F__D3oY4
+- (optional) http://www.lecloud.net/tagged/scalability/chrono
+
+Harvard Lecture video
+
+- **Web host**: ???
+- **VPS**: ???
+- (mentions vertical and horizontal scaling)
+- 1 method of load balancing: round robin
+  - whenever a new request comes in, assign it to machine i, which gets incremented modulo N for each request
+    - N is the number of servers
+  - problems:
+    - 1 server may experience heavy load (why?)
+    - DNS caching doesn't work if we're constantly re-assigning the machine
+    - since we change machines frequently, session data is not kept (e.g. logging in, adding products to cart)
+- RAID adds redundancy to disk storage
+- suppose we store the server in cookies to make sure we maintain a session with the server
+  - problem: security since you're revealing internal information
+  - solution: store a random number in the cookie and have the load balancer look up the machine from that random number
+- Master-slave concept for MySQL data replication
+  - Have a master and multiple slaves with the same data on all of them
+  - Writes get sent to the master, which sends them to the slaves
+  - Reads get load balanced to the slaves
+  - Helps with read-heavy applications
+  - problem: single point of failure (master)
+    - solution: multiple masters (e.g. 2) with a load balancer on top
+- Partitioning load balancers
+  - It's a good idea to have multiple load balancers in case of failure
+  - Suppose you are running Facebook
+    - You can partition load balancers (choose which load balancer you go to) based on Facebook name
+- (end of the lecture has a good walkthrough of the thought process behind creating a system design for a web service)
