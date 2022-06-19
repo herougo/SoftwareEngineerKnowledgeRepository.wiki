@@ -28,19 +28,19 @@
 ### JIRA-like Tasks
 
 - (22h) https://github.com/donnemartin/system-design-primer
-  - (2h) System design start here
-  - (2h) Performance to Availability vs consistency
-  - (2h) Consistency Patterns to Domain name system
-  - (2h) Content Delivery Network to Load Balancer
-  - (2h) Reverse Proxy (web server) to application layer
-  - (2h) DB: relational
-  - (2h) DB: NoSQL
-  - (2h) cache
-  - (2h) asynchronism
-  - (2h) communication
-  - (2h) security
+  - [x] (2h) System design start here
+  - [ ] (2h) Performance to Availability vs consistency
+  - [ ] (2h) Consistency Patterns to Domain name system
+  - [ ] (2h) Content Delivery Network to Load Balancer
+  - [ ] (2h) Reverse Proxy (web server) to application layer
+  - [ ] (2h) DB: relational
+  - [ ] (2h) DB: NoSQL
+  - [ ] (2h) cache
+  - [ ] (2h) asynchronism
+  - [ ] (2h) communication
+  - [ ] (2h) security
 - (23h) https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
-  - (1h) README
-  - (2h) x11 question attempt and answer review
+  - [ ] (1h) README
+  - [ ] (2h) x11 question attempt and answer review
 
 ### Questions
