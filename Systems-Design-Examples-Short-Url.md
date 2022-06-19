@@ -31,6 +31,7 @@ Approach
     - Problem: How do you shuffle 68B keys?
       - Personal Idea 1 ("merge-shuffle"): recursively randomly assign the key a bucket to shuffle later. More concertely, do the following.
 ```python
+# f(n) = O(n) + b * f(n/b) -> O(nlog(n))
 def merge_shuffle(keys, b):
     if len(keys) < b:
        return shuffle(keys)
