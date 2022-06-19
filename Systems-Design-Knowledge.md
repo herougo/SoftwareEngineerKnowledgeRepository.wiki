@@ -132,3 +132,23 @@ Harvard Lecture video
   - Suppose you are running Facebook
     - You can partition load balancers (choose which load balancer you go to) based on Facebook name
 - (end of the lecture has a good walkthrough of the thought process behind creating a system design for a web service)
+
+Articles
+
+- Clones
+  - First golden rule for scalability: every server contains exactly the same codebase and does not store any user-related data, like sessions or profile pictures, on local disc or memory.
+  - Sessions need to be stored in a centralized data store which is accessible to all your application servers.
+- Databases
+  - (no new info?)
+- Caching
+  - 2 types of caching
+    - by SQL query (hard to maintain accuracy of data in the cache)
+    - by object (easy to maintain accuracy)
+  - example objects to cache
+    - user sessions (never use the DB)
+    - fully rendered blog articles
+    - user-friend relationships
+- Asynchronism
+  - paradigms it can be done
+    - 1) Cronjob pre-rendered content for fast responses
+    - 2) Send message to user once a job is done (e.g. new FB message)
