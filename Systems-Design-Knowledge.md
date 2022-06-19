@@ -1,7 +1,79 @@
-(WIP)
+## Cracking the Coding Interview 6th edition
 
-- load balancer
-- sharding
+Source: Google it!
+
+Key points:
+
+- communicate
+- broad first
+- assumptions
+- estimate when necessary
+- dream (i.e. one massive machine) first, then get real later
+
+Procedure (SAWKR)
+
+1. scope (features)
+2. assumptions (e.g. <= 1M user requests / day)
+3. Whiteboard diagram
+4. Key issues (e.g. spiking of URL use)
+5. Redesign
+
+Possible questions
+
+- responsiveness (of data updates)
+- is the data source growing?
+- is a particular query repeated over time (vs generic solution)?
+
+Main Questions (UDIRU)
+
+1. Use cases?
+2. How much data must it handle?
+3. What are the inputs and outputs?
+4. Requests/s expectations
+5. Who are the users? Who will use it?
+
+Considerations
+
+- failures
+- availability/reliability
+- read-heavy vs write-heavy
+- security
+- queuing
+
+Scaling
+
+- vertical (i.e. better hardware)
+- horizontal (i.e. more machines)
+
+**load balancer**: Suppose we have multiple machines for receiving requests. How do we assign an incoming request to a machine in a way that balances the load among machines? That is what a load balancer is for.
+
+Database Denormalization and NoSQL
+- Joins can get slow as the system grows bigger. One solution is denormalization.
+- **Denormalization**: adding redundant info in your table to avoid the need for doing a join.
+- NoSQL has no joins and is designed to scale better.
+
+Database partitioning (Sharding)
+- **Sharding**: splitting the data across multiple machines while making sure you have a way of determining which piece of data is on which machine.
+- Types of sharding:
+  - **Vertical**: partitioning by feature (e.g. one machine for messages, another for profiles, etc).
+    - con: what if the tables get very large (need a new partitioning scheme)
+  - **Key-Based or Hash-Based**: based on an ID or something (e.g. hash value of ID modulo N)
+    - con: (problem mentioned in consistent hash section)
+  - **Directory-Based**: Maintain a lookup table to find the data.
+    - cons:
+      - single point of failure
+      - constantly accessing this table impacts performance
+
+Other
+- Caching is good for performance
+- Asynchronous processes and queues
+
+Networking metrics
+
+- **Bandwidth**: max amount of data transferred / time
+- **Throughput**: actual amount of data transferred / time
+- **Latency** how long it takes to go from one end to the other
+
 
 ### Consistent Hashing
 
@@ -18,3 +90,8 @@ Suppose you are implementing a short URL service and you need a way to lookup an
 **Solution (Consistent Hashing)**: Use k (k known as the weight) hashing functions, which are used on the keys of each server. We have kN entries on our circular array. Note that when we add or remove a server, we only need to remap a small portion of the key-value pairs and the rest remain unchanged. Furthermore, with more hashing functions, it is expected that the load is more balanced.
 
 Note: in the case of collisions (e.g. hash function 3 Modulo M for server 1 matches hash function 4 modulo M for server 2), we can instead map hashes to an angle  floats on a circle and use a BST to organize them. We can query the BST to find the "next clockwise server".
+
+## Following the System Design Primer
+
+Source:
+- https://github.com/donnemartin/system-design-primer
