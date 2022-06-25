@@ -29,6 +29,29 @@ class A:
 assert A().b == 'hello'
 ```
 
+- SQLAlchemy
+  - there are 2 options for having your code interact with databases:
+    - Gateway classes which act as the interface code and SQL queries (results in lots of code)
+    - Object-Relational Mapping (ORM) use an OO paradigm for DB data manipulation (e.g. SQLAlchemy)
+  - this works
+
+```python
+class Parent(Base):  # Booking
+    __tablename__ = "parent"
+    id = Column(Integer, primary_key=True)
+    child_id = Column(Integer, ForeignKey("child.id"), nullable=True)
+
+class Child(Base):  # BookingPatchEvent
+    __tablename__ = "child"
+    id = Column(Integer, primary_key=True)
+    parent_id = Column(Integer, ForeignKey("parent.id"))
+    parent = relationship(Parent, uselist=False, foreign_keys=[parent_id])
+```
+
+  - questions:
+    - When you define a relationship, what happens behind the scenes when you access that attribute?
+    - What if you overwrite the attribute with something else?
+
 ## Job Hunting
 
 - aspects of a good portfolio project (https://www.youtube.com/watch?v=oC483DTjRXU)
