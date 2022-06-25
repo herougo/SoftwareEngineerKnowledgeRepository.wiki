@@ -21,6 +21,14 @@ async def boo(*args, **kwargs):
 
   - Personal notes: CPU context switching: CPU saves the thread state and does something else.
 
+- this works
+```python
+class A:
+    a = 'hello'
+    b = a
+assert A().b == 'hello'
+```
+
 ## Job Hunting
 
 - aspects of a good portfolio project (https://www.youtube.com/watch?v=oC483DTjRXU)
