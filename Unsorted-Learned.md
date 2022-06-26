@@ -31,7 +31,7 @@ class A:
 assert A().b == 'hello'
 ```
 
-# Python - SQLAlchemy
+## Python - SQLAlchemy
 
 - there are 2 options for having your code interact with databases:
   - Gateway classes which act as the interface code and SQL queries (results in lots of code)
