@@ -152,3 +152,41 @@ Articles
   - paradigms it can be done
     - 1) Cronjob pre-rendered content for fast responses
     - 2) Send message to user once a job is done (e.g. new FB message)
+
+### Latency vs throughput
+
+Source: (optional) https://community.cadence.com/cadence_blogs_8/b/sd/archive/2010/09/13/understanding-latency-vs-throughput
+
+- **Latency** is the time to perform some action or to produce some result.
+- **Throughput** is the number of such actions or results per unit of time.
+- Generally, you should aim for maximal throughput with acceptable latency.
+
+### Availability vs Consistency
+
+Sources
+
+- (optional) http://robertgreiner.com/2014/08/cap-theorem-revisited/
+- (optional?) https://github.com/henryr/cap-faq
+
+- **Network partition** - When a network failure divides the network into 2 groups with no way of communicating between the 2 groups.
+
+The CAP Theorem states that in a distributed computer system, you can only support two of the following guarantees:
+
+- **Consistency** - Every read receives the most recent write or an error (i.e. timeout error)
+- **Availability** - Every request receives a response, without guarantee that it contains the most recent version of the information
+- **Partition Tolerance** - The system continues to operate despite arbitrary partitioning due to network failures
+
+Networks aren't reliable, so you'll need to support partition tolerance. You'll need to make a software tradeoff between consistency and availability.
+
+When to use consistency:
+
+- when atomic reads and writes are needed
+
+When to use availability
+
+- business needs allow for eventual consistency
+- system needs to keep working despite external errors
+
+**Atomic**, or **linearizable**, **consistency** is a guarantee about what values it's ok to return when a client performs get() operations. The idea is that the register appears to all clients as though it ran on just one machine, and responded to operations in the order they arrive.
+
+An **asynchronous network** is one in which there is no bound on how long messages may take to be delivered by the network or processed by a machine. The important consequence of this property is that there's no way to distinguish between a machine that has failed, and one whose messages are getting delayed.
