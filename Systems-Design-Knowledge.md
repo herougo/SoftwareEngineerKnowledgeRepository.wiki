@@ -168,7 +168,7 @@ Sources
 - (optional) http://robertgreiner.com/2014/08/cap-theorem-revisited/
 - (optional?) https://github.com/henryr/cap-faq
 
-- **Network partition** - When a network failure divides the network into 2 groups with no way of communicating between the 2 groups.
+**Network partition** - When a network failure divides the network into 2 groups with no way of communicating between the 2 groups.
 
 The CAP Theorem states that in a distributed computer system, you can only support two of the following guarantees:
 
