@@ -68,10 +68,11 @@ MyClass = type('MyClass', (BaseClass,), {'attr1': 0, 'method1': my_method})
 - this ...
 ```python
 class Meta(type):
-    def __new__(self, class_name, bases, attrs):
+    def __new__(cls, class_name, bases, attrs):
         # called when the class itself is created (not instances of the class)
         print(attrs)
-        return type(class_name, bases, attrs)
+        result = super().__new__(cls, class_name, bases, attrs)
+        return result
 
 class Dog(metaclass=Meta):
     x = 5
