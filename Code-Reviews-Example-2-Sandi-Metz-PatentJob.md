@@ -2,7 +2,7 @@ Sandi Metz video with timestamp: https://youtu.be/v-2yFMzxqwU?t=1007
 
 Mentioned in "OOP is Embarassing": https://www.youtube.com/watch?v=IRTfhkiAqPw
 
-# Original Code (Adapted to Python)
+## Original Code (Adapted to Python)
 
 ```python
 class PatentJob:
