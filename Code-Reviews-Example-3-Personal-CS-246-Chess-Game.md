@@ -326,6 +326,7 @@ void Controller::notify(int row, int column, char square, char colour) {
 Criticisms
 
 - some of the functions are way too long (e.g. play)
+- gaming seems to be useless
 
 ## Refactored Code
 
@@ -438,7 +439,7 @@ bool Controller::handlePlayCommand(string cmd) {
 }
 
 bool Controller::handlePlayGameCommand() {
-  gaming = true;
+  // REMOVED: gaming = true;
   string black;
   string white;
   cin >> white;
