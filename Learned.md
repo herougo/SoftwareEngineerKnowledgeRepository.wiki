@@ -9,5 +9,6 @@
 ### Other Topics
 
 - [Good Coding Practices](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices)
+- [Code Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews)
 - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
 - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
