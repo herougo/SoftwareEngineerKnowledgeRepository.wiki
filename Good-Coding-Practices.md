@@ -45,7 +45,7 @@ Nick Chapsas guidelines (C#) (https://www.youtube.com/watch?v=gyrSiY4SHxI)
 5. One dot per line ([example](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices-Nick-5-example))
    - easier debugging
 6. Don't abbreviate
-   - bad: com class variable (should be class_per_mille)
+   - bad: cpm class variable (should be class_per_mille)
    - redundant: UserService.addUser()
 7. keep entities small: be wary of class files with more than 250 lines.
 
