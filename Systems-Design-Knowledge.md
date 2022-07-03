@@ -150,7 +150,7 @@ Articles
     - user-friend relationships
 - Asynchronism
   - paradigms it can be done
-    - 1) Cronjob pre-rendered content for fast responses
+    - 1) Cronjob pre-rendered, static content for fast responses (e.g. blog pages)
     - 2) Send message to user once a job is done (e.g. new FB message)
 
 ### Latency vs throughput
