@@ -190,3 +190,31 @@ When to use availability
 **Atomic**, or **linearizable**, **consistency** is a guarantee about what values it's ok to return when a client performs get() operations. The idea is that the register appears to all clients as though it ran on just one machine, and responded to operations in the order they arrive.
 
 An **asynchronous network** is one in which there is no bound on how long messages may take to be delivered by the network or processed by a machine. The important consequence of this property is that there's no way to distinguish between a machine that has failed, and one whose messages are getting delayed.
+
+Why is the CAP Theorem true? The basic idea is that if a client writes to one side of a partition, any reads that go to the other side of that partition can't possibly know about the most recent write. Now you're faced with a choice: do you respond to the reads with potentially stale information, or do you wait (potentially forever) to hear from the other side of the partition and compromise availability?
+
+
+### Consistency Patterns
+
+Further reading/watching
+
+- (skipped) https://www.youtube.com/watch?v=srOgpXECblk
+
+We have a trade-off between consistency and availability, which doesn't necessarily mean a binary choice.
+
+**Weak Consistency**
+
+- Definition: After a write, reads may or may not see it. A best effort approach is taken.
+- Examples: video chat, real-time multiplayer games
+
+**Eventual Consistency**
+
+- Definition: After a write, reads will eventually see it (typically within milliseconds). Data is replicated asynchronously.
+- Examples: email, DNS
+- Works well in highly available systems
+
+**Strong Consistency**
+
+- After a write, reads will see it. Data is replicated synchronously.
+- Examples: file systeems, RDBMSes
+- Works well in systems that need transactions
