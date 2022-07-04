@@ -1,6 +1,10 @@
 ## C#
 
 - C# extension methods all you to add functions like i.GreaterThan(0);
+- Keyboard shortcuts
+  - extract method - highlight and Ctrl+R Ctrl+M (refactor method)
+  - property - type "prop" then hit tab twice
+    - also works for "ctor" and "dtor"
 
 ## Python - Asyncio
 
@@ -231,6 +235,16 @@ Examples:
 
 ### Anti-Pattern
 
+- source: https://stackoverflow.com/questions/980601/what-is-an-anti-pattern
+
+**Anti-patterns** are certain patterns in software development that are considered bad programming practices (e.g. God object). As opposed to design patterns which are common approaches to common problems which have been formalized and are generally considered a good development practice, anti-patterns are the opposite and are undesirable.
+
 ### Data Transfer Object
 
+### Domain Objects
+
 ### Anemic Domain Model
+
+Wikipedia definition: The Anemic domain model is a programming [Anti-pattern](https://en.wikipedia.org/wiki/Anti-pattern) where the [domain objects](https://en.wikipedia.org/wiki/Domain_objects) contain little or no [business logic](https://en.wikipedia.org/wiki/Business_logic) like validations, calculations, rules, and so forth. The business logic is thus baked into the architecture of the program itself, making refactoring and maintenance more difficult and time-consuming.
+
+(expand)
