@@ -30,8 +30,8 @@
 - (22h) https://github.com/donnemartin/system-design-primer
   - [x] (2h) System design start here
   - [x] (2h) Performance to Availability vs consistency
-  - [ ] (2h) Consistency Patterns to Domain name system
-  - [ ] (2h) Content Delivery Network to Load Balancer
+  - [x] (2h) Consistency Patterns to Domain name system
+  - [x] (2h) Content Delivery Network to Load Balancer
   - [ ] (2h) Reverse Proxy (web server) to application layer
   - [ ] (2h) DB: relational
   - [ ] (2h) DB: NoSQL
