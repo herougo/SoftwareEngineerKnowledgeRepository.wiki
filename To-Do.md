@@ -20,6 +20,7 @@
 - C#
   - https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap
   - https://github.com/Elfocrash/clean-minimal-api
+  - https://github.com/jasontaylordev/CleanArchitecture
 - gather and answer job interview questions
   - python backend
   - C# backend
