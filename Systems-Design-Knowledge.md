@@ -374,3 +374,36 @@ Disadvantage(s): load balancer
 - The load balancer can become a performance bottleneck if it does not have enough resources or if it is not configured properly.
 - Introducing a load balancer to help eliminate a single point of failure results in increased complexity.
 - A single load balancer is a single point of failure, configuring multiple load balancers further increases complexity.
+
+### Reverse Proxy (Web Server)
+
+A reverse proxy is a web server that centralizes internal services and provides unified interfaces to the public. Requests from clients are forwarded to a server that can fulfill it before the reverse proxy returns the server's response to the client.
+
+Additional benefits include:
+
+- **Increased security** - Hide information about backend servers, blacklist IPs, limit number of connections per client
+- **Increased scalability and flexibility** - Clients only see the reverse proxy's IP, allowing you to scale servers or change their configuration
+- **SSL termination** - Decrypt incoming requests and encrypt server responses so backend servers do not have to perform these potentially expensive operations
+  - Removes the need to install [X.509 certificates](https://en.wikipedia.org/wiki/X.509) on each server
+- **Compression** - Compress server responses
+- **Caching** - Return the response for cached requests
+- **Static content** - Serve static content directly
+  - HTML/CSS/JS
+  - Photos
+  - Videos
+  - Etc
+
+Load balancer vs reverse proxy
+- Deploying a load balancer is useful when you have multiple servers. Often, load balancers route traffic to a set of servers serving the same function.
+- Reverse proxies can be useful even with just one web server or application server, opening up the benefits described in the previous section.
+- Solutions such as NGINX and HAProxy can support both layer 7 reverse proxying and load balancing.
+
+Disadvantage(s): reverse proxy
+- Introducing a reverse proxy results in increased complexity.
+- A single reverse proxy is a single point of failure, configuring multiple reverse proxies (ie a [failover](https://en.wikipedia.org/wiki/Failover)) further increases complexity.
+
+What is the difference between a load balancer and a reverse proxy?
+
+- they are often the same thing, but not always
+  - https://serverfault.com/questions/127021/what-is-the-difference-between-load-balancer-and-reverse-proxy
+- reverse proxy has extra benefits (e.g. security) whereas the load balancer simply distributes load
