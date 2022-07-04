@@ -298,6 +298,15 @@ Disadvantage(s): DNS
 
 sources and further reading: skipped
 
+**Proxy server** a server that acts as a mediator between the user and a server.
+
+- this server can be on the user's device or somewhere else
+- reasons to use one
+  - moderate content your organization/children access
+  - allow for configuring your proxy server for improved security
+  - get access to blocked resources
+- proxy server is different from a VPN
+
 A content delivery network (CDN) is a globally distributed network of proxy servers, serving content from locations closer to the user. Generally, static files such as HTML/CSS/JS, photos, and videos are served from CDN, although some CDNs such as Amazon's CloudFront support dynamic content. The site's DNS resolution will tell clients which server to contact.
 
 Serving content from CDNs can significantly improve performance in two ways:
