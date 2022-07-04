@@ -227,17 +227,15 @@ There are two complementary patterns to support high availability: fail-over and
 
 Active-passive
 - With active-passive fail-over, heartbeats are sent between the active and the passive server on standby. If the heartbeat is interrupted, the passive server takes over the active's IP address and resumes service.
-
 - The length of downtime is determined by whether the passive server is already running in 'hot' standby or whether it needs to start up from 'cold' standby. Only the active server handles traffic.
-
 - Active-passive failover can also be referred to as master-slave failover.
 
 Active-active
 - In active-active, both servers are managing traffic, spreading the load between them.
-
 - If the servers are public-facing, the DNS would need to know about the public IPs of both servers. If the servers are internal-facing, application logic would need to know about both servers.
-
 - Active-active failover can also be referred to as master-master failover.
+
+Failover is usually used for load balancers because they are stateless.
 
 Disadvantage(s): failover
 - Fail-over adds more hardware and additional complexity.
@@ -336,7 +334,10 @@ Disadvantage(s): CDN (what do these mean???)
 
 ### Load Balancer
 
-sources and further reading: skipped
+sources and further reading:
+
+- https://www.youtube.com/watch?v=iqOTT7_7qXY
+- others (skipped)
 
 Load balancers distribute incoming client requests to computing resources such as application servers and databases. In each case, the load balancer returns the response from the computing resource to the appropriate client. Load balancers are effective at:
 
@@ -362,6 +363,28 @@ Load balancers can route traffic based on various metrics, including:
 - [Round robin or weighted round robin](https://www.g33kinfo.com/info/round-robin-vs-weighted-round-robin-lb)
 - [Layer 4](https://github.com/donnemartin/system-design-primer#layer-4-load-balancing)
 - [Layer 7](https://github.com/donnemartin/system-design-primer#layer-7-load-balancing)
+- Least Connections
+
+#### Round Robin
+
+The load balancer keeps a counter i (modulo the number of servers you have) and each request gets sent to server i, then the counter is incremented.
+
+#### Weighted Round Robin
+
+Assign weights to each server (typically integer I believe). Consider the following python code.
+```python
+# N servers 0 to N-1
+weights = ...  # array of size N
+routing_arr = []  # maps 
+for i, weight in enumerate(weights):
+    routing_arr.extend([i] * weight)
+counter = 0
+
+def handle_load_balancer_request(request):
+    global counter
+    servers[routing_arr[counter]].handle_request(request)
+    counter = (counter + 1) % N
+```
 
 #### Layer 4 load balancing
 
