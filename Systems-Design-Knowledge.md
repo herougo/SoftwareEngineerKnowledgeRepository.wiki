@@ -367,7 +367,9 @@ Load balancers can route traffic based on various metrics, including:
 
 #### Round Robin
 
-The load balancer keeps a counter i (modulo the number of servers you have) and each request gets sent to server i, then the counter is incremented.
+The load balancer keeps a counter i (modulo the number of servers you have) and each request gets sent to server i, then the counter is incremented. 
+
+This is very popular and used when the machines have identical specs.
 
 #### Weighted Round Robin
 
@@ -385,6 +387,8 @@ def handle_load_balancer_request(request):
     servers[routing_arr[counter]].handle_request(request)
     counter = (counter + 1) % N
 ```
+
+This can handle a group of machines with different specs. For example, a machine with weight 2 can handle 2x as many requests as a machine with weight 1.
 
 #### Layer 4 load balancing
 
