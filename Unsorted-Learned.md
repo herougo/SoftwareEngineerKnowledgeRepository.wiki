@@ -241,9 +241,25 @@ Examples:
 
 ### Data Transfer Object
 
+source:
+
+- (optional) https://stackoverflow.com/questions/1051182/what-is-a-data-transfer-object-dto
+
+A data transfer object (DTO) is an object that is used to encapsulate data, and send it from one subsystem of an application to another. 
+
+One way to use them is when you're sending data between the backend and frontend (via json, protobuf, etc). 
+
+Another way to use a DTO is to create a class so that instances are passed as input to a particular function/method. This can help clean up the function interface since instead of passing say 5 variables to the function as arguments, you can just pass 1 DTO object.
+
+Relation with Protobuf: Protobuf is a language to define DTOs.
+
 ### Domain Objects
 
+source
 
+- (optional) https://stackoverflow.com/questions/6154311/what-is-the-difference-between-domain-objects-pocos-and-entities
+
+(expand)
 
 ### Anemic Domain Model
 
