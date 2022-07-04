@@ -21,6 +21,7 @@
   - https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap
   - https://github.com/Elfocrash/clean-minimal-api
   - https://github.com/jasontaylordev/CleanArchitecture
+  - https://github.com/sheilasward/SheilaWard_BugTracker
 - gather and answer job interview questions
   - python backend
   - C# backend
