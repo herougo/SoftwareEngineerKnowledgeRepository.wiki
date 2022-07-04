@@ -228,3 +228,9 @@ Examples:
 - authentication check for protected routes
 - parse JSON from requests
 - return 404 pages
+
+### Anti-Pattern
+
+### Data Transfer Object
+
+### Anemic Domain Model
