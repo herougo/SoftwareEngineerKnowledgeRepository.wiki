@@ -296,6 +296,8 @@ Disadvantage(s): DNS
 
 ### Content Delivery Network
 
+sources and further reading: skipped
+
 A content delivery network (CDN) is a globally distributed network of proxy servers, serving content from locations closer to the user. Generally, static files such as HTML/CSS/JS, photos, and videos are served from CDN, although some CDNs such as Amazon's CloudFront support dynamic content. The site's DNS resolution will tell clients which server to contact.
 
 Serving content from CDNs can significantly improve performance in two ways:
@@ -324,6 +326,8 @@ Disadvantage(s): CDN (what do these mean???)
 - CDNs require changing URLs for static content to point to the CDN.
 
 ### Load Balancer
+
+sources and further reading: skipped
 
 Load balancers distribute incoming client requests to computing resources such as application servers and databases. In each case, the load balancer returns the response from the computing resource to the appropriate client. Load balancers are effective at:
 
@@ -376,6 +380,8 @@ Disadvantage(s): load balancer
 - A single load balancer is a single point of failure, configuring multiple load balancers further increases complexity.
 
 ### Reverse Proxy (Web Server)
+
+sources and further reading: skipped
 
 A reverse proxy is a web server that centralizes internal services and provides unified interfaces to the public. Requests from clients are forwarded to a server that can fulfill it before the reverse proxy returns the server's response to the client.
 
