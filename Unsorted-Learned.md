@@ -259,7 +259,16 @@ source
 
 - (optional) https://stackoverflow.com/questions/6154311/what-is-the-difference-between-domain-objects-pocos-and-entities
 
-(expand)
+Domain objects are objects from the business specific area that represent something meaningful to the domain expert. Domain objects are mostly represented by entities and value objects. Generally speaking, most objects that live in domain layer contribute to the model and are domain objects.
+
+Comparison with entity
+
+- An **entity** is an object fundamentally defined not by its attributes, but by a thread of continuity and identity (meaning it must have Id).
+- domain object can be an entity
+
+Comparison with POCO
+
+- **POCO** - A simple object without complicated logic, usually it has just a few properties and is used with ORM or as a Data Transfer Object
 
 ### Anemic Domain Model
 
