@@ -414,6 +414,8 @@ Sources
 - (optional) https://www.youtube.com/watch?v=am-HXycfalo
 - (optional) https://www.culttt.com/2014/11/12/domain-model-domain-driven-design#:~:text=The%20Domain%20Model%20is%20the%20important%20starting%20point%20when%20taking,aspects%20of%20a%20given%20problem.
 - (optional) https://thedomaindrivendesign.io/what-is-tactical-design/
+- (optional) https://www.jamesmichaelhickey.com/domain-driven-design-aggregates/
+- (optional) https://medium.com/ingeniouslysimple/aggregates-in-domain-driven-design-5aab3ef9901d
 
 Wikipedia
 - Domain-driven design (DDD) is a software design focusing on modelling software to match a [domain](https://en.wikipedia.org/wiki/Domain_(software_engineering)) according to input from that domain's experts.
@@ -470,7 +472,10 @@ Examples of a value object.
 
 It is one of the most important and complex patterns of Tactical Design, Aggregates are based on two other Tactical Standards, which are Entities and Value Objects. An Aggregate is a Cluster of one or more Entities, and may also contain Value Objects. The Parent Entity of this Cluster receives the name of Aggregate Root.
 
-(expand)
+Alternative definition
+
+- An aggregate is an encapsulation of entities and value objects (domain objects) which conceptually belong together. It also contains a set of operations which those domain objects can be operated on.
+- For example, consider a car with its engine, lights, wheels, and body. Retrieving must retrieve those properties and saving must save those properties.
 
 ##### Services
 
