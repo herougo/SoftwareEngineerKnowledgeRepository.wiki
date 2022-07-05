@@ -477,6 +477,8 @@ Alternative definition
 - An aggregate is an encapsulation of entities and value objects (domain objects) which conceptually belong together. It also contains a set of operations which those domain objects can be operated on.
 - For example, consider a car with its engine, lights, wheels, and body. Retrieving must retrieve those properties and saving must save those properties.
 
+An aggregate always has a root entity.
+
 ##### Services
 
 Services are stateless objects that perform some logic that do not fit with an operation on an Entity or Value Object.
