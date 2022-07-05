@@ -405,3 +405,24 @@ To fix the code, we can do the following.
 - move calculateTotal to the Order class
 - have an explicit addItem method in the order class so we don't have to do `order.getItems().add(item);`
 - have the OrderItem constructor take in necessary arguments and eliminate the set methods
+
+### Domain-Driven Design
+
+Sources
+
+- (optional) https://www.youtube.com/playlist?list=PLZBNtT95PIW3BPNYF5pYOi4MJjg_boXCG
+- (optional) https://www.youtube.com/watch?v=am-HXycfalo
+
+Wikipedia
+- Domain-driven design (DDD) is a software design focusing on modelling software to match a [domain](https://en.wikipedia.org/wiki/Domain_(software_engineering)) according to input from that domain's experts.
+- In terms of object-oriented programming it means that the structure and language of software code (class names, class methods, class variables should match the [business domain](https://en.wikipedia.org/wiki/Business_domain). For example, if a software processes loan applications, it might have classes like LoanApplication and Customer, and methods such as AcceptOffer and Withdraw.
+
+DDD has 4 main components.
+
+- **Ubiquitous Language** - terminology in your domain that can be understood by all (e.g. developers, domain experts, etc) and used in your code, whiteboard discussions, etc.
+  - "ubiquitous" definition from Google: present, appearing, or found everywhere.
+- **Bounded Context** - A defined part of the software where particular terms, definitions, adn rules apply consistently. For example, in the domain of e-commerce, you have the following examples of contexts: sales, support, accounting, and order. In this example, each have their own interpretation of how customer should be modelled.
+  - Each bounded context has its own ubiquitous language (and possibly a DB system and API).
+- **Domain model** - The Domain Model is your organized and structured knowledge of the problem. The Domain Model should represent the vocabulary and key concepts of the problem domain and it should identify the relationships among all of the entities within the scope of the domain.
+  - The Domain Model itself could be a diagram, code examples or even written documentation of the problem. The important thing is, the Domain Model should be accessible and understandable by everyone who is involved with the project.
+- **Context Map** - how the bounded contexts relate to each other.
