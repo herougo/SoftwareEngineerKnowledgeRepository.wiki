@@ -412,6 +412,7 @@ Sources
 
 - (optional) https://www.youtube.com/playlist?list=PLZBNtT95PIW3BPNYF5pYOi4MJjg_boXCG
 - (optional) https://www.youtube.com/watch?v=am-HXycfalo
+- (optional) https://www.culttt.com/2014/11/12/domain-model-domain-driven-design#:~:text=The%20Domain%20Model%20is%20the%20important%20starting%20point%20when%20taking,aspects%20of%20a%20given%20problem.
 
 Wikipedia
 - Domain-driven design (DDD) is a software design focusing on modelling software to match a [domain](https://en.wikipedia.org/wiki/Domain_(software_engineering)) according to input from that domain's experts.
