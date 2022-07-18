@@ -45,7 +45,7 @@ if (deletePage(page) == E_OK) {
   return E_ERROR;
 }
 ```
-- code with exceptions
+  - code with exceptions
 ```java
 try {
   deletePage(page);
