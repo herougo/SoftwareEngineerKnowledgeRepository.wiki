@@ -8,5 +8,6 @@
   - [Good Coding Practices](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices)
   - [Code Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews)
   - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
+  - [Book Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Book-Reviews-Learned)
   - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
 - [Job Interview Questions and Answers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Interview-Questions-and-Answers)
