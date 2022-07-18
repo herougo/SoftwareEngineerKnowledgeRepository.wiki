@@ -46,6 +46,7 @@ if (deletePage(page) == E_OK) {
 }
 ```
 - code with exceptions
+```java
 try {
   deletePage(page);
   registry.deleteReference(page.name);
@@ -54,3 +55,4 @@ try {
 catch (Exception e) {
   logger.log(e.getMessage());
 }
+```
