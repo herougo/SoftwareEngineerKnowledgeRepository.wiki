@@ -4,7 +4,7 @@ Overall thoughts
 - I stopped reading because I wasn't learning anything. Most of the messages were simply common sense I picked up along the way (e.g. good code usually shouldn't need comments based on how you name functions/variables, etc).
 - There are some questionable recommendations though (e.g. splitting one function into 7-9 smaller functions).
 
-Specific Comments (pages are by pdf)
+Specific Notes / Comments (pages are by pdf)
 
 - page 56: Recommends to "Avoid words like Manager, Processor, Data, or Info in the name of a class."
   - Why? It follows this by saying, "A class should not be a verb." I still don't get why naming something with "Manager" in the name is bad?
