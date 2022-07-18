@@ -56,3 +56,5 @@ catch (Exception e) {
   logger.log(e.getMessage());
 }
 ```
+- page 103: Listing 4-8 PrimeGenerator.java
+  - Took single function 40ish line function and split it into 8 functions. I see what he's going for (this definitely applies to much longer functions). But, in this example, I'd much rather read one complete function top to bottom. Furthermore, those 7 private functions are only used for that one public function, so we're bloating the function count and scattering the logic across the file.
