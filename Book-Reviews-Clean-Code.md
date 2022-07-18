@@ -16,5 +16,41 @@ Specific Comments (pages are by pdf)
 - page 65: Listing 3-3 is questionable (changing a 6-line function to a 4-line function).
 - page 76: output arguments should be avoided
   - my interpretation: functions should not modify their arguments. Methods should only modify their object (not the arguments).
-
+- page 76: command query separation
+  - Functions should either do something or answer something, but not both.
+  - Consider `public boolean set(String attribute, String value);`
+  - This leads to odd statements like `if (set("username", "unclebob"))...`
+    - What does this mean? Is it asking whether the “username” attribute was previously set to “unclebob”? Or is it asking whether the “username” attribute was successfully set to “unclebob”?
+```java
+if (attributeExists("username")) {
+  setAttribute("username", "unclebob");
+  ...
+}
+```
 - page 77: use exceptions and avoid error codes
+  - code with error codes
+```java
+if (deletePage(page) == E_OK) {
+  if (registry.deleteReference(page.name) == E_OK) {
+    if (configKeys.deleteKey(page.name.makeKey()) == E_OK){
+      logger.log("page deleted");
+    } else {
+      logger.log("configKey not deleted");
+    }
+  } else {
+    logger.log("deleteReference from registry failed");
+  }
+} else {
+  logger.log("delete failed");
+  return E_ERROR;
+}
+```
+- code with exceptions
+try {
+  deletePage(page);
+  registry.deleteReference(page.name);
+  configKeys.deleteKey(page.name.makeKey());
+}
+catch (Exception e) {
+  logger.log(e.getMessage());
+}
