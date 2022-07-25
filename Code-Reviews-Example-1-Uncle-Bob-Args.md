@@ -38,9 +38,9 @@ class IntegerArgumentMarshaler(ArgumentMarshaler):
         try:
             self._value = int(next(string_iterator))
         except ValueError as ex:
-            raise ArgsException(ErrorCode.INVALID_INTEGER)
+            raise ArgsException(ErrorCode.INVALID_INTEGER.value)
         except IndexError as ex:
-            raise ArgsException(ErrorCode.MISSING_INTEGER)
+            raise ArgsException(ErrorCode.MISSING_INTEGER.value)
 
 class StringArgumentMarshaler(ArgumentMarshaler):
     _value = ''
@@ -49,7 +49,7 @@ class StringArgumentMarshaler(ArgumentMarshaler):
         try:
             self._value = next(string_iterator)
         except IndexError as ex:
-            raise ArgsException(ErrorCode.MISSING_STRING)
+            raise ArgsException(ErrorCode.MISSING_STRING.value)
 
 
 def is_letter(c):
@@ -71,20 +71,20 @@ class ArgsException(Exception):
     
     @property
     def error_message(self):
-        if self._error_code == ErrorCode.OK:
+        if self._error_code == ErrorCode.OK.value:
             return "TILT: Should not get here."
-        elif self._error_code == ErrorCode.UNEXPECTED_ARGUMENT:
+        elif self._error_code == ErrorCode.UNEXPECTED_ARGUMENT.value:
             return f"Argument -{self._error_argument_id} unexpected."
-        elif self._error_code == ErrorCode.MISSING_STRING:
+        elif self._error_code == ErrorCode.MISSING_STRING.value:
             return f"Could not find string parameter for -{self._error_argument_id}."
-        elif self._error_code == ErrorCode.INVALID_INTEGER:
+        elif self._error_code == ErrorCode.INVALID_INTEGER.value:
             return (f"Argument -{self._error_argument_id} expects an integer but "
                     f"was '{self._error_parameter}'.")
-        elif self._error_code == ErrorCode.MISSING_INTEGER:
+        elif self._error_code == ErrorCode.MISSING_INTEGER.value:
             return f"Could not find integer parameter for -{self._error_argument_id}."
-        elif self._error_code == ErrorCode.INVALID_ARGUMENT_NAME:
+        elif self._error_code == ErrorCode.INVALID_ARGUMENT_NAME.value:
             return f"'{self._error_argument_id}' is not a valid argument name."
-        elif self._error_code == ErrorCode.INVALID_ARGUMENT_FORMAT:
+        elif self._error_code == ErrorCode.INVALID_ARGUMENT_FORMAT.value:
             return f"'{self._error_parameter}' is not a valid argument format."
         return ""
         
@@ -112,12 +112,12 @@ class Args:
         elif element_tail == '#':
             self._marshalers[element_id] = IntegerArgumentMarshaler()
         else:
-            raise ArgsException(ErrorCode.INVALID_ARGUMENT_FORMAT, element_id, 
+            raise ArgsException(ErrorCode.INVALID_ARGUMENT_FORMAT.value, element_id, 
                                 element_tail)
     
     def _validate_schema_element(self, element_id):
         if not is_letter(element_id):
-            raise ArgsException(ErrorCode.INVALID_ARGUMENT_NAME, element_id, None)
+            raise ArgsException(ErrorCode.INVALID_ARGUMENT_NAME.value, element_id, None)
     
     def _parse_argument_strings(self, args):
         # (rewritten to not work with -dfg)
@@ -133,7 +133,7 @@ class Args:
     def _parse_argument_character(self, arg_char):
         m = self._marshalers.get(arg_char, None)
         if m is None:
-            raise ArgsException(ErrorCode.UNEXPECTED_ARGUMENT, arg_char, None)
+            raise ArgsException(ErrorCode.UNEXPECTED_ARGUMENT.value, arg_char, None)
         else:
             self._args_found.add(arg_char)
             try:
