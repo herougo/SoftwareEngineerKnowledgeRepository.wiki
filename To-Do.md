@@ -45,23 +45,23 @@
   - [ ] (1h) README
   - [ ] (2h) x11 question attempt and answer review
 - (18h) Building Microservices 2nd edition
-  - [ ] (1h) Chapter 1
-  - [ ] (1h) Chapter 2
-  - [ ] (1h) Chapter 3
-  - [ ] (1h) Chapter 4
-  - [ ] (1h) Chapter 5
-  - [ ] (1h) Chapter 6
-  - [ ] (1h) Chapter 7
-  - [ ] (1h) Chapter 8
-  - [ ] (1h) Chapter 9
-  - [ ] (1h) Chapter 10
-  - [ ] (1h) Chapter 11
-  - [ ] (1h) Chapter 12
-  - [ ] (1h) Chapter 13
-  - [ ] (1h) Chapter 14
-  - [ ] (1h) Chapter 15
-  - [ ] (1h) Chapter 16
-  - [ ] (1h) Chapter 17
-  - [ ] (1h) Chapter 18
+  - [x] (1.5h) Chapter 1
+  - [ ] (1.5h) Chapter 2
+  - [ ] (1.5h) Chapter 3
+  - [ ] (1.5h) Chapter 4
+  - [ ] (1.5h) Chapter 5
+  - [ ] (1.5h) Chapter 6
+  - [ ] (1.5h) Chapter 7
+  - [ ] (1.5h) Chapter 8
+  - [ ] (1.5h) Chapter 9
+  - [ ] (1.5h) Chapter 10
+  - [ ] (1.5h) Chapter 11
+  - [ ] (1.5h) Chapter 12
+  - [ ] (1.5h) Chapter 13
+  - [ ] (1.5h) Chapter 14
+  - [ ] (1.5h) Chapter 15
+  - [ ] (1.5h) Chapter 16
+  - [ ] (1.5h) Chapter 17
+  - [ ] (1.5h) Chapter 18
 
 ### Questions
