@@ -6,6 +6,7 @@
   - [Automation Details](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Automation-Details)
   - [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
   - [Good Coding Practices](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices)
+  - [Software Architecture](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Software-Architecture)
   - [Code Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews)
   - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
   - [Book Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Book-Reviews-Learned)
