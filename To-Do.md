@@ -44,7 +44,7 @@
 - (23h) https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
   - [ ] (1h) README
   - [ ] (2h) x11 question attempt and answer review
-- (18h) Building Microservices 2nd edition
+- (27h) Building Microservices 2nd edition
   - [x] (1.5h) Chapter 1
   - [ ] (1.5h) Chapter 2
   - [ ] (1.5h) Chapter 3
