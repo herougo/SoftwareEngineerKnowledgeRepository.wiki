@@ -66,3 +66,20 @@ Questions:
 ### Derek Comartin (CodeOpinion) Modified Architecture
 
 Basic idea:
+
+- suppose we have the layers as horizontal
+- consider organizing the code by features and taking vertical slices
+
+His project structure
+
+- Application
+  - Common
+  - Entities
+  - Features
+    - TodoItems
+      - CreateTodoItem.cs (contains controller, command, validator, event, etc in one file)
+      - ...
+    - TodoLists
+  - Infrastructure
+  - ValueObjects
+- Web UI
