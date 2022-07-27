@@ -12,5 +12,5 @@
 - [Software Architecture](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Software-Architecture)
 - [Code Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews)
 - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
-- [Books](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Book-Learned)
+- [Books](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Books-Learned)
 - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
