@@ -27,4 +27,42 @@ The video mentioned above refers to an "interactor" object. What is an interacto
 **Command** - a directive to a computer program to perform a specific task
 **Query** - request for information
 
+### Clean Architecture Template by Jason Taylor
 
+- https://github.com/jasontaylordev/CleanArchitecture/tree/main/src
+
+Instead of having 4 layers, we have 3 layers, with the outermost layer being split into 2 parts (infrastructure and UI).
+
+- Domain
+- Application
+- Infrastructure / UI
+
+Project structure (for to do items as an example)
+
+- Domain: folders for entities, enums, events, exceptions, and value objects
+- Application:
+  - folder structure: <entity>/<feature_type>/...
+    - entity can be TodoItems or TodoLists
+    - feature_type can be query, command, or event handler
+  - folders in common folder: behaviours, exceptions, interfaces, mappings, models, security
+- infrastructure
+  - contains persistence, date service, etc
+- WebUI
+  - contains angular code, controllers, etc
+
+Advantages
+
+- (advantages of the clean architecture)
+
+Disadvantages
+
+- Many files: one file for the validator, one file for the command itself, etc
+
+Questions:
+
+- What are the behaviours, interfaces, mappings, and models folders about?
+- How would I build this from scratch (how is the code set up from a high level)?
+
+### Derek Comartin (CodeOpinion) Modified Architecture
+
+Basic idea:
