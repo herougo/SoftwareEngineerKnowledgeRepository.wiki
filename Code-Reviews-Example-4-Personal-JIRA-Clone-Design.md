@@ -313,6 +313,7 @@ app = Flask(__name__)
 @app.route('/create_issue', methods=['POST'])
 def create_issue():
    return mediator.send(Commands.CREATE_ISSUE.value, request)
+```
 
 ### Code Analysis
 
@@ -324,5 +325,3 @@ Cons
 
 - dynamic registration?
 
-
-```
