@@ -310,10 +310,18 @@ mediator = WebFeatureMediator(repository_collection)
 app = Flask(__name__)
 
 @app.route('/create_issue', methods=['POST'])
-def hello():
+def create_issue():
    return mediator.send(Commands.CREATE_ISSUE.value, request)
 
+### Code Analysis
 
+Pros
+
+- follows clean architecture
+
+Cons
+
+- dynamic registration?
 
 
 ```
