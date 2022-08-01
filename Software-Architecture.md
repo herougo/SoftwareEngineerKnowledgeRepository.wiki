@@ -83,3 +83,10 @@ His project structure
   - Infrastructure
   - ValueObjects
 - Web UI
+
+### My Thoughts
+
+Cons
+
+- Can make coding more difficult (especially in python). Let's say you want to use Datadog to do some logging. Traditionally, you would create a datadog_logging.py file and write your logger wrapper, create a global variable as an instance of that wrapper class, then import that global variable whenever you need to log something. However, this goes against the clean architecture paradigm (I think) because you're depending on something from the outermost layer. Furthermore, if you try dependency injection, well now you need to pass around this logger everywhere in the arguments.
+  - I think this is mainly done for Java, and in python, which has much more flexibility, this makes coding more difficult.
