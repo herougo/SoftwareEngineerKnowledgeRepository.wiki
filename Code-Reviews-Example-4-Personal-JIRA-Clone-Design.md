@@ -35,8 +35,11 @@ Note:
 - for listing contents of a folder, can use a colon or bullets with longer indentation. For example, infrastructure/persistence/sqlite/issue.py is a file path.
 - we have the following layers: main > external_apis/web/infrastructure > application > domain
 
+domain/enums/feature_logic_names.py
+
+- this file contains names of queries and commands under the unified name feature logic
+
 ```python
-# domain/enums/feature_logic_names.py
 
 from enum import Enum
 
@@ -51,6 +54,8 @@ class Queries(Enum):
 ```
 
 application/features/issues/command_create_issue.py
+
+- each command/query contains a dataclass for the expected handler input, a validator for that input, and the handler itself
 
 ```python
 from dataclasses import dataclass
@@ -71,6 +76,8 @@ class CreateIssueCommandHandler:
 ```
 
 application/feature_logic_registry.py
+
+- The point of this file is build a dictionary of all feature logic, mapping the name of the feature to a config object, which contains the entity, etc. This is useful for dynamically building handlers, etc.
 
 ```python
 from dataclasses import dataclass
@@ -103,6 +110,8 @@ FEATURE_LOGIC_MAP = {
 
 application/feature_mediator.py
 
+- Making use of the dictionary, we have a mediator object which dynamically builds the handler objects. This mediator performs the feature logic in the send method (i.e. validation, handling). This is mainly done to avoid repeated code.
+
 ```python
 from domain.enums.
 from application.feature_logic_registry import FEATURE_LOGIC_MAP
@@ -127,12 +136,14 @@ class FeatureMediator:
     config = FEATURE_LOGIC_MAP[feature_logic_name]
     validator = config.validator
     if validator:
-      validator.validate(payload)
+      validator.validate(payload)  # validate is a static method
     handler = self._handlers[feature_logic_name]
     return handler.handle(payload)
 ```
 
-infrastructure/persistence/sqlite/base_entity_repository.py
+infrastructure/persistence/common/base_entity_repository.py
+
+- This is a simple, persistence-type-agnostic repository implementation (repository design pattern).
 
 ```python
 class BaseEntityRepository:
@@ -166,6 +177,8 @@ class BaseEntityRepository:
 
 infrastructure/persistence/sqlite/base_entity_gateway.py
 
+- We implement gateways and factories for each persistence type (e.g. Sqlite, in-memory, etc)
+
 ```python
 class BaseSqliteEntityGateway:
   def __init__(self, conn):
@@ -180,28 +193,32 @@ class BaseSqliteEntityGateway:
 ```
 infrastructure/persistence/sqlite/registry.py
 
+- Similar to feature logic, we have a registry dictionary of all Sqlite persistence classes.
+
 ```python
 SQLITE_PERSISTENCE_DICT = {
   Entity.ISSUE.value: PersistenceConfig(SqliteIssueFactory, SqliteIssueGateway, SqliteIssueRepository, 
-                                       [field.name for field in fields(Issue)])
+                                        [field.name for field in fields(Issue)])
 }
 ```
 
 infrastructure/persistence/registry.py
 
+- We have a registry dictionary mapping the persistence type to the entity name to the config.
+
 ```python
-from infrastructure.enums import Database
+from infrastructure.enums import PersistenceType
 from infrastructure.persistence.sqlite.registry import SQLITE_PERSISTENCE_DICT
 
 PERSISTENCE_DICT = {
-  Database.SQLITE.value: SQLITE_PERSISTENCE_DICT 
+  PersistenceType.SQLITE.value: SQLITE_PERSISTENCE_DICT 
 }
 ```
 
 infrastructure/repository_collection.py
 
 ```python
-... import create_db_connection
+from ... import create_db_connection
 
 class RepositoryCollection:
   def __init__(self, persistence_type):
