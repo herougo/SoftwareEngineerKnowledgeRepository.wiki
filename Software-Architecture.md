@@ -20,6 +20,11 @@ Advantages of clean architecture:
 - DB independent (database should be a detail/plugin)
 - UI independent
 
+Disadvantages ( https://www.geeksforgeeks.org/what-is-clean-architecture-in-android/ )
+
+- steep learning curve (i.e. learning how all levels interact)
+- many extra classes
+
 The video mentioned above refers to an "interactor" object. What is an interactor exactly? I'm not sure, but it seems like a black box which receives input, processes entities using business rules, then returns an output.
 
 **Model-View-Presenter Pattern**: have a presenter module between the model and view, which transforms the data into something usable by the view (e.g. converting objects to strings).
