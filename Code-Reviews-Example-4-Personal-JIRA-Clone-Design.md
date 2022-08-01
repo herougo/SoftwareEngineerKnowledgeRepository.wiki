@@ -324,3 +324,10 @@ Cons
 
 - dynamic registration?
 
+Improvements
+
+- dynamic registration
+  - Add a create_sqlite_issue_repository(conn) and a create_persistence_dict(conn) function to get rid of the dynamic registration for persistence.
+  - Add a create_handler_dict(repository_collection).
+    - as for build_payload, use a dictionary for that I guess?
+
