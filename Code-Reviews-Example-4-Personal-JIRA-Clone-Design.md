@@ -15,8 +15,8 @@ File Structure
   - feature_mediator.py
 - infrastructure
   - persistence
-    - sqlite: issues.py
-    - in_memory: issues.py
+    - sqlite: issues.py, users.py, registry.py
+    - in_memory: issues.py, users.py, registry.py
     - utils.py
 - external_apis
 - web
@@ -91,6 +91,26 @@ class FeatureMediator:
       validator.validate(payload)
     handler = self._handlers[feature_logic_name]
     return handler.handle(payload)
+```
+
+infrastructure/persistence/sqlite/registry.py
+
+```python
+SQLITE_PERSISTENCE_DICT = {
+  Entity.ISSUE.value: PersistenceConfig(SqliteIssueFactory, SqliteIssueGateway, SqliteIssueRepository, 
+                                       [field.name for field in fields(Issue)])
+}
+```
+
+infrastructure/persistence/registry.py
+
+```python
+from infrastructure.enums import Database
+from infrastructure.persistence.sqlite.registry import SQLITE_PERSISTENCE_DICT
+
+PERSISTENCE_DICT = {
+  Database.SQLITE.value: SQLITE_PERSISTENCE_DICT 
+}
 ```
 
 web/utils.py
