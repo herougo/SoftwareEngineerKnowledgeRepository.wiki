@@ -1,5 +1,7 @@
 This is code and design specs for a clone of the JIRA task management system. This is meant for utilizing the clean architecture design and gaining experience with it. The first draft is written in python for learning purposes.
 
+[Design Doc](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-4-Personal-JIRA-Clone-Design-Design-Doc)
+
 ### Create Issue Code
 
 For simplicity, the following code focusses on one table called Issues (another name for tasks).
