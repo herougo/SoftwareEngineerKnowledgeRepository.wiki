@@ -46,9 +46,11 @@ class Commands(Enum):
 class Queries(Enum):
   GET_ALL_ISSUES = 'get_all_issues'
   ...
+```
 
-# application/features/issues/command_create_issue.py
+application/features/issues/command_create_issue.py
 
+```python
 from dataclasses import dataclass
 
 @dataclass
@@ -64,9 +66,11 @@ class CreateIssueCommandHandler:
 
   def handle(self, command_input: CreateIssueCommandInput):
     ...
+```
 
-# application/feature_mediator.py
+application/feature_mediator.py
 
+```python
 ?????????
 
 class FeatureMediator:
@@ -87,9 +91,11 @@ class FeatureMediator:
       validator.validate(payload)
     handler = self._handlers[feature_logic_name]
     return handler.handle(payload)
+```
 
-# web/utils.py
+web/utils.py
 
+```python
 def build_payload(request, data_class):
   ...
 
@@ -109,8 +115,11 @@ class WebFeatureMediator(FeatureMediator):
       return Response(200, json_result)
     except Exception as ex:
       return Response(..., str(ex))
+```
 
-# main/env_variables.py
+main/env_variables.py
+
+```python
 import os
 
 _ENV_VARIABLE_NAMES = {'CONFIG_FILE_PATH'}
@@ -122,9 +131,11 @@ class _EnvironmentVariables:
       setattr(self, env_var_name.lower(), os.environ.get(env_var_name, None))
 
 env = _EnvironmentVariables()
+```
 
-# main/app.py
+main/app.py
 
+```python
 from domain.enums.feature_logic_names import Commands
 from main.backend_config import BackendConfig
 from main.env_variables import env
