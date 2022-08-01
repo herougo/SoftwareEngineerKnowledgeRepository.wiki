@@ -261,8 +261,8 @@ class WebFeatureMediator(FeatureMediator):
 
   def send(self, feature_logic_name, request):
     try:
-      feature_logic_input_dataclass = self._get_feature_logic_config(feature_logic_name).input_dataclass
-      payload = build_payload(request, feature_logic_input_dataclass)
+      feature_logic_input_class = FEATURE_LOGIC_MAP[feature_logic_name].input_class
+      payload = build_payload(request, feature_logic_input_class)
       result = super(WebFeatureMediator, self).send(feature_logic_name, payload)
       if result:
         json_result = result.to_json()
@@ -314,7 +314,7 @@ def create_issue():
    return mediator.send(Commands.CREATE_ISSUE.value, request)
 ```
 
-### Code Analysis
+### Henri Code Analysis
 
 Pros
 
