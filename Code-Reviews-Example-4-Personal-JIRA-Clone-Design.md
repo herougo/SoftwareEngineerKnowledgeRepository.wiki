@@ -70,31 +70,114 @@ class CreateIssueCommandHandler:
     ...
 ```
 
+application/feature_logic_registry.py
+
+```python
+from dataclasses import dataclass
+from domain.issues import Issue
+from domain.enums.feature_logic_names import Commands, Queries
+from domain.enums.other import HandlerCtorArg
+from application.features.issues.command_create_issue import (
+  CreateIssueCommandInput, CreateIssueCommandValidator, CreateIssueCommandHandler
+)
+
+@dataclass
+class FeatureLogicConfig:
+  entity_class
+  input_class
+  validator_class
+  handler_class
+  handler_ctor_args
+
+FEATURE_LOGIC_MAP = {
+  Commands.CREATE_ISSUE.value: FeatureLogicConfig(
+    entity_class=Issue,
+    input_class=CreateIssueCommandInput,
+    validator_class=CreateIssueCommandValidator,
+    handler_class=CreateIssueCommandHandler,
+    handler_ctor_args=(HandlerCtorArg.REPOSITORY_COLLECTION.value
+  )
+}
+
+```
+
 application/feature_mediator.py
 
 ```python
-?????????
+from domain.enums.
+from application.feature_logic_registry import FEATURE_LOGIC_MAP
 
 class FeatureMediator:
   def __init__(self, repository_collection):
     self._repository_collection = repository_collection
-    self._handlers = {name: self._build_handler(name) for name in _COMMAND_HANDLERS}
-
-  def _build_handler(self, handler_name):
-    kwargs = {
-      arg_name: ...
-      for arg_name in _HANDLER_ARGS[handler_name]
+    self._full_kwargs = {
+      HandlerCtorArg.REPOSITORY_COLLECTION.value: self._repository_collection
     }
-    return _HANDLERS[handler_name](**kwargs)
+    self._handlers = {name: self._build_handler(feature_logic_name) for name in FEATURE_LOGIC_MAP}
+
+  def _build_handler(self, feature_logic_name):
+    config = FEATURE_LOGIC_MAP[feature_logic_name]
+    kwargs = {
+      arg_name: self._full_kwargs[feature_logic_name]
+      for arg_name in config.handler_ctor_args
+    }
+    return config.handler_class(**kwargs)
 
   def send(self, feature_logic_name, payload):
-    validator = _VALIDATORS.get(feature_logic_name, None)
+    config = FEATURE_LOGIC_MAP[feature_logic_name]
+    validator = config.validator
     if validator:
       validator.validate(payload)
     handler = self._handlers[feature_logic_name]
     return handler.handle(payload)
 ```
 
+infrastructure/persistence/sqlite/base_entity_repository.py
+
+```python
+class BaseEntityRepository:
+  """
+  Assumptions about the data:
+   - Has a primary key id named "id"
+   
+  """
+  def __init__(self, factory, gateway, column_names):
+    self._factory = factory
+    self._gateway = gateway
+    self._column_names = column_names
+
+  def get_by_id(self, id):
+    rows = self._gateway.get_by_id(id)
+    return [self._factory.make(row) for row in rows]
+
+  def get_all(self):
+    rows = self._gateway.get_all()
+    return [self._factory.make(row) for row in rows]
+
+  def update(self, id, **kwargs):
+    ...
+
+  def insert(self, **kwargs):
+    self._gateway.insert(**kwargs)
+
+  def delete(self, id):
+    ...
+```
+
+infrastructure/persistence/sqlite/base_entity_gateway.py
+
+```python
+class BaseSqliteEntityGateway:
+  def __init__(self, conn):
+    self._conn = conn
+
+  def insert(self, **kwargs):
+    ...
+
+  ...
+
+
+```
 infrastructure/persistence/sqlite/registry.py
 
 ```python
@@ -113,6 +196,34 @@ from infrastructure.persistence.sqlite.registry import SQLITE_PERSISTENCE_DICT
 PERSISTENCE_DICT = {
   Database.SQLITE.value: SQLITE_PERSISTENCE_DICT 
 }
+```
+
+infrastructure/repository_collection.py
+
+```python
+... import create_db_connection
+
+class RepositoryCollection:
+  def __init__(self, persistence_type):
+    persistence_dict = PERSISTENCE_DICT[persistence_type]
+    self._conn = create_db_connection(persistence_type)
+    self._repo_name_to_repo = {}
+    for repo_name, config in persistence_dict.items():
+      factory = config.factory_class()
+      gateway = config.gateway_class(self._conn)
+      column_names = config.column_names
+      repository = config.repository(factory, gateway, column_names)
+      self._repo_name_to_repo[repo_name] = repository
+
+  def __getitem__(self, repo_name):
+    return self._repo_name_to_repo[repo_name]
+
+  def commit(self):
+    self._conn.commit()
+
+  def close(self):
+    self._conn.close()
+
 ```
 
 web/utils.py
@@ -166,7 +277,7 @@ from web.web_feature_mediator import WebFeatureMediator
 from flask import Flask, request
 
 config = BackendConfig(env.config_file_path)
-repository_collection = RepositoryCollection(config.db_type)
+repository_collection = RepositoryCollection(config.persistence_type)
 mediator = WebFeatureMediator(repository_collection)
 
 app = Flask(__name__)
