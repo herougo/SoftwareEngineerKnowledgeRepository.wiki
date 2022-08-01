@@ -69,7 +69,7 @@ classCreateIssueCommandValidator:
 
 class CreateIssueCommandHandler:
   def __init__(self, repository_collection):
-    self._issues_repository = repository_collection.issues
+    self._issues_repository = repository_collection[Entities.ISSUE.value]
 
   def handle(self, command_input: CreateIssueCommandInput):
     ...
@@ -217,13 +217,15 @@ PERSISTENCE_DICT = {
 
 infrastructure/repository_collection.py
 
+- RepositoryCollection is a container of all of the repositories based on the persistence type argument. It builds all of the repositories using the PERSISTENCE_DICT. It also creates a connection based on the persistence type. Currently, this collection is passed as a constructor argument for all of the handlers.
+
 ```python
-from ... import create_db_connection
+from ... import create_persistence_connection
 
 class RepositoryCollection:
   def __init__(self, persistence_type):
     persistence_dict = PERSISTENCE_DICT[persistence_type]
-    self._conn = create_db_connection(persistence_type)
+    self._conn = create_persistence_connection(persistence_type)
     self._repo_name_to_repo = {}
     for repo_name, config in persistence_dict.items():
       factory = config.factory_class()
@@ -244,6 +246,10 @@ class RepositoryCollection:
 ```
 
 web/utils.py
+
+- build_payload is a function which takes in a Flask request and a data class (not an object, the class itself), and transfers the attributes accordingly in a dynamic way.
+- WebFeatureMediator extends FeatureMediator by allowing it to read requests, use the build_payload function to convert it into something FeatureMediator can handle, send it to the FeatureMediator send method, then return a response.
+  - Notice how FeatureMediator knows nothing about the web. It is only when it is extended by WebFeatureMediator that it becomes usable with the web. This follows clean architecture paradigms.
 
 ```python
 def build_payload(request, data_class):
@@ -269,6 +275,8 @@ class WebFeatureMediator(FeatureMediator):
 
 main/env_variables.py
 
+- (environment variables)
+
 ```python
 import os
 
@@ -284,6 +292,8 @@ env = _EnvironmentVariables()
 ```
 
 main/app.py
+
+- The "main" file of the repo. It initializes a flask app, gets environment variables, loads a config file, and makes use of the WebFeatureMediator. Note how the post endpoint is one line.
 
 ```python
 from domain.enums.feature_logic_names import Commands
