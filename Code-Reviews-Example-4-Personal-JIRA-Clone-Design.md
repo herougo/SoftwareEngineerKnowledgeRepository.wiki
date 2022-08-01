@@ -10,8 +10,9 @@ File Structure
 
 - domain
   - entities: issues.py, users.py, ...
-  - enums: feature_logic_names.py, ...
+  - enums
 - application
+  - enums: feature_logic_names.py, ...
   - features
     - issues: command_create_issue.py
   - feature_mediator.py
