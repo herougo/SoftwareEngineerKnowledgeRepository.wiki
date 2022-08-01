@@ -1,4 +1,4 @@
-This is code and design specs for a clone of the JIRA task management system. This is meant for utilizing the clean architecture design and gaining experience with it. The first draft is written in python for learning purposes.
+This is code and design specs (written by me) for a clone of the JIRA task management system. This is meant for utilizing the clean architecture design and gaining experience with it. The first draft is written in python for learning purposes.
 
 [Design Doc](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-4-Personal-JIRA-Clone-Design-Design-Doc)
 
@@ -323,6 +323,7 @@ Pros
 Cons
 
 - dynamic registration is not recommended?
+- repositories are not grouped by DDD aggregates?
 
 Improvements
 
