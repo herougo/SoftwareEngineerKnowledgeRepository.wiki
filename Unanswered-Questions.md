@@ -1,0 +1,4 @@
+- C#: is namespace import recursive? That is, if, in A, you import a namespace B, which imports another namespace C, can you directly use something from namespace C?
+- DDD: dealing with many to many relationships?
+- Should a validator have DB access?
+- How do you address concurrent DB validation? For example, let's say you want to enforce that a team needs at least 1 team leader in the DB. You write your team role modification logic to check if the previous role is team leader and check that there are at least 2 team leaders in the team before proceeding. However, what if the only 2 team leaders try to change their role at the same time? Both validation checks would see that there are 2 team leaders and proceed with changing the roles, leaving the team with no team leader.
