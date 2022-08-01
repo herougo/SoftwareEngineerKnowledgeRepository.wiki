@@ -82,7 +82,7 @@ application/feature_logic_registry.py
 
 ```python
 from dataclasses import dataclass
-from domain.issues import Issue
+from domain.entities.issues import Issue
 from domain.enums.feature_logic_names import Commands, Queries
 from domain.enums.other import HandlerCtorArg
 from application.features.issues.command_create_issue import (
@@ -114,7 +114,6 @@ application/feature_mediator.py
 - Making use of the dictionary, we have a mediator object which dynamically builds the handler objects. This mediator performs the feature logic in the send method (i.e. validation, handling). This is mainly done to avoid repeated code.
 
 ```python
-from domain.enums.
 from application.feature_logic_registry import FEATURE_LOGIC_MAP
 
 class FeatureMediator:
