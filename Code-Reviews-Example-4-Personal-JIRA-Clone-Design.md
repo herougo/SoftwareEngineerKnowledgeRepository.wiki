@@ -65,7 +65,7 @@ from dataclasses import dataclass
 class CreateIssueCommandInput:
   ...
 
-classCreateIssueCommandValidator:
+class CreateIssueCommandValidator:
   ...
 
 class CreateIssueCommandHandler:
