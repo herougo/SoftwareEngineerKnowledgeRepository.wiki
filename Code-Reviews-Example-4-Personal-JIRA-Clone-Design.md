@@ -288,7 +288,7 @@ class _EnvironmentVariables:
       assert not hasattr(self, env_var_name)
       setattr(self, env_var_name.lower(), os.environ.get(env_var_name, None))
 
-env = _EnvironmentVariables()
+ENV = _EnvironmentVariables()
 ```
 
 main/app.py
@@ -298,12 +298,12 @@ main/app.py
 ```python
 from domain.enums.feature_logic_names import Commands
 from main.backend_config import BackendConfig
-from main.env_variables import env
+from main.env_variables import ENV
 from infrastructure.repository_collection import RepositoryCollection
 from web.web_feature_mediator import WebFeatureMediator
 from flask import Flask, request
 
-config = BackendConfig(env.config_file_path)
+config = BackendConfig(ENV.config_file_path)
 repository_collection = RepositoryCollection(config.persistence_type)
 mediator = WebFeatureMediator(repository_collection)
 
@@ -320,7 +320,7 @@ Pros
 
 - follows clean architecture
 - makes use of the mediator pattern
-  - short app.py code
+  - short app.py code (also low coupling)
 
 Cons
 
