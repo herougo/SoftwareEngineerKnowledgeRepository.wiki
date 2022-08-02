@@ -127,7 +127,7 @@ class FeatureMediator:
   def _build_handler(self, feature_logic_name):
     config = FEATURE_LOGIC_MAP[feature_logic_name]
     kwargs = {
-      arg_name: self._full_kwargs[feature_logic_name]
+      arg_name: self._full_kwargs[arg_name]
       for arg_name in config.handler_ctor_args
     }
     return config.handler_class(**kwargs)
