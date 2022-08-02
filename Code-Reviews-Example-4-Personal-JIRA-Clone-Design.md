@@ -319,6 +319,8 @@ def create_issue():
 Pros
 
 - follows clean architecture
+- makes use of the mediator pattern
+  - short app.py code
 
 Cons
 
