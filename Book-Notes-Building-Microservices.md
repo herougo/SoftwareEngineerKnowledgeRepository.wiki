@@ -82,7 +82,38 @@ Alternatives to Business Domain Boundaries
 - volatility: extracting logic with frequent change
 - data: nature of the data (e.g. hiding sensitive information from some microservices)
 - technology: need to use different technology for a specific microservice
-- orgnizational
+- organizational
 
+### Chapter 3: Splitting the Monolith
 
+Advice for splitting a monolith
+
+- have a specific goal in mind (not just "we want microservices")
+- migrate incrementally
+- have a clear understanding of the domain before migrating
+
+(choosing what to decompose first)
+
+Decomposition by layer
+
+- code first (most common)
+  - monolith and microservice both point to a single DB
+- data first
+
+Useful Decompositional Patterns
+
+- Strangler Fig Pattern
+  - wrapper around monolith and the microservice, which basically routes traffic to either the microservice or the monolith
+- parallel run
+  - run both in parallel and compare results
+- feature toggle
+  - e.g. toggle between using monolith and the microservice
+
+Data Decomposition Concerns
+
+- performance (e.g. what if you need to a join across microservices?)
+- data integrity (e.g. can't have a foreign key constraint across microservices)
+- transactions (e.g. can't rely on ACID properties in a distributed system)
+- tooling ???
+- reporting database: ???
 
