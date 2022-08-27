@@ -55,3 +55,34 @@ Where microservices work well
 - Software as a service (SaaS) applications
 - organizations looking to provide services to their customers over a variety of new channels (what does channel mean in this context???)
 
+### Chapter 2: How to Model Microservices
+
+What makes a good microservice boundary?
+
+- information hiding (has benefits of improved development time, comprehensibility, and flexibility)
+- high cohesion: related code should live together
+- low coupling: a change in one service should not require a change in another (that's the point of microservices)
+
+Types of coupling (ordered from low to high)
+
+- domain: microservice A uses microservice B to make use B's functionality (largely unavoidable)
+- pass-through: microservice A passes data to microservice B solely because it needs to be used by another microservice further downstream (i.e. microservice C)
+  - (gives examples which would be good to read)
+- common: when 2 or more microservices make use of a common set of data
+- content: upstream service reaches the internals of a downstream service and changes its internal state (e.g. directly accessing and changing another microservice's DB)
+
+(DDD overview)
+
+(Mapping Aggregates and Bounded Contexts to Microservices)
+
+(The Case for DDD for Microservices)
+
+Alternatives to Business Domain Boundaries
+
+- volatility: extracting logic with frequent change
+- data: nature of the data (e.g. hiding sensitive information from some microservices)
+- technology: need to use different technology for a specific microservice
+- orgnizational
+
+
+
