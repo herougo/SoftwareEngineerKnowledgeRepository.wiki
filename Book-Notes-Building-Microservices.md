@@ -1,6 +1,7 @@
 ### Chapter 1: What Are Microservices?
 
 **Information hiding**: means hiding as much information as possible
+
 **Independent deployability**: means we can make a change to a microservice and deploy it without needing to deploy any other microservices
 
 Tips for microservices
