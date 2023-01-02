@@ -79,3 +79,7 @@ Nick Chapsas guidelines (C#)
      - be wary of class files being > lines
 8. no classes with more than 2 instance variables
 9. No getters/setters/properties
+
+# Undecided
+
+- place for utils which should be private to that package
