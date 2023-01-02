@@ -31,7 +31,7 @@ Reviewing Code - Clement - https://www.youtube.com/watch?v=1Ge__2Yx_XQ
   - unecessary computation (ie unzip dict and back)
   - changing a function and forgetting to update other places that use it
   - hacky solution (the tests pass, but it does not address the real feature)
-  - using `thing.get('stuff', '')` instead of `(thing.get('stuff') or '')`
+  - mistake of using `thing.get('stuff', '')` instead of `(thing.get('stuff') or '')`
 - hard to read
   - missing comments
   - overly pythonic
