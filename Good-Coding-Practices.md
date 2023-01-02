@@ -1,3 +1,29 @@
+# PR Process Guidelines
+
+Reviewing Code Ideas from Me
+
+- leave comments in a nice way
+  - suggested
+    - "I'd recommend making this magic variable a global constant." or "I think this magic variable should be a global constant."
+    - "There is an unnecessary amount of computation occurring by zipping and unzipping the lists. Can you fix that?"
+    - "Why is this line here? This isn't actionable, I'm just asking for clarity."
+  - not recommended
+    - "Make this magic variable a global constant."
+
+Submitting code - Clement - https://www.youtube.com/watch?v=1Ge__2Yx_XQ
+
+- minimize the amount of code you submit in 1 code review (ideally 10-100)
+  - large code diffs become very difficult to review
+  - if the feature requires lots of changes, break it up into multiple PRs
+- leave a good description (e.g. describe the context/learnings behind a bug investigation, screenshots for frontend changes, include commands used to run generated code, etc)
+- consider pre-emptive comments in PR for non-obvious parts of the changes to help the reviewer
+
+Reviewing Code - Clement - https://www.youtube.com/watch?v=1Ge__2Yx_XQ
+
+- communicate well (e.g. explain well in your feedback, make it clear how much you want the change, etc)
+- know what the approve procedure is (e.g. approve only after comments addressed)
+- know when to take discussion offline
+
 # Example PR comments
 
 - basic
