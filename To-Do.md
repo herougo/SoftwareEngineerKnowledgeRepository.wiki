@@ -26,6 +26,16 @@
   - python backend
   - C# backend
   - ASP .Net
+- Oreilly educational materials
+  - clean code fundamentals
+  - design patterns in the real world
+  - software architecture fundamentals
+  - ddd distilled
+  - event-driven microservices
+  - principles of microservices
+  - serverless fundamentals for ...
+  - microservices antipatterns
+  - software architecture patterns
 
 ### JIRA-like Tasks
 
