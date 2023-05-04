@@ -1,0 +1,4 @@
+While Front-End isn't my main goal for what I want to work on, it is valuable and I would like to learn more about it. I would also learn more about how to become a "Rapid Prototype Developer for Productivity Apps". Here are the main topics.
+
+- [JavaScript](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/JavaScript)
+- [Expert Rapid Front-End Prototype Developer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Expert-Rapid-Front-End-Prototype-Developer)
