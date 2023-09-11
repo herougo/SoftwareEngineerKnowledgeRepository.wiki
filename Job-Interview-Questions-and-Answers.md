@@ -1,3 +1,5 @@
+## Agile
+
 ### What is Agile?
 
 - project management approach
@@ -29,3 +31,16 @@ method of delivering apps by using automation
 Sources
 
 - https://www.redhat.com/en/topics/devops/what-is-ci-cd
+
+## Software Design Principles
+
+### What is SOLID?
+
+- Single-responsibility: a class should do one thing and therefore it should have only a single reason to change.
+- Open-Closed
+- Liskov Substitution
+- Interface Segregation
+- Dependency Inversion
+
+
+
