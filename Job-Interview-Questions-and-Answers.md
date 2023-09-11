@@ -37,10 +37,14 @@ Sources
 ### What is SOLID?
 
 - Single-responsibility: a class should do one thing and therefore it should have only a single reason to change.
-- Open-Closed
-- Liskov Substitution
-- Interface Segregation
-- Dependency Inversion
+- Open-Closed: classes should be open for extension (adding new functionality) and closed to modification (changing an existing class)
+  - (we should be able to add new functionality without touching existing code for the class)
+- Liskov Substitution: subclasses should be substitutable for their base classes
+  - (e.g. square extending rectangle may break area tests written for rectangle)
+- Interface Segregation: many client-specific interfaces are better than one general-purpose interface. Clients should not be forced to implement a function they do no need.
+- Dependency Inversion: our classes should depend upon interfaces or abstract classes instead of concrete classes and functions
 
+Source:
 
+- https://www.freecodecamp.org/news/solid-principles-explained-in-plain-english/
 
