@@ -455,3 +455,18 @@ What is the difference between a load balancer and a reverse proxy?
 ### Application Layer and Microservices
 
 ![Web/Application Layer Separation](https://raw.githubusercontent.com/donnemartin/system-design-primer/master/images/yB5SYwm.png)
+
+### Database
+
+(repeat)
+
+**Federation** (or functional partitioning) splits up databases by function. For example, instead of a single, monolithic database, you could have three databases: forums, users, and products.
+**Denormalization** - Redundant copies of the data are written in multiple tables to avoid expensive joins. This attempts to improve read performance at the expense of some write performance.
+
+Disadvantage(s): denormalization
+
+- Data is duplicated.
+- Constraints can help redundant copies of information stay in sync, which increases complexity of the database design.
+- A denormalized database under heavy write load might perform worse than its normalized counterpart.
+
+**SQL Tuning**: process of improving SQL statement performance in a measurable way. See https://github.com/donnemartin/system-design-primer#sql-tuning for examples.
