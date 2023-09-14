@@ -44,9 +44,9 @@
   - [x] (2h) Performance to Availability vs consistency
   - [x] (2h) Consistency Patterns to Domain name system
   - [x] (2h) Content Delivery Network to Load Balancer
-  - [ ] (2h) Reverse Proxy (web server) to application layer
-  - [ ] (2h) DB: relational
-  - [ ] (2h) DB: NoSQL
+  - [x] (2h) Reverse Proxy (web server) to application layer
+  - [x] (2h) DB: relational
+  - [x] (2h) DB: NoSQL
   - [ ] (2h) cache
   - [ ] (2h) asynchronism
   - [ ] (2h) communication
