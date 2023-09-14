@@ -509,3 +509,8 @@ A worker picks up the job from the queue, processes it, then signals the job is 
 (OSI 7-layer model image)
 
 (HTTP verbs such as GET, POST, PUT, DELETE, PATCH, etc)
+
+(TCP)
+(UDP - for video calls, real-time video games, etc)
+(Remote procedure call)
+(REST)
