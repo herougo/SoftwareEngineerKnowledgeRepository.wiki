@@ -47,10 +47,10 @@
   - [x] (2h) Reverse Proxy (web server) to application layer
   - [x] (2h) DB: relational
   - [x] (2h) DB: NoSQL
-  - [ ] (2h) cache
-  - [ ] (2h) asynchronism
+  - [x] (2h) cache
+  - [x] (2h) asynchronism
   - [ ] (2h) communication
-  - [ ] (2h) security
+  - [x] (2h) security
 - (23h) https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
   - [ ] (1h) README
   - [ ] (2h) x11 question attempt and answer review
