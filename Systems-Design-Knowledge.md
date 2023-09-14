@@ -452,4 +452,6 @@ What is the difference between a load balancer and a reverse proxy?
   - https://serverfault.com/questions/127021/what-is-the-difference-between-load-balancer-and-reverse-proxy
 - reverse proxy has extra benefits (e.g. security) whereas the load balancer simply distributes load
 
+### Application Layer and Microservices
+
 ![Web/Application Layer Separation](https://raw.githubusercontent.com/donnemartin/system-design-primer/master/images/yB5SYwm.png)
