@@ -492,3 +492,20 @@ Kinds of cache
 - Application caching
   - Fully-formed serializable objects
   - Fully-rendered HTML
+
+### Asynchronism
+
+**Message queues** receive, hold, and deliver messages. If an operation is too slow to perform inline, you can use a message queue with the following workflow:
+
+An application publishes a job to the queue, then notifies the user of job status
+A worker picks up the job from the queue, processes it, then signals the job is complete
+
+**Task queue**: Tasks queues receive tasks and their related data, runs them, then delivers their results.
+
+**Back pressure**: clients get a server busy or HTTP 503 status code to try again later (used when queue fills up memory)
+
+### Communication
+
+(OSI 7-layer model image)
+
+(HTTP verbs such as GET, POST, PUT, DELETE, PATCH, etc)
