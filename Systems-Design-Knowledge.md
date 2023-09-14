@@ -479,3 +479,16 @@ NoSQL is a collection of data items represented in a key-value store, document s
 - Document store: (Abstraction: key-value store with documents stored as values)
 - Wide column store: (nested map ColumnFamily<RowKey, Columns<ColKey, Value, Timestamp>>) ![Wide Column Store](https://raw.githubusercontent.com/donnemartin/system-design-primer/master/images/n16iOGk.png)
 - Graph database (Abstraction: graph)
+
+### Caching
+
+Kinds of cache
+
+- Client (e.g. OS, browser)
+- Content Delivery Network (CDN)
+- Database caching
+  - row level
+  - query level
+- Application caching
+  - Fully-formed serializable objects
+  - Fully-rendered HTML
