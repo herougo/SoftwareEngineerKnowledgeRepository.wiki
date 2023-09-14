@@ -470,3 +470,12 @@ Disadvantage(s): denormalization
 - A denormalized database under heavy write load might perform worse than its normalized counterpart.
 
 **SQL Tuning**: process of improving SQL statement performance in a measurable way. See https://github.com/donnemartin/system-design-primer#sql-tuning for examples.
+
+#### NoSQL
+
+NoSQL is a collection of data items represented in a key-value store, document store, wide column store, or a graph database.
+
+- Key-value store: (Abstraction: hash table)
+- Document store: (Abstraction: key-value store with documents stored as values)
+- Wide column store: (nested map ColumnFamily<RowKey, Columns<ColKey, Value, Timestamp>>) ![Wide Column Store](https://raw.githubusercontent.com/donnemartin/system-design-primer/master/images/n16iOGk.png)
+- Graph database (Abstraction: graph)
