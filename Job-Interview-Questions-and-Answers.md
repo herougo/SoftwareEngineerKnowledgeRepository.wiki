@@ -57,3 +57,24 @@ Source:
 - **Encapsulation** - it is the technique of making state private
 - **Polymorphism** - when you can treat an object as a generic version of something, but when you access it, the code determines which exact type it is and calls the associated code (e.g. array of Vehicles which can have subclass type Car).
 virtual keyword for C++
+
+## REST
+
+### What is RPC? Vs REST?
+
+- Remote Procedure Call (RPC) and REST are two architectural styles in API design.
+- Both use HTTP as the underlying protocol.
+- RPC focuses on functions or actions, while REST focuses on resources or objects.
+- Examples:
+  - RPC: POST addProduct, POST getProduct
+  - REST: POST products, GET products/123
+
+Source:
+
+- https://aws.amazon.com/compare/the-difference-between-rpc-and-rest/#:~:text=In%20Remote%20Procedure%20Call%20(RPC,on%20a%20specific%20server%20resource.
+
+What is gRPC?
+
+- **gRPC** - specific implementation of RPC with optimizations (e.g. uses Protobuf by default, uses HTTP 2, etc)
+  - gRPC, unlike REST, was designed specifically to allow developers to create high-performance APIs for microservice architectures across distributed data centers. 
+
