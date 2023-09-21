@@ -48,3 +48,12 @@ Source:
 
 - https://www.freecodecamp.org/news/solid-principles-explained-in-plain-english/
 
+## Object-Oriented Programming
+
+- **protected keyword** - makes method or field accessible to the same class or subclasses
+- **private keyword** - makes method or field accessible to the same class (not subclasses)
+- **Abstraction** - "abstract" away complexity with simple functionality and hide implementation details the people doesn't need to know about when using the class
+  - analogy: user of a TV remote doesn't need to to understand how a TV turns on to use it
+- **Encapsulation** - it is the technique of making state private
+- **Polymorphism** - when you can treat an object as a generic version of something, but when you access it, the code determines which exact type it is and calls the associated code (e.g. array of Vehicles which can have subclass type Car).
+virtual keyword for C++
