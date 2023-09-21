@@ -81,3 +81,47 @@ Source:
 Source:
 
 - https://aws.amazon.com/compare/the-difference-between-grpc-and-rest/#:~:text=In%20gRPC%2C%20one%20component%20(the,updates%20data%20on%20the%20server.
+
+## Databases
+
+### Rough Notes
+
+NoSQL
+
+Document store (e.g. MongoDB)
+
+What can you do with MongoDB?
+
+- insert documents (key-value pairs)
+- query documents (including and, or, greater than, etc)
+- update documents
+
+## Systems Design
+
+### Rough Notes
+
+**Consistency**  = getting the right answer (or error if not possible) consistently
+
+- weak consistency - best attempt approach (e.g. video calls)
+- strong consistency - synchronous (e.g. SQL DB, file systems)
+
+Availability
+
+- failover
+  - active passive (aka master-slave)
+  - active active (aka master-master)
+
+(why is it called weak consistency?)
+
+### What is a CDN? Push vs Pull?
+
+Content delivery network is a network of servers around the world to ensure that data gets returned from a nearby server geographically. These servers are kind of like a cache for the content.
+
+- **Push CDN** - developers push content to the CDN which populates the servers
+- **Pull CDN** - CDN servers retrieve resource from origin server when missing
+
+## Other
+
+**Integration Tests** - (testing how modules interact together)
+**Unit Tests** - (testing a particular module)
+**Regression Tests** - tests that ensure no regression (e.g. tests for bug fixes)
