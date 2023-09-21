@@ -117,7 +117,7 @@ Availability
 
 Content delivery network is a network of servers around the world to ensure that data gets returned from a nearby server geographically. These servers are kind of like a cache for the content.
 
-- **Push CDN** - developers push content to the CDN which populates the servers
+- **Push CDN** - developers push content to the origin server which automatically populates the servers
 - **Pull CDN** - CDN servers retrieve resource from origin server when missing
 
 ## Other
