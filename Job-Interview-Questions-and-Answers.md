@@ -73,8 +73,11 @@ Source:
 
 - https://aws.amazon.com/compare/the-difference-between-rpc-and-rest/#:~:text=In%20Remote%20Procedure%20Call%20(RPC,on%20a%20specific%20server%20resource.
 
-What is gRPC?
+### What is gRPC?
 
 - **gRPC** - specific implementation of RPC with optimizations (e.g. uses Protobuf by default, uses HTTP 2, etc)
   - gRPC, unlike REST, was designed specifically to allow developers to create high-performance APIs for microservice architectures across distributed data centers. 
 
+Source:
+
+- https://aws.amazon.com/compare/the-difference-between-grpc-and-rest/#:~:text=In%20gRPC%2C%20one%20component%20(the,updates%20data%20on%20the%20server.
