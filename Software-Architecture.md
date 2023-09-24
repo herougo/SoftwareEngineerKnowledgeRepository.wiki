@@ -120,15 +120,19 @@ Thoughts
 
 ### My Implementation
 
+Status: Work In Progress
+
+- problem: How does MVCEventManager work?
+
 ```python
 controller = GameController()
 controller.run()
 
-class EventUtilizer:
+class EventReceiver:
   def notify(self, event):
     pass
 
-class GameController(EventUtilizer):
+class GameController(EventReceiver):
   def __init__(self):
     self._event_manager = MVCEventManager()
     self._model = GameModel(self._event_manager)
