@@ -11,6 +11,7 @@
   - [Code Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews)
   - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
   - [Books](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Books-Learned)
+  - [C#](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp)
   - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
 - [Job Interview Questions and Answers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Interview-Questions-and-Answers)
 - [Unanswered Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unanswered-Questions)
