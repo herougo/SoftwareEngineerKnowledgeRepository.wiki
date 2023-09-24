@@ -26,7 +26,7 @@ class AnimalV2 {
    public virtual void eat() {...}
 }
 class FlyingAnimalV2 : AnimalV2 {
-   public void eat() {...}
+   public virtual void eat() {...}
 }
 
 AnimalV2 a = new FlyingAnimalV2();
