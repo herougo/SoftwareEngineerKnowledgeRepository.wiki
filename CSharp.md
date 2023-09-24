@@ -15,6 +15,7 @@ class FlyingAnimal : IAnimal {
 
    public void Eat() {
        _stomachContents += 1;
+       int localVar = 0;
        Mood = "happy";
    }
 }
