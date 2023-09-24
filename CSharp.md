@@ -1,5 +1,25 @@
 # C#
 
+## Style Guide
+
+https://google.github.io/styleguide/csharp-style.html
+
+```C#
+interface IAnimal {
+    public void Eat();
+}
+
+class FlyingAnimal : IAnimal {
+   private int _stomachContents;
+   public string Mood;
+
+   public void Eat() {
+       _stomachContents += 1;
+       Mood = "happy";
+   }
+}
+```
+
 ## Keywords
 
 - **virtual** - used for making sure the proper version of a method is called depending on the type (see example)
