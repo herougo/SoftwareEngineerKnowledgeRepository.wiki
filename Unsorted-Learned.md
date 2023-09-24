@@ -1,11 +1,3 @@
-## C#
-
-- C# extension methods all you to add functions like i.GreaterThan(0);
-- Keyboard shortcuts
-  - extract method - highlight and Ctrl+R Ctrl+M (refactor method)
-  - property - type "prop" then hit tab twice
-    - also works for "ctor" and "dtor"
-
 ## Python - Asyncio
 
 - mixing asyncio with decorators: https://stackoverflow.com/questions/42043226/using-a-coroutine-as-decorator
