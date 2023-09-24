@@ -1,4 +1,4 @@
-### Clean Architecture (Uncle Bob)
+## Clean Architecture (Uncle Bob)
 
 - (optional) https://www.youtube.com/watch?v=o_TH-Y78tt4
 
@@ -95,3 +95,46 @@ Cons
 
 - Can make coding more difficult (especially in python). Let's say you want to use Datadog to do some logging. Traditionally, you would create a datadog_logging.py file and write your logger wrapper, create a global variable as an instance of that wrapper class, then import that global variable whenever you need to log something. However, this goes against the clean architecture paradigm (I think) because you're depending on something from the outermost layer. Furthermore, if you try dependency injection, well now you need to pass around this logger everywhere in the arguments.
   - I think this is mainly done for Java, and in python, which has much more flexibility, this makes coding more difficult.
+
+
+## Model-View-Controller
+
+### wesleywerner's Implementation
+
+This implementation of a python game using MVC uses an EventManager to manage the events. 
+
+https://github.com/wesleywerner/mvc-game-design
+
+```python
+ev = EventManager()
+model = GameModel(ev)                  # ev register listener
+controller = GameController(ev, model) # ev register listener
+view = GameView(ev, model)             # ev register listener
+model.run()
+```
+
+Thoughts
+
+- Con: ev registers all as listeners
+- I think the config setup of event management should live inside the controller
+
+### My Implementation
+
+```python
+controller = GameController()
+controller.run()
+
+class EventUtilizer:
+  def notify(self, event):
+    pass
+
+class GameController(EventUtilizer):
+  def __init__(self):
+    self._event_manager = MVCEventManager()
+    self._model = GameModel(self._event_manager)
+    self._view = GameView(self._event_manager)
+    self._event_manager.register_mvc(model, view, self)
+    # controller -> model -> view
+
+  def register_click(self):
+    pass
