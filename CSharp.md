@@ -29,6 +29,9 @@ class FlyingAnimal : IAnimal {
 - **internal** - accessible only within files in the same assembly (e.g. dll)
 - **partial** - used to split class contents across different sections/files
 - **sealed** - classes cannot inherit this class (e.g. `sealed class SealedClass`)
+- **ref** - like C++ reference (even setting the argument to something else changes what was passed into the function)
+- **in** - used to state that a parameter cannot be modified by the method (i.e. overwritten parameter)
+- **out** - used to state that a parameter MUST be modified by the method (useful for returning multiple values)
 
 ## virtual
 
@@ -134,6 +137,74 @@ Notes:
 Source:
 
 - https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods
+
+## in, out, and ref
+
+### ref
+
+class ReferenceTypeExample
+{
+  static void Enroll(ref Student student)
+  {
+    // With ref, all three lines below alter the student variable outside the method.
+    student.Enrolled = true;
+    student = new Student();
+    student.Enrolled = false;
+  }
+}
+
+
+### in
+
+```C#
+class ReferenceTypeExample
+{
+  static void Enroll(in Student student)
+  {
+    // With in assigning a new object would throw an error
+    // student = new Student();
+
+    // We can still do this with reference types though
+    student.Enrolled = true;
+  }
+
+  static void Main()
+  {
+    var student = new Student
+    {
+      Name = "Susan",
+      Enrolled = false
+    };
+
+    Enroll(student);
+  }
+}
+```
+
+### out
+
+```C#
+class ReferenceTypeExample
+{
+  static void Enroll(out Student student)
+  {
+    //We need to initialize the variable in the method before we can do anything
+    student = new Student();
+    student.Enrolled = false;
+  }
+
+  static void Main()
+  {
+    Student student;
+
+    Enroll(out student); // student will be equal to the value in Enroll. Name will be null and Enrolled will be false.
+  }
+}
+```
+
+Source:
+
+- https://www.pluralsight.com/guides/csharp-in-out-ref-parameters
 
 ## Unsorted
 
