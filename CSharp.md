@@ -106,6 +106,9 @@ interface IAnimal
 
 ## Extension Methods
 
+They look like they're methods of the class, but they are defined elsewhere.
+
+```C#
 namespace ExtensionMethods
 {
     public static class MyStringExtensions
@@ -122,6 +125,15 @@ namespace ExtensionMethods
 string s = "Hello Extension Methods";
 int i = s.WordCount();
 */
+```
+
+Notes:
+
+- If we have `Class1 c = new SubClassOfClass1(); c.MyExtensionMethod();`, the Class1 implementation is used.
+
+Source:
+
+- https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/extension-methods
 
 ## Unsorted
 
