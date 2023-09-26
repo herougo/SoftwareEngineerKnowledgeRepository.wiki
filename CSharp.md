@@ -104,6 +104,25 @@ interface IAnimal
 }
 ```
 
+## Extension Methods
+
+namespace ExtensionMethods
+{
+    public static class MyStringExtensions
+    {
+        public static int WordCount(this string str)
+        {
+            return str.Split(new char[] { ' ', '.', '?' },
+                             StringSplitOptions.RemoveEmptyEntries).Length;
+        }
+    }
+}
+
+/*
+string s = "Hello Extension Methods";
+int i = s.WordCount();
+*/
+
 ## Unsorted
 
 - C# extension methods all you to add functions like i.GreaterThan(0);
