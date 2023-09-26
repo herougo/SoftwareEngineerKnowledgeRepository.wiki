@@ -29,6 +29,7 @@ class FlyingAnimal : IAnimal {
 - **internal** - accessible only within files in the same assembly (e.g. dll)
 - **partial** - used to split class contents across different sections/files
 - **sealed** - classes cannot inherit this class (e.g. `sealed class SealedClass`)
+- **read-only** - cannot be modified after the field is initialized at run-time (different from const)
 - **ref** - like C++ reference (even setting the argument to something else changes what was passed into the function)
 - **in** - used to state that a parameter cannot be modified by the method (i.e. overwritten parameter)
 - **out** - used to state that a parameter MUST be modified by the method (useful for returning multiple values)
