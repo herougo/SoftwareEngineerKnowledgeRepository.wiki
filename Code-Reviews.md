@@ -4,3 +4,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 2. [Sandi Metz PatentJob](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-2-Sandi-Metz-PatentJob)
 3. [Personal C++ CS 246 Chess Game](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-3-Personal-CS-246-Chess-Game)
 4. [Personal JIRA Clone Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-4-Personal-JIRA-Clone-Design)
+5. [Observer Pattern Refactoring](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Observer-Pattern-Refactoring)
