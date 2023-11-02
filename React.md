@@ -187,3 +187,31 @@ When the state depends on the previous state and you want to call setState, pass
 
 ### Methods as Props
 
+Parent
+
+```JavaScript
+<ChildComponent greetHandler={this.greetParent} />
+```
+
+Child
+
+```JavaScript
+...
+<button onCLick={props.greetHandler}>Greet Parent</button>
+...
+```
+
+### List Rendering and Keys
+
+- key is needed when rendering lists due to how React checks to see what needs to be re-rendered
+
+```JavaScript
+const personList = persons.map(person => <Person key={person.id} person={person} />)
+return <div>{personList}</div>
+```
+
+When acceptable to use index as key?
+
+1) Items do not have a unique ID
+2) List is static (won't change)
+3) List will never be reordered or filtered
