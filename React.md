@@ -275,11 +275,13 @@ Can use textarea, select
 - **Mounting**: when an instance of a component is being created and inserted into the DOM
   - constructor, static getDerivedStateFromProps, render, and componentDidMount
 - **Updating**: When a component is being re-rendered as a result of changes to either its props or state
-  - static getDerivedStateFromProps, should ComponentUpdate, render, getSnapshotBeforeUpdate, and componentDIdUpdate
+  - static getDerivedStateFromProps, shouldComponentUpdate, render, getSnapshotBeforeUpdate, and componentDidUpdate
 - **Unmounting**: When a component is being removed from the DOM
   - componentWillUnmount
 - **Error Handling**: When there is an error during rendering in a lifecycle method, or in the constructor of any child component
   - getDerivedStateFromError, and componentDidCatch
+
+Mounting
 
 | Method   | Use | Do | Don't |
 | -------- | --- | -- | ----- |
@@ -298,3 +300,15 @@ Order of Methods
 6) Child render
 7) Child componentDidMount
 8) Parent componentDidMount
+
+Updating
+
+| Method   | Use | Do | Don't |
+| -------- | --- | -- | ----- |
+| static getDerivedStateFromProps | called every time a component is re-rendered | - set state | - cause side effects |
+| shouldComponentUpdate | self-explanatory | - performance optimization | - cause side effects |
+| render | (see previous table) | (see previous table) | (see previous table) |
+| getSnapshotBeforeUpdate | called right before changes from the virtual DOM are reflected in the DOM | - capture some info from the DOM | |
+| componentDidUpdate (prevProps, prevState, snapshot) | called after the render finished | cause side effects | |
+
+- static getDerivedStateFromProps is rarely used in the update lifecycle
