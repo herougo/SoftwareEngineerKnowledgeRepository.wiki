@@ -283,7 +283,7 @@ Can use textarea, select
 
 | Method   | Use | Do | Don't |
 | -------- | --- | -- | ----- |
-| constructor | initialize state <br> bind event handlers | cause side effects (e.g. HTTP requests) |
-| static getDerivedStateFromProps | when state depends on changes in props over time | set state | cause side effects |
-| render | only required method | read props and state and return JSX | change state, make Ajax calls, or interact with the DOM
-| componentDidMount | invoked after a component and all of its children components have been rendered to the DOM | cause side effects | |
+| constructor | - initialize state <br> - bind event handlers | - cause side effects (e.g. HTTP requests) |
+| static getDerivedStateFromProps | when state depends on changes in props over time | - set state | - cause side effects |
+| render | only required method | - read props and state and return JSX | - change state, make Ajax calls, or interact with the DOM
+| componentDidMount | invoked after a component and all of its children components have been rendered to the DOM | - cause side effects | |
