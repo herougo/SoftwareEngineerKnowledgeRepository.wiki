@@ -78,7 +78,7 @@ note the following
 - this code should set the greeting from "Welcome" to "Hello" when a button is clicked
 - access of `props.name`
 - state of greeting (constructor and this.state.greeting)
-- never modify `this.state` outside the constructor
+- never modify `this.state` outside the constructor (use this.setState instead)
 - button onClick methods
   - avoid approach 3 because of performance issues
   - react docs recommend approach 4 or 5
@@ -167,7 +167,7 @@ export default Hello;
 ### Props
 
 - (See above)
-- props are immutable
+- props are immutable in a component
 
 ### State
 
@@ -281,6 +281,9 @@ Can use textarea, select
 - **Error Handling**: When there is an error during rendering in a lifecycle method, or in the constructor of any child component
   - getDerivedStateFromError, and componentDidCatch
 
-| Method   | Do | Don't |
-| -------- | -- | ----- |
+| Method   | Use | Do | Don't |
+| -------- | --- | -- | ----- |
 | constructor | initialize state <br> bind event handlers | cause side effects (e.g. HTTP requests) |
+| static getDerivedStateFromProps | when state depends on changes in props over time | set state | cause side effects |
+| render | only required method | read props and state and return JSX | change state, make Ajax calls, or interact with the DOM
+| componentDidMount | invoked after a component and all of its children components have been rendered to the DOM | cause side effects | |
