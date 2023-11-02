@@ -92,11 +92,15 @@ export default Welcome;
 
 ### Functional Components
 
+Use
+
 ```JavaScript
 <Hello name="Bruce">
   <div>child</div>
 </Hello>
 ```
+
+Definition
 
 ```JavaScript
 import React from 'react';
