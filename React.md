@@ -215,3 +215,44 @@ When acceptable to use index as key?
 1) Items do not have a unique ID
 2) List is static (won't change)
 3) List will never be reordered or filtered
+
+### CSS
+
+myStyle.css
+
+```CSS
+.primary {
+    color: orange
+}
+```
+
+appStyles.module.css
+
+```CSS
+.error {
+    color: red
+}
+```
+
+Stylesheet.js
+
+```JavaScript
+...
+import './myStyle.css'  # children components also see this (can lead to conflicts)
+import styles from './appStyles.module.css'
+
+const heading = {
+    fontSize: '72px',
+    color: 'blue'
+}
+
+function StyleSheet() {
+    return <div>
+        <h1 className='primary'>Stylesheets</h1>
+        <h1 style={heading}>Inline</h1>
+        <h1 className='styles.error'>Modules</h1>
+    </div>
+}
+
+...
+```
