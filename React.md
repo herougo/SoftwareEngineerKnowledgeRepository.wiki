@@ -53,3 +53,10 @@ Creates a project with the following (and more):
     - Better performance
     - Easier to test
     - source: https://www.geeksforgeeks.org/why-it-is-recommended-to-use-functional-components-over-class-components/
+
+### Keyboard Shortcuts
+
+- install the "JS JSX Snippets Extension" in VS Code
+
+1) rfc + tab -> functional component
+2) rcc + tab -> class component
