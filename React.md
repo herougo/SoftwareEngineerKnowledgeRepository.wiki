@@ -28,3 +28,28 @@ function sum(...theArgs) {                         // rest operator
 var x, y;
 [x, y] = [10, 20];                                 // destructuring assignment
 ```
+
+### npx
+
+```
+npx create-react-app <project_name>
+```
+
+Creates a project with the following (and more):
+
+- public/index.html
+  - shouldn't need to modify this file
+- public/manifest.json
+- package.json
+  - contains dependencies
+- src
+
+### Components
+
+- You can create class and functional components
+- Tip: use functional components as much as possible
+  - why?
+    - Easier to understand (no added complexity of lifecycle methods, state, and this binding)
+    - Better performance
+    - Easier to test
+    - source: https://www.geeksforgeeks.org/why-it-is-recommended-to-use-functional-components-over-class-components/
