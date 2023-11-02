@@ -73,14 +73,59 @@ Use
 
 Definition
 
+note the following
+
+- this code should set the greeting from "Welcome" to "Hello" when a button is clicked
+- access of `props.name`
+- state of greeting (constructor and this.state.greeting)
+- never modify `this.state` outside the constructor
+- button onClick methods
+  - avoid approach 3 because of performance issues
+  - react docs recommend approach 4 or 5
+
+
 ```JavaScript
 import React, { Component } from 'react';
 
 class Welcome extends Component {
+    constructor() {
+        super()
+        this.state = {
+            greeting: 'Welcome'
+        }
+        this.clickHandler2 = this.clickHandler2.bind(this)
+    }
+
+    clickHandler1() {
+        const callback = () {
+            console.log(this.state.greeting);
+        }
+        this.setState({
+            greeting: 'Hello'
+        }, callback)
+    }
+
+    clickHandler2() {
+        this.setState({
+            greeting: 'Hello'
+        })
+    }
+
+    clickHandler3 = () => {
+        this.setState({
+            greeting: 'Hello'
+        })
+    }
+
     render() {
         return (
             <div>
-                <h1>Hello {this.props.name}</h1>
+                <h1>{this.state.greeting} {this.props.name}</h1>
+                <button onClick={() => this.clickHandler1()}>Say Hello Instead 1</button>    {/* works */}
+                <button onClick={this.clickHandler1}>Say Hello Instead 2</button>            {/* doesn't work */}
+                <button onClick={this.clickHandler1.bind(this)}>Say Hello Instead 3</button> {/* works */}
+                <button onClick={this.clickHandler2.bind(this)}>Say Hello Instead 4</button> {/* works */}
+                <button onClick={this.clickHandler3}>Say Hello Instead 5</button>            {/* works */}
                 {this.props.children}
             </div>
         );
@@ -106,6 +151,8 @@ Definition
 import React from 'react';
 
 const Hello = (props) => {  // can omit props on this line if not needed
+    // alternatively use below
+    // const {name} = props;
     return (
         <div>
             <h1>Hello {props.name}</h1>
@@ -116,3 +163,27 @@ const Hello = (props) => {  // can omit props on this line if not needed
 
 export default Hello;
 ```
+
+### Props
+
+- (See above)
+- props are immutable
+
+### State
+
+When the state depends on the previous state and you want to call setState, pass a function to setState. This is because otherwise, React might group multiple calls together and do them all in one go.
+
+```JavaScript
+    ...
+    increment() {
+        const countIncrementer = (prevState, props) => ({
+            count: prevState.count + 1
+        })
+        this.setState(countIncrementer);
+    }
+    ...
+
+```
+
+### Methods as Props
+
