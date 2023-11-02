@@ -283,5 +283,4 @@ Can use textarea, select
 
 | Method   | Do | Don't |
 | -------- | -- | ----- |
-| constructor | initialize state | cause side effects (e.g. HTTP requests) |
-| | bind event handlers | |
+| constructor | initialize state <br> bind event handlers | cause side effects (e.g. HTTP requests) |
