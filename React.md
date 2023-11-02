@@ -60,3 +60,55 @@ Creates a project with the following (and more):
 
 1) rfc + tab -> functional component
 2) rcc + tab -> class component
+
+### Class Components
+
+Use
+
+```JavaScript
+<Welcome name="Bruce">
+  <div>child</div>
+</Welcome>
+```
+
+Definition
+
+```JavaScript
+import React, { Component } from 'react';
+
+class Welcome extends Component {
+    render() {
+        return (
+            <div>
+                <h1>Hello {this.props.name}</h1>
+                {this.props.children}
+            </div>
+        );
+    }
+}
+
+export default Welcome;
+```
+
+### Functional Components
+
+```JavaScript
+<Hello name="Bruce">
+  <div>child</div>
+</Hello>
+```
+
+```JavaScript
+import React from 'react';
+
+const Hello = (props) => {  // can omit props on this line if not needed
+    return (
+        <div>
+            <h1>Hello {props.name}</h1>
+            {props.children}
+        </div>
+    );
+}
+
+export default Hello;
+```
