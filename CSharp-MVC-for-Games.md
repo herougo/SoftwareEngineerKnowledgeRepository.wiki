@@ -25,7 +25,7 @@ public class Model: MvcComponent {
     ...
     EventSender = MvcEventSender(this);
   }
-  void SendEvent(Event ev) {
+  public void SendEvent(Event ev) {
     EventSender.SendEvent(ev);
   }
   ...
