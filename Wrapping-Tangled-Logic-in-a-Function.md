@@ -1,4 +1,5 @@
 Consider the following code.
+
 ```python
 a, b = None, None
 try:
@@ -18,6 +19,7 @@ We want to write a function compute_a_and_b, which does the work of computing a 
 - We want to make sure whenever we compute_b, compute_a gets called beforehand. For example, maybe instead of compute_a and compute_b, we have validate_object and write_to_db, as mentioned above.
 
 However, the following is not equivalent to the first piece of code. That is because compute_b could throw an exception before a and b are assigned.
+
 ```python
 a, b = None, None
 try:
@@ -28,6 +30,7 @@ except Exception as ex:
 ```
 
 Proposed Solution 1: EasyDict of Mutable Variables to Simulate Passing by Reference in C++.
+
 ```python
 def compute_a_and_b(mutable_variables):
   mutable_variables.a = compute_a()
