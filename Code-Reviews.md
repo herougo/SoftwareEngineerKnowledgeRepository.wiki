@@ -5,3 +5,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 3. [Personal C++ CS 246 Chess Game](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-3-Personal-CS-246-Chess-Game)
 4. [Personal JIRA Clone Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-4-Personal-JIRA-Clone-Design)
 5. [C# MVC for Games](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-MVC-for-Games)
+6. [Wrapping Tangled Logic in a Function (e.g. Attempter Class)](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Wrapping-Tangled-Logic-in-a-Function)
