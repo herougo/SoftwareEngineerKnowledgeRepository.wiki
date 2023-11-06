@@ -93,6 +93,7 @@ The final solution solves all of these problems in a unified way. I invite you t
 Final Solution: Create a class called AAndBComputeManager
 
 ````python
+
 class AAndBComputeManager:
   _a = None
   _b = None
@@ -115,6 +116,7 @@ try:
 except Exception as ex:
   if compute_manager.a:
     raise ex
+
 ```
 
 Advantages of this approach
@@ -127,6 +129,7 @@ One disadvantage of this approach is the name AAndBComputeManager, though for a 
 To address the compute-A-to-D variation of the problem, we can do the following.
 
 ```python
+
 class AToDComputeStage(Enum):
   A_TO_C = 'a_to_c'
   D = 'd'
