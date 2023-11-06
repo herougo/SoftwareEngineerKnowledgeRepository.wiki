@@ -1,21 +1,21 @@
 ```C#
 interface EventReceiver {
-  void receive(Event ev);
+  public void ReceiveEvent(Event ev);
 }
 interface EventSender {
-  void send(Event ev);
+  public void SendEvent(Event ev);
 }
 public class MvcEventReceiver : EventReceiver {
   public MvcEventReceiver(MvcComponent mvcComponent) { ... }
-  public void Receive(Event ev) { _mvcComponent.receive(ev); }
+  public void ReceiveEvent(Event ev) { _mvcComponent.ReceiveEvent(ev); }
 }
 public class MvcEventSender : EventSender {
   ...
   public MvcEventReceiver(MvcComponent mvcComponent) { ... }
   public AddSubscriber(MvcEventReceiver subscriber) { ... }
-  public void Send(Event ev) {
+  public void SendEvent(Event ev) {
     foreach (MvcEventReceiver subscriber in _subscribers) {
-      subscriber.receive(ev);
+      subscriber.ReceiveEvent(ev);
     }
   }
 }
@@ -26,7 +26,7 @@ public class Model: MvcComponent {
     EventSender = MvcEventSender(this);
   }
   void SendEvent(Event ev) {
-    EventSender.send(ev);
+    EventSender.SendEvent(ev);
   }
   ...
 }
