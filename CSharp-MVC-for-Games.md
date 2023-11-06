@@ -11,7 +11,7 @@ public class MvcEventReceiver : EventReceiver {
 }
 public class MvcEventSender : EventSender {
   ...
-  public MvcEventReceiver(MvcComponent mvcComponent) { ... }
+  public MvcEventSender() { ... }
   public AddSubscriber(MvcEventReceiver subscriber) { ... }
   public void SendEvent(Event ev) {
     foreach (MvcEventReceiver subscriber in _subscribers) {
@@ -23,7 +23,7 @@ public class Model: MvcComponent {
   ...
   public Model() {
     ...
-    EventSender = MvcEventSender(this);
+    EventSender = MvcEventSender();
   }
   public void SendEvent(Event ev) {
     EventSender.SendEvent(ev);
@@ -54,4 +54,7 @@ pros
 
 - earlier implementations had Model itself as an "event participant"
   - this decouples the event inheritance/logic from the MVC components
-- 
+
+notes
+
+- only controller and model exchange events
