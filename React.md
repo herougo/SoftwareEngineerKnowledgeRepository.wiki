@@ -279,7 +279,7 @@ Can use textarea, select
 - **Unmounting**: When a component is being removed from the DOM
   - componentWillUnmount
 - **Error Handling**: When there is an error during rendering in a lifecycle method, or in the constructor of any child component
-  - getDerivedStateFromError, and componentDidCatch
+  - static getDerivedStateFromError, and componentDidCatch
 
 Mounting
 
@@ -312,3 +312,76 @@ Updating
 | componentDidUpdate (prevProps, prevState, snapshot) | called after the render finished | cause side effects | |
 
 - static getDerivedStateFromProps is rarely used in the update lifecycle
+
+Error Handling
+
+| Method   | Use | Do | Don't |
+| -------- | --- | -- | ----- |
+| static getDerivedStateFromError(error) | ? | | |
+| componentDidCatch(error, info) | ? | | |
+
+Unmounting
+
+| Method   | Use | Do | Don't |
+| -------- | --- | -- | ----- |
+| componentWillUnmount | invoked immediately before component is destroyed | cancel network requests, remove event handlers | call setState |
+
+### Fragments
+
+- when you want to have a component with multiple elements, but don't what to wrap them in a div
+
+```JavaScript
+    ...
+    return (
+        <React.Fragment> {items.map(item => ...)} </React.Fragment>
+    )
+```
+
+Equivalent syntax for convenience
+
+```JavaScript
+    ...
+    return (
+        <> {items.map(item => ...)} </>
+    )
+```
+
+### Pure Components
+
+```JavaScript
+import React, { PureComponent } from 'react'
+
+class PureComp extends PureComponent {
+  ...
+}
+
+export default PureComp
+```
+
+Regular component
+
+- does not implement the shouldComponentUpdate method (always return true by default)
+
+Pure Component
+
+- implements shouldComponentUpdate with a shallow props/state comparison
+
+Tip
+
+- use regular components most of the time unless there is a performance hit
+
+### Memo
+
+- equivalent of Pure Component for functional components
+
+```JavaScript
+import React from 'react'
+
+function MemoComp({name}) {
+  ...
+}
+
+export default React.memo(MemoComp)
+```
+### Ref
+
