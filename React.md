@@ -385,3 +385,54 @@ export default React.memo(MemoComp)
 ```
 ### Ref
 
+- allows you to interact with the DOM
+
+```JavaScript
+import React, { Component } from 'react';
+
+class RefsDemo extends Component {
+    constructor() {
+        super()
+        this.inputRef = React.createRef()
+    }
+
+    componentDidMount() {
+        this.inputRef.current.focus()
+    }
+
+    clickHandler = () => {
+        alert(this.inputRef.current.value)
+    }
+
+    render() {
+        return (
+            <div>
+                <input type="text" ref={this.inputRef} />
+                <button onClick={this.clickHandler}>Click</button>
+            </div>
+        );
+    }
+}
+
+export default RefsDemo;
+```
+
+Note
+
+- can attach ref to a component and use that ref to call component methods (e.g. this.compRef.focusMe())
+- refs can't be attached to functional components
+
+# Ref Forwarding
+
+- way to pass Refs to functional components
+- rarely used
+
+```JavaScript
+const FRInput = React.forwardRef((props, ref) => {
+  return (
+    <div>
+      <input type="text" ref={ref} />
+    </div>
+  )
+})
+```
