@@ -422,7 +422,7 @@ Note
 - can attach ref to a component and use that ref to call component methods (e.g. this.compRef.focusMe())
 - refs can't be attached to functional components
 
-# Ref Forwarding
+### Ref Forwarding
 
 - way to pass Refs to functional components
 - rarely used
@@ -436,3 +436,15 @@ const FRInput = React.forwardRef((props, ref) => {
   )
 })
 ```
+
+### Portals
+
+- Normally, components are rendered under the "root" node defined in the HTML
+- Portals allow you to render components in nodes outside this "root" node
+
+function PortalDemo() {
+  return ReactDOM.createPortal(
+    <h1>Portals demo</h1>,
+    document.getElementById('portal-root')
+  )
+}
