@@ -82,9 +82,3 @@ function ComponentE() {
 
 
 ```
-
-
-
-Questions
-
-- does the context need to be defined in App.js for useContext?
