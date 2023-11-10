@@ -609,21 +609,21 @@ export default Counter
 
 import React from 'react'
 
-const UserContext = React.createContext() /* can use React.createContext('default value')
+const UserContext = React.createContext() // can use React.createContext('default value')
 const UserProvider = UserContext.Provider
 const UserConsumer = UserContext.Consumer
 
 export default { UserProvider, UserConsumer }
 
 // App.js
-// ...
+...
     <UserProvider value="Vishwas">
       <AncestorComponent />
     </UserProvider>
-// ...
+...
 
 // DescendentComponent.js
-...
+
     render() {
       <UserConsumer>  /* pass in function as the child */
         {username => {
