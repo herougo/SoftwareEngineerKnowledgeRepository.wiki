@@ -3,3 +3,4 @@ While Front-End isn't my main goal for what I want to work on, it is valuable an
 - [JavaScript](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/JavaScript)
 - [Expert Rapid Front-End Prototype Developer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Expert-Rapid-Front-End-Prototype-Developer)
 - [React](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/React)
+- [React Hooks](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/React-Hooks)
