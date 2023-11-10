@@ -497,3 +497,64 @@ function PortalDemo() {
   ...
 </ErrorBoundary>
 ```
+
+### Higher-Order Component
+
+- a pattern where a function takes a component as an argument and returns a new component
+- used for code reuse
+
+```JavaScript
+const NewComponent = higherOrderComponent(originalComponent)
+```
+
+```JavaScript
+// withCounter.js
+import React from 'react'
+
+const UpdatedComponent = WrappedComponent => {
+  class WithCounter extends React.Component {
+    constructor(props) {
+      super(props)
+      this.state = {
+        count: 0
+      }
+    }
+    incrementCount = () => {
+      this.setState(prevState => {
+        return { count: prevState.count + 1 }
+      }
+    }
+    render() {
+      return (
+        <WrappedComponent
+          count={this.state.count}
+          incrementCount={this.incrementCount}
+          { ... this.props} /*                 Please remember this!! */
+        />
+      )
+    }
+  }
+  return WithCounter
+}
+export default withCounter
+
+// ClickCounter.js
+import React, { Component } from 'react'
+import withCounter from 'withCounter'
+
+class ClickCounter extends Component {
+  render() {
+    const { count, incrementCount } = this.props
+    return (
+      <button onClick={incrementCount}>Clicked {count} times</button>
+    )
+  }
+}
+
+export default withCounter(ClickCounter)
+
+// App.js
+...
+  <ClickCounter />
+...
+```
