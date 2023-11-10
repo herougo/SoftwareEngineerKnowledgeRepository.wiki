@@ -53,7 +53,7 @@ function HookCounter() {
 }
 ```
 
-### Context
+### useContext
 
 with hooks, the consumption is simpler
 
@@ -78,7 +78,62 @@ function ComponentE() {
     </div>
   )
 }
-
-
-
 ```
+
+### useReducer
+
+- useReducer -> hook used for state management (alternative to useState)
+- note: useState is built using useReducer
+
+```JavaScript
+const initialState = 0
+const reducer = (state, action) => {
+  switch (action) {
+    case 'increment':
+      return state + 1
+    ...
+  }
+}
+
+function CounterOne() {
+  const [count, dispatch] = userReducer(reducer, initialState)
+  <button> onClick={() => dispatch("increment")}>Increment</button>
+}
+```
+
+useReducer with fetching data
+
+```JavaScript
+const reducer = (state, action) {
+  switch (action.type) {
+    case 'FETCH_ERROR':
+      return {
+         loading: false, post: {}, error: 'Something went wrong!'
+      }
+    ...
+  }
+
+useEffect(() => {
+  axios
+    .get('...')
+    .then(response => {
+      dispatch({type: 'FETCH_SUCCESS', payload: response.data})
+    })
+    .catch(error => {
+      dispatch({type: 'FETCH_ERROR'})
+    }
+}, [])
+```
+
+#### When to use useState vs useReducer
+
+| Scenario | useState | useReducer |
+| -------- | -------- | ---------- |
+| type of state | number, string, boolean | object or array |
+| number of state transitions | 1-2 | too many |
+| related state transitions | No | Yes |
+| business logic | none | complex business logic |
+| local vs global | local | global |
+
+Note on local vs global: useReducer avoids passing multiple state transition functions through context, so it's better for global.
+
