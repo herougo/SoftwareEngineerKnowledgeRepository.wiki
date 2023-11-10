@@ -464,3 +464,36 @@ function PortalDemo() {
   )
 }
 ```
+
+### Error Boundary
+
+- **Error Boundary**: class component that implements one or both of the following lifecycle methods.
+  - **static getDerivedStateFromError(error)**: used to render a fallback UI after an error is thrown
+  - **componentDidCatch(error, info)**: used for logging error information
+
+```JavaScript
+  ...
+    this.state = {
+      hasError: false
+    }
+  }
+
+  static getDerivedStateFromError(error) {
+    return {
+      hasError: true
+    }
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return <h1> Something went wrong</h1>
+    }
+    return this.props.children
+  }
+```
+
+```JavaScript
+<ErrorBoundary>
+  ...
+</ErrorBoundary>
+```
