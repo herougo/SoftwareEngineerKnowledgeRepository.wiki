@@ -137,3 +137,64 @@ useEffect(() => {
 
 Note on local vs global: useReducer avoids passing multiple state transition functions through context, so it's better for global.
 
+### React.memo
+
+A higher order component which prevents a functional component from being re-rendered if the props or state do not change.
+
+```JavaScript
+export default React.memo(Button)
+```
+
+### useCallback
+
+- useCallback: a hook that will return a memoized version of the callback function that only changes if one of the dependencies has changed
+  - helps with preventing unnecessary renders
+
+Problem Below
+
+- Button re-renders every time the parent re-renders because the incrementAge is a "new" function with respect to its reference
+  - solution: useCallback
+
+```JavaScript
+function ParentComponent(props) {
+  ...
+  const incrementAge = () => {
+    setAge(age + 1)
+  }
+  ...
+  <Button handleClick={incrementAge} ...
+  ...
+}
+```
+
+Example useCallback use
+
+```JavaScript
+...
+  const incrementAge = useCallback(() => {
+    setAge(age + 1)
+  }, [age])
+...
+```
+
+### useMemo
+
+- useMemo: like useCallback, but for constant computed values (e.g. `const isEven = count % 2 === 0`)
+  - helps with responsiveness when using expensive operations
+
+Example
+
+- slowIsEven is the cached value unless `count` changes
+
+```JavaScript
+...
+  const slowIsEven = useMemo(() => {
+    slowOperation()
+    return count % 2 === 0
+  }, [count])
+...
+```
+
+### Style Guide
+
+- useX for custom hook X
