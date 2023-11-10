@@ -3,7 +3,7 @@
 Hooks
 
 - released in 16.8 (Feb 2019)
-- allow React feature use without writing classes
+- allow React feature use (i.e. componentDidMount) without writing classes
 - helps with code organization
 
 Example Hook
