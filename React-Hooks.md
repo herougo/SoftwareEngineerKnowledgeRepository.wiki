@@ -195,6 +195,76 @@ Example
 ...
 ```
 
+
+### useRef
+
+- allows one to access elements in the DOM
+
+```JavaScript
+function FocusInput() {
+  const inputRef =  useRef(null)
+
+  useEffect(() => {
+    inputRef.current.focus()
+  })
+
+  return <input ref={inputRef} type='text' />
+}
+```
+
+????
+
+### Custom Hooks
+
+Example 1: useCountDocumentTitle
+
+```JavaScript
+function useCountDocumentTitle(count) {
+  useEffect(() => {
+    document.title = `Count: ${count}`
+  }, [count])
+}
+```
+
+Example 2: useCounter
+
+```JavaScript
+function useCounter() {
+  ...
+  return [count, increment, decrement, reset]
+}
+```
+
+Example 2: useInput
+
+```JavaScript
+function useCounter() {
+  ...
+  return [count, increment, decrement, reset]
+}
+```
+
+Example 2: useInput
+
+```JavaScript
+function useInput(initialValue) {
+  const [value, setValue] = setState(initialValue)
+  const reset = () => {
+    setValue(initialValue)
+  }
+  const bind = {
+    value,  // shorthand syntax for -> value: value
+    onChange: e => {
+      setValue(e.target.value)
+    }
+  }
+  return [value, bind, reset]
+}
+
+// MyComponent.js
+<input {...bind} type='text'/>
+```
+
 ### Style Guide
 
 - useX for custom hook X
