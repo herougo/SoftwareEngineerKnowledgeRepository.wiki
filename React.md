@@ -638,6 +638,7 @@ ContextType ??????? (Omitted)
 
 ### axios GET Reqiest
 
+```JavaScript
 import axios from 'axios'
 
 axios.get('...')
@@ -647,3 +648,4 @@ axios.get('...')
   .catch(error => {
     console.log(error)
   })
+```
