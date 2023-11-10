@@ -53,6 +53,38 @@ function HookCounter() {
 }
 ```
 
+### Context
+
+with hooks, the consumption is simpler
+
+```JavaScript
+// App.js (same as before)
+...
+    <UserContext.Provider ...
+    </UserContext.Provider>
+...
+
+// ComponentE
+...
+import { UserContext, ChannelContext } from 'App'
+
+function ComponentE() {
+  const user = useContext(UserContext)
+  const channel = useContext(ChannelContext)
+
+  return (
+    <div>
+      {user} - {channel}
+    </div>
+  )
+}
 
 
 
+```
+
+
+
+Questions
+
+- does the context need to be defined in App.js for useContext?
