@@ -558,3 +558,44 @@ export default withCounter(ClickCounter)
   <ClickCounter />
 ...
 ```
+### Render Props
+
+- **render prop**: refers to a technique for sharing code between React components using a prop whose value is a function
+
+```JavaScript
+// App.js
+...
+    <Counter
+        render={(count, incrementCount) => (
+            ClickCounterTwo count={count} incrementCount={incrementCount} />
+        )}
+    />
+...
+
+// Counter.js
+import React from 'react'
+
+class Counter extends React.Component {
+    constructor(props) {
+        super(props)
+        this.state = {
+            count: 0
+        }
+    }
+    incrementCount = () => {
+        this.setState(prevState => {
+            return { count: prevState.count + 1 }
+        }
+    }
+    render() {
+        return (
+        <div>
+            {this.props.render(this.state.count, this.incrementCount)}
+        </div>
+        )
+    }
+}
+
+export default Counter
+
+```
