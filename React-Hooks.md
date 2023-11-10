@@ -198,7 +198,8 @@ Example
 
 ### useRef
 
-- allows one to access elements in the DOM
+- allows one to access elements in the DOM (or any mutable value)
+  - also, it will persist through renders without causing new renders
 
 ```JavaScript
 function FocusInput() {
@@ -212,9 +213,25 @@ function FocusInput() {
 }
 ```
 
-????
+```JavaScript
+...
+  useEffect(() => {
+    intervalRef.current = setInterval(() => {
+      setTimer(prevTimer => prevTimer + 1)
+    }, 1000)  // setInterval calls function every second
+    return clearInterval(intervalRef.current)
+  }, [])
+  return (
+    <div>
+      Hook Timer - {timer}
+      <button onClick={() => clearInterval(intervalRef.current)}>Clear Hook Timer</button>
+    </div>
+  )
+```
 
 ### Custom Hooks
+
+You can define custom hooks to break up code into reusable modules.
 
 Example 1: useCountDocumentTitle
 
@@ -235,16 +252,7 @@ function useCounter() {
 }
 ```
 
-Example 2: useInput
-
-```JavaScript
-function useCounter() {
-  ...
-  return [count, increment, decrement, reset]
-}
-```
-
-Example 2: useInput
+Example 3: useInput
 
 ```JavaScript
 function useInput(initialValue) {
