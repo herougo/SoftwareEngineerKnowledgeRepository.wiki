@@ -599,3 +599,51 @@ class Counter extends React.Component {
 export default Counter
 
 ```
+
+### Context
+
+- **Context**: provides a way to pass data through the component tree without having to pass props down manually at every level
+
+```JavaScript
+// userContext.js
+
+import React from 'react'
+
+const UserContext = React.createContext() /* can use React.createContext('default value')
+const UserProvider = UserContext.Provider
+const UserConsumer = UserContext.Consumer
+
+export default { UserProvider, UserConsumer }
+
+// App.js
+...
+    <UserProvider value="Vishwas">
+      <AncestorComponent />
+    </UserProvider>
+...
+
+// DescendentComponent.js
+...
+    render() {
+      <UserConsumer>  /* pass in function as the child */
+        {username => {
+          return <div> {username}</div>
+        }}
+      </UserConsumer>
+    }
+...
+```
+
+ContextType ??????? (Omitted)
+
+### axios GET Reqiest
+
+import axios from 'axios'
+
+axios.get('...')
+  .then(response => {
+    console.log(response)
+  })
+  .catch(error => {
+    console.log(error)
+  })
