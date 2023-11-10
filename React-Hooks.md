@@ -69,8 +69,8 @@ with hooks, the consumption is simpler
 import { UserContext, ChannelContext } from 'App'
 
 function ComponentE() {
-  const user = useContext(UserContext)
-  const channel = useContext(ChannelContext)
+  const [user, setUser] = useContext(UserContext)
+  const [channel, setChannel] = useContext(ChannelContext)
 
   return (
     <div>
