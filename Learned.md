@@ -15,4 +15,5 @@
 - [Code Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews)
 - [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
 - [Books](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Books-Learned)
+- [Algorithms Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Algorithms-Questions)
 - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
