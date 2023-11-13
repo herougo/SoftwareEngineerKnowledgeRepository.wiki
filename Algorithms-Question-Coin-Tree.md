@@ -46,9 +46,9 @@ recursion return results
 
 ```python
 class TreeNode:
-    def __init__(self, val, children, metadata=None):
+    def __init__(self, val, children=None, metadata=None):
         self.val = val
-        self.children = children
+        self.children = children or []
         self.metadata = metadata or {}
 
 tree = TreeNode(
