@@ -2,9 +2,7 @@
 
 source: https://www.careercup.com/question?id=5684991594332160
 
-Given a tree with n nodes. Each node has k coins, where 0 <= k <= n . There are total n coins on the tree.
-The goal is to move the coins such that each node has exactly one coin. What's the minimum moves required?
-Each move can only move one coin to an adjacent node.
+Given a tree with n nodes. Each node has k coins, where 0 <= k <= n . There are total n coins on the tree. The goal is to move the coins such that each node has exactly one coin. What's the minimum moves required? Each move can only move one coin to an adjacent node.
 
 ## Solution
 
