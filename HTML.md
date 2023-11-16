@@ -49,6 +49,9 @@ File Structure
         <p><a href="https://google.com">Click me to go to google (I'm a link)</a></p>
         <p><a href="chandler.html">Click me to go to the Chandler page!</a></p>
         <p><a href="chandler.html#career">Click me to go to the Chandler page and scroll to the element with the id career!</a></p>
+
+        <!-- iframes are used to render webpages inside other webpages -->
+        <iframe src="chandler.html" width="500px" height="500px" />
         
         <!--
         Table without border
