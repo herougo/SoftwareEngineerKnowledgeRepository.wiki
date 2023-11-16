@@ -57,9 +57,9 @@ File Structure
          - cellpadding (padding between cell and its text)
         -->
         <table cellspacing="0" cellpadding="10">
-            <caption>heading of table displayed at the top</caption>
+            <caption>caption of table displayed at the top</caption>
             <tr>
-                <th rowspan="4">Heading spanning 2 columns</th>
+                <th rowspan="5">"Row heading" spanning 4 rows (note that rowspan is 1 more)</th>
             </tr>
             <tr>
                 <th colspan="2">Heading spanning 2 columns</th>
@@ -77,6 +77,30 @@ File Structure
                 <td>2nd row (column 2) entry</td>
             </tr>
         </table>
+
+        <p>Unordered List</p>
+        <ul> <!-- Attribute known as "type" (default disc) can be "circle", "square", "none", etc -->
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <li>Item 3</li>
+        </ul>
+
+        <p>Ordered List</p>
+        <!-- Attribute known as "type" (default "1") can be "1", "A" (ABC), "a", "I" (roman numerals), "i", etc -->
+        <ol>
+            <li>Item 1</li>
+            <li>Item 2</li>
+            <ul>
+                <li>Item 2.1</li>
+                <li>Item 2.2</li>
+                <li>Item 2.3</li>
+            </ul>
+            <li>Item 3</li>
+        </ol>
     </body>
 </html>
 ```
+
+Omitted
+
+- definition lists (not used much)
