@@ -9,7 +9,7 @@
     <body>
         <h1>Largest heading</h1>
         <h2>2nd largest heading</h2>
-        <h6>Smallest heading possible</h6>
+        <h6>Smallest heading possible (h7 and above don't exist)</h6>
         <hr /> <!-- This is a comment on the same line as the horizontal rule (line) tag -->
         <p> This is one line of a paragraph</p>
         <p> This is another line of a paragraph <br/> Yet another line of a paragraph. </p>
