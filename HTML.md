@@ -4,7 +4,7 @@ Sources:
 
 - Codevolution HTML and CSS: https://www.youtube.com/playlist?list=PLC3y8-rFHvwiLG5IsOAxDkacPGPVYZlOT
 
-Text Formatting
+### Text Formatting
 
 ```HTML
 <!DOCTYPE html>
@@ -30,7 +30,7 @@ Text Formatting
 </html>
 ```
 
-Other
+### Images, Links, Tables, and Lists
 
 File Structure
 
@@ -107,3 +107,25 @@ File Structure
 Omitted
 
 - definition lists (not used much)
+
+Other
+
+```HTML
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Text that appears at the top in the tab</title>
+    </head>
+    <body>
+        <form>
+            <!-- size of 3 (3 what?), can't type more than 5 characters -->
+            Username: <input type="text" name="uname" size="3" maxlength="5"/>
+            Password: <input type="password" name="upass"/>
+            Gender: <input type="radio" name="gender" value="male" checked/>Male
+                    <input type="radio" name="gender" value="female" checked/>Female <br/>
+            Courses: <input type="checkbox" name="course" value="HTML" checked/>HTML
+                     <input type="checkbox" name="course" value="CSS" checked/>CSS
+        </form>
+    </body>
+</html>
+```
