@@ -34,6 +34,7 @@ Source:
     </head>
     <body>
         <h1>This is red</h1>
+        <p>This is text</p>
     </body>
 </html>
 ```
@@ -41,3 +42,31 @@ Source:
 Omitted:
 
 - letter-spacing, word-spacing
+
+```HTML
+<!DOCTYPE html>
+<html>
+    <head>
+        <style type="text/css">
+            a:link {
+                color: blue;
+            }
+            a:hover {
+                color: red;
+            }
+            a:active {
+                color: orange;
+            }
+            a:visited {
+                color: purple;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>This is a heading</h1>
+        <p><a href="chandler.html">Click Me</a></p>
+    </body>
+</html>
+```
+
+![Margin-Border-Padding Model](https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxmodell-detail.png)
