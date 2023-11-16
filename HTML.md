@@ -1,10 +1,12 @@
 # HTML (HyperText Markup Language)
 
+Text Formatting
+
 ```HTML
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Appears at the top in the tab</title>
+        <title>Text that appears at the top in the tab</title>
     </head>
     <body>
         <h1>Largest heading</h1>
@@ -23,3 +25,15 @@
     </body>
 </html>
 ```
+
+Other
+
+```HTML
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Text that appears at the top in the tab</title>
+    </head>
+    <body>
+    </body>
+</html>
