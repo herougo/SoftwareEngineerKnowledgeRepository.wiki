@@ -1,5 +1,9 @@
 # HTML (HyperText Markup Language)
 
+Sources:
+
+- Codevolution HTML and CSS: https://www.youtube.com/playlist?list=PLC3y8-rFHvwiLG5IsOAxDkacPGPVYZlOT
+
 Text Formatting
 
 ```HTML
@@ -28,6 +32,12 @@ Text Formatting
 
 Other
 
+File Structure
+
+- index.html
+- chandler.html
+- friends.jpg
+
 ```HTML
 <!DOCTYPE html>
 <html>
@@ -35,5 +45,27 @@ Other
         <title>Text that appears at the top in the tab</title>
     </head>
     <body>
+        <img src="friends.jpg" alt="Text displayed when the image fails to load" style="width:500px;height:250px;"/>
+        <a href="https://google.com">Click me to go to google (I'm a link)</a>
+        <a href="chandler.html">Click me to go to the Chandler page!</a>
+        <a href="chandler.html#career">Click me to go to the Chandler page and scroll to the element with the id career!</a>
+        
+        <!--
+        Table without border
+         - to add a border, add the border="1" attribute to table
+        -->
+        <table>
+            <tr>
+                <th>1st Column Heading</th>
+                <th>2nd Column Heading</th>
+            </tr>
+            <tr>
+                <td>1st row (column 1) entry</td>
+                <td>1st row (column 2) entry</td>
+            </tr>
+            <tr>
+                <td>2nd row (column 1) entry</td>
+                <td>2nd row (column 2) entry</td>
+            </tr>
     </body>
 </html>
