@@ -2,7 +2,7 @@
 
 Sources:
 
-- Codevolution HTML and CSS: https://www.youtube.com/playlist?list=PLC3y8-rFHvwiLG5IsOAxDkacPGPVYZlOT
+- Codevolution HTML and CSS (1-19): https://www.youtube.com/playlist?list=PLC3y8-rFHvwiLG5IsOAxDkacPGPVYZlOT
 
 ### Text Formatting
 
@@ -108,7 +108,7 @@ Omitted
 
 - definition lists (not used much)
 
-Other
+### Forms
 
 ```HTML
 <!DOCTYPE html>
@@ -123,8 +123,20 @@ Other
             Password: <input type="password" name="upass"/>
             Gender: <input type="radio" name="gender" value="male" checked/>Male
                     <input type="radio" name="gender" value="female" checked/>Female <br/>
-            Courses: <input type="checkbox" name="course" value="HTML" checked/>HTML
-                     <input type="checkbox" name="course" value="CSS" checked/>CSS
+            Courses: <input type="checkbox" name="course1" value="HTML" checked/>HTML
+                     <input type="checkbox" name="course2" value="CSS" checked/>CSS
+            Age Dropdown: <select name="age">
+                <option>10-20</option>
+                <option>20-30</option>
+                <option>30-40</option>
+            </select> </br>
+            Comment Rich Text Box: <textarea name="comment" rows="3" cols="10"></textarea>
+
+            <!-- Submit button that does nothing right now -->
+            <input type="submit" value="Submit"/>
+            <!-- Reset button that automatically works -->
+            <input type="reset" value="Reset"/>
+            <input type="button" value="Text in the button"/>
         </form>
     </body>
 </html>
