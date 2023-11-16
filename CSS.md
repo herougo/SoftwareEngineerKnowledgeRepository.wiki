@@ -6,6 +6,7 @@ Source:
 
 ### Color, Background, Font
 
+```HTML
 <!DOCTYPE html>
 <html>
     <head>
