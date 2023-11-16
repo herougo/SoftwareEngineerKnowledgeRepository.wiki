@@ -46,15 +46,24 @@ File Structure
     </head>
     <body>
         <img src="friends.jpg" alt="Text displayed when the image fails to load" style="width:500px;height:250px;"/>
-        <a href="https://google.com">Click me to go to google (I'm a link)</a>
-        <a href="chandler.html">Click me to go to the Chandler page!</a>
-        <a href="chandler.html#career">Click me to go to the Chandler page and scroll to the element with the id career!</a>
+        <p><a href="https://google.com">Click me to go to google (I'm a link)</a></p>
+        <p><a href="chandler.html">Click me to go to the Chandler page!</a></p>
+        <p><a href="chandler.html#career">Click me to go to the Chandler page and scroll to the element with the id career!</a></p>
         
         <!--
         Table without border
          - to add a border, add the border="1" attribute to table
+         - cellspacing (distance between cells because the default is 2)
+         - cellpadding (padding between cell and its text)
         -->
-        <table>
+        <table cellspacing="0" cellpadding="10">
+            <caption>heading of table displayed at the top</caption>
+            <tr>
+                <th rowspan="4">Heading spanning 2 columns</th>
+            </tr>
+            <tr>
+                <th colspan="2">Heading spanning 2 columns</th>
+            </tr>
             <tr>
                 <th>1st Column Heading</th>
                 <th>2nd Column Heading</th>
@@ -67,5 +76,7 @@ File Structure
                 <td>2nd row (column 1) entry</td>
                 <td>2nd row (column 2) entry</td>
             </tr>
+        </table>
     </body>
 </html>
+```
