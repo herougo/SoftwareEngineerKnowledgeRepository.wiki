@@ -29,10 +29,11 @@ var x, y;
 [x, y] = [10, 20];                                 // destructuring assignment
 ```
 
-### npx
+### Hello World
 
 ```
 npx create-react-app <project_name>
+npm start
 ```
 
 Creates a project with the following (and more):
