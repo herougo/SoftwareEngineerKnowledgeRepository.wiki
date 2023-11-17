@@ -75,6 +75,16 @@ Where value is one of:
 
 - none, inline, inline-block, block, grid, table, table-cell, table-row, flex, inline-flex
 
+The media queries affect screen widths with the given breakpoint or larger. For example, .d-lg-none sets display: none; on lg, xl, and xxl screens.
+
+Examples:
+
+| Behaviour | Class Combination |
+| -- | -- |
+| Hidden on all | .d-none |
+| Hidden only on xs | .d-none .d-sm-block |
+
+
 ### Classes:
 
 - **text-white**: text color of white
