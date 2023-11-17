@@ -12,7 +12,7 @@ Example Hook
 import React, {useState} from 'react'
 
 function HookCounter() {
-  const {count, setCount} = useState(0)
+  const [count, setCount] = useState(0)
   return (
     <button onClick={() => setCount(prevCount => prevCount + 1)}>Count {count}</button>
   )
