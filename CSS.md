@@ -43,7 +43,7 @@ Omitted:
 
 - letter-spacing, word-spacing
 
-Link States, Box Model, Table
+### Link States, Box Model, Table, Div, Span
 
 ```HTML
 <!DOCTYPE html>
@@ -94,11 +94,6 @@ Link States, Box Model, Table
             .redpara {
                 color: red;
             }
-            <!-- select everything
-            * {
-                color: blue;
-            }
-            -->
         </style>
     </head>
     <body>
@@ -123,6 +118,27 @@ Link States, Box Model, Table
 </html>
 ```
 
-CSS Box Model
+### CSS Box Model
 
 ![Margin-Border-Padding Model](https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxmodell-detail.png)
+
+Selectors
+
+```HTML
+<!DOCTYPE html>
+<html>
+    <head>
+        <style type="text/css">
+            <!-- select everything
+            * {
+                color: blue;
+            }
+            -->
+            
+            
+        </style>
+    </head>
+    <body>
+    </body>
+</html>
+```
