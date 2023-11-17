@@ -43,6 +43,8 @@ Omitted:
 
 - letter-spacing, word-spacing
 
+Link States, Box Model, Table
+
 ```HTML
 <!DOCTYPE html>
 <html>
@@ -60,11 +62,43 @@ Omitted:
             a:visited {
                 color: purple;
             }
+            h1 {
+                border-style: solid;
+                border-width: 10px;
+                border-color: orange;
+                <!-- the above can be done with "border: 10px solid orange" -->
+                border-bottom color: blue;
+                padding: 25px;
+                padding-top: 55px;
+                margin: -5px;
+            }
+            table {
+                border: 2px solid black;
+            }
+            tr { <!-- inherited by children th and td -->
+                background-color: orange;
+            }
+            th {
+                color: white;
+            }
+            td {
+                border: 5px solid green;
+            }
         </style>
     </head>
     <body>
-        <h1>This is a heading</h1>
+        <h1>This is a heading with a border that is orange on all sides, except with blue on the bottom</h1>
         <p><a href="chandler.html">Click Me</a></p>
+        <table>
+            <tr>
+                <th>1st Column Heading</th>
+                <th>2nd Column Heading</th>
+            </tr>
+            <tr>
+                <td>1st row (column 1) entry</td>
+                <td>1st row (column 2) entry</td>
+            </tr>
+        </table>
     </body>
 </html>
 ```
