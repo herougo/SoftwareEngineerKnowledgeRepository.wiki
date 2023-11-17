@@ -77,6 +77,9 @@ Where size is one of:
 - **border-primary**: blue border
 - **border-1**: border with of 1
   - other values: -2, ... -5
+- **rounded**: round all 4 corners
+  - can do -top, -end, -bottom, -start, -circle, -pill
+  - rounded-0, ... rounded-3
 
 
 Questions
