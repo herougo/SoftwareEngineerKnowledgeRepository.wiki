@@ -122,7 +122,7 @@ Omitted:
 
 ![Margin-Border-Padding Model](https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxmodell-detail.png)
 
-Selectors
+Selectors, Position
 
 ```HTML
 <!DOCTYPE html>
@@ -140,15 +140,31 @@ Selectors
             body > p {  <!-- child selector -->
                 color: blue;
             }
-            
-            
+            .relpos {
+                position: relative;
+                top: 100px;
+                left: 100px;
+            }
+            .abspos {
+                position: absolute;
+                top: 50px;
+                left: 80px;
+            }
+            .fixpos {
+                position: fixed;
+                top: 0px;
+                right: 0px;
+            }
         </style>
     </head>
     <body>
         <div>
-            <p>Red because it's a p descendent of a div tag (descendant selector div p)</p>
+            <p>Red text</p>
         </div>
-        <p>Blue because it's a direct p child of body (child selector body > p)</p>
+        <p>Blue text</p>
+        <p class="relpos">100px left and 100px from the top "relative" to where it would have been without relpos</p>
+        <p class="abspos">80px left and 50px from the top of the parent element</p>
+        <h1 class="fixpos">Top-right text no matter how much you scroll</h1>
     </body>
 </html>
 ```
