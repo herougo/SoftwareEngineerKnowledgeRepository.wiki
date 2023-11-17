@@ -110,6 +110,11 @@ Examples:
   - **overflow-visible**: content overflows out of the item
   - **overflow-scroll**: scroll both directions
 - **visible** or **invisible**: takes up space on the page, but sets the visibility of the object
+- float
+  - **float-start**: float left (all sizes)
+  - **float-end**: float right (all sizes)
+  - **float-none**: don't float (all sizes)
+  - **float-sm-start**: Float start on viewports sized SM (small) or wider
 
 Omitted
 
