@@ -84,10 +84,25 @@ Link States, Box Model, Table
             td {
                 border: 5px solid green;
             }
+            span { <!-- span is for  -->
+                font-size: 28px;
+                color: lightgreen;
+            }
+            div {
+                color: orange;
+            }
+            .redpara {
+                color: red;
+            }
+            <!-- select everything
+            * {
+                color: blue;
+            }
+            -->
         </style>
     </head>
     <body>
-        <h1>This is a heading with a border that is orange on all sides, except with blue on the bottom</h1>
+        <h1> with a border that is orange on all sides, except with blue on the bottom</h1>
         <p><a href="chandler.html">Click Me</a></p>
         <table>
             <tr>
@@ -99,8 +114,15 @@ Link States, Box Model, Table
                 <td>1st row (column 2) entry</td>
             </tr>
         </table>
+        <div>
+            <p><span>This text</span> is different than the rest (lightgreen with a size of 28px).</p>
+            <p>This text is orange from the div.</p>
+            <p class="redpara">This text is red from the class.</p>
+        </div>
     </body>
 </html>
 ```
+
+CSS Box Model
 
 ![Margin-Border-Padding Model](https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxmodell-detail.png)
