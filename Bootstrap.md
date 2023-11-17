@@ -83,7 +83,12 @@ Where size is one of:
 - **rounded**: round all 4 corners
   - can do -top, -end, -bottom, -start, -circle, -pill
   - rounded-0, ... rounded-3
-
+- overflow
+  - **overflow-auto**: vertically scroll
+  - **overflow-hidden**: clips extra content
+  - **overflow-visible**: content overflows out of the item
+  - **overflow-scroll**: scroll both directions
+- **visible** or **invisible**: takes up space on the page, but sets the visibility of the object
 
 Questions
 
