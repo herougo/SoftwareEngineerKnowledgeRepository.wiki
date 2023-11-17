@@ -168,3 +168,26 @@ Selectors, Position
     </body>
 </html>
 ```
+
+### Levels of Style Sheet Levels
+
+1. Inline (i.e. style="...")
+2. Document level (i.e. style tags)
+3. External CSS (i.e. link tag with mystyle.css)
+
+```HTML
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="mystyle.css"> <!-- note there's no </link> -->
+        <style type="text/css">
+            h1 {
+                color: orange;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>This is orange</h1>
+        <h1 style="color:blue">This is blue</h1>
+    </body>
+</html>
