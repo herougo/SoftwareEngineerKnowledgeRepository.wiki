@@ -19,7 +19,7 @@ Colours
 | dark | black (but not #000000) |
 | white | white (#ffffff) |
 
-Other colours: indigo, purple, pink, red, orange, yellow, green, teal, cyan, gray-100, gray-200, ... gray-900, etc
+Other colours: indigo, purple, pink, red, orange, yellow, green, teal, cyan, gray-100, gray-200, ... gray-900, muted, etc
 
 ### Breakpoints
 
