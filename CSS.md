@@ -173,7 +173,7 @@ Selectors, Position
 
 1. Inline (i.e. style="...")
 2. Document level (i.e. style tags)
-3. External CSS (i.e. link tag with mystyle.css)
+3. External Style Sheet (i.e. link tag with mystyle.css)
 
 ```HTML
 <!DOCTYPE html>
