@@ -64,6 +64,17 @@ Where size is one of:
 - 5 - (by default) for classes that set the margin or padding to $spacer * 3
 - auto - for classes that set the margin to auto
 
+### Display
+
+As such, the classes are named using the format:
+
+- .d-{value} for xs
+- .d-{breakpoint}-{value} for sm, md, lg, xl, and xxl.
+
+Where value is one of:
+
+- none, inline, inline-block, block, grid, table, table-cell, table-row, flex, inline-flex
+
 ### Classes:
 
 - **text-white**: text color of white
@@ -89,6 +100,10 @@ Where size is one of:
   - **overflow-visible**: content overflows out of the item
   - **overflow-scroll**: scroll both directions
 - **visible** or **invisible**: takes up space on the page, but sets the visibility of the object
+
+Omitted
+
+- vertical alignment (e.g. align-baseline, etc)
 
 Questions
 
