@@ -34,7 +34,10 @@ Other colours: indigo, purple, pink, red, orange, yellow, green, teal, cyan, gra
 
 ### Margin/Padding
 
-The classes are named using the format {property}{sides}-{size} for xs and {property}{sides}-{breakpoint}-{size} for sm, md, lg, and xl.
+The classes are named using the format:
+
+- {property}{sides}-{size} for xs and
+- {property}{sides}-{breakpoint}-{size} for sm, md, lg, and xl.
 
 Where property is one of:
 
