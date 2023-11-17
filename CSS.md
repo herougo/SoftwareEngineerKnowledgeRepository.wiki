@@ -134,11 +134,21 @@ Selectors
                 color: blue;
             }
             -->
+            div p {  <!-- descendant selector -->
+                color: red;
+            }
+            body > p {  <!-- child selector -->
+                color: blue;
+            }
             
             
         </style>
     </head>
     <body>
+        <div>
+            <p>Red because it's a p descendent of a div tag (descendant selector div p)</p>
+        </div>
+        <p>Blue because it's a direct p child of body (child selector body > p)</p>
     </body>
 </html>
 ```
