@@ -45,6 +45,14 @@ Creates a project with the following (and more):
   - contains dependencies
 - src
 
+### Alternate Hello World
+
+```
+npm create vite .
+$ Package name: hello-world
+npm run dev
+```
+
 ### Components
 
 - You can create class and functional components
