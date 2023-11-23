@@ -142,7 +142,7 @@ class Welcome extends Component {
     }
 }
 
-export default Welcome;
+export default Welcome; // import using 'import Welcome from "Welcome"'
 ```
 
 ### Functional Components
