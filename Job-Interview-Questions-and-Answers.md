@@ -150,6 +150,6 @@ Examples:
 
 ## Other
 
-**Integration Tests** - (testing how modules interact together)
-**Unit Tests** - (testing a particular module)
-**Regression Tests** - tests that ensure no regression (e.g. tests for bug fixes)
+- **Integration Tests** - (testing how modules interact together)
+- **Unit Tests** - (testing a particular module)
+- **Regression Tests** - tests that ensure no regression (e.g. tests for bug fixes)
