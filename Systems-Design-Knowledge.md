@@ -332,6 +332,40 @@ Disadvantage(s): CDN (what do these mean???)
 - Content might be stale if it is updated before the TTL expires it.
 - CDNs require changing URLs for static content to point to the CDN.
 
+#### Push vs Pull CDN
+
+Push CDN advantages
+
+- flexible (can specify which content will be pushed to the CDN server, when it expires, and when it has to be updated
+- keeps traffic on origin server low
+
+Pull CDN advantages
+
+- easy to set up
+- saves server space (only updates cache when request is sent)
+
+Pull CDN disadvantages
+
+- slower user experience (spend time going to origin server)
+
+When to use push CDN
+
+- prioritize latency over server space
+- large downloads over small downloads
+- want flexibility
+- minimal changes
+
+Examples:
+
+- image host -> pull
+- software repository -> push
+
+Sources:
+
+- https://www.belugacdn.com/push-cdn/
+- https://medium.com/@ajin.sunny/push-cdn-vs-pull-cdn-a13145df5e13
+- https://www.travelblogadvice.com/technical/the-differences-between-push-and-pull-cdns/
+
 ### Load Balancer
 
 sources and further reading:
@@ -514,3 +548,8 @@ A worker picks up the job from the queue, processes it, then signals the job is 
 (UDP - for video calls, real-time video games, etc)
 (Remote procedure call)
 (REST)
+
+### Polling vs Streaming
+
+- **Polling**: send request every X seconds (typically 30-60) and get response
+- **Streaming**: Get data from a server continuously
