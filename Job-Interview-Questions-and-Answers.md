@@ -120,6 +120,34 @@ Content delivery network is a network of servers around the world to ensure that
 - **Push CDN** - developers push content to the origin server which automatically populates the servers
 - **Pull CDN** - CDN servers retrieve resource from origin server when missing
 
+#### Push vs Pull CDN
+
+Push CDN advantages
+
+- flexible (can specify which content will be pushed to the CDN server, when it expires, and when it has to be updated
+- keeps traffic on origin server low
+
+Pull CDN advantages
+
+- easy to set up
+- saves server space (only updates cache when request is sent)
+
+Pull CDN disadvantages
+
+- slower user experience (spend time going to origin server)
+
+When to use push CDN
+
+- prioritize latency over server space
+- large downloads over small downloads
+- want flexibility
+- minimal changes
+
+Examples:
+
+- image host -> pull
+- software repository -> push
+
 ## Other
 
 **Integration Tests** - (testing how modules interact together)
