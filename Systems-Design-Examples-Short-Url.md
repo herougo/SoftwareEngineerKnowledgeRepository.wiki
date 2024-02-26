@@ -29,7 +29,7 @@ Approach
     - Problem: predictability and security
   - Idea: suppose you anticipate 68B keys. Now you can take these keys and shuffle them to get a seemingly random key at run-time.
     - Problem: How do you shuffle 68B keys?
-      - Personal Idea 1 ("merge-shuffle"): recursively randomly assign the key a bucket to shuffle later. More concertely, do the following.
+      - Personal Idea 1 ("merge-shuffle"): recursively randomly assign the key a bucket to shuffle later. More concretely, do the following.
 ```python
 # f(n) = O(n) + b * f(n/b) -> O(nlog(n))
 def merge_shuffle(keys, b):
