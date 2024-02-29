@@ -21,5 +21,34 @@ Calculations
   - assume 10% of DAU upload 1 video per day -> 500k videos per day
   - average video size is 300 MB -> 150 TB per day
 
+![YouTube Upload Video Diagram](https://bytebytego.com/_next/image?url=%2Fimages%2Fcourses%2Fsystem-design-interview%2Fdesign-youtube%2Ffigure-14-4-ADSJBRI3.png&w=1200&q=75)
 
+Overall Upload Design
 
+- Use BLOB storage to store videos
+- use video transcoding
+  - accommodate various devices
+  - ensure continuous playback regardless of network conditions
+- ...
+
+Overall Watch Design
+
+- video is streamed
+
+Transcoding
+
+- use a DAG model (e.g. Airflow)
+
+Performance Optimizations
+
+- splitting a video
+- upload centres close to users
+- message queues for mass parallelism
+- use CDN for popular videos and other videos use high capacity storage video servers
+- for less popular videos, encoding can happen on-demand (save encoding storage)
+- some videos are popular in certain regions -> no need to distribute them to other regions
+
+Other talking points
+
+- DB replication and sharding
+- live streaming?
