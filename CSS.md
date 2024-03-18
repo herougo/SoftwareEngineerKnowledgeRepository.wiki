@@ -191,3 +191,28 @@ Selectors, Position
         <h1 style="color:blue">This is blue</h1>
     </body>
 </html>
+
+### CSS Variables
+
+Source: https://www.youtube.com/watch?v=oZPR_78wCnY
+
+The :root selector matches the document's root element.
+
+```CSS
+:root {
+  --div-background-color: red;
+}
+
+.left-section {
+  --div-background-color: blue; /* overwrites left section's version of the variable */
+}
+
+.child {
+  background-color: var(--div-background-color);
+}
+```
+
+```JavaScript
+document.documentElement.style.setProperty('--div-background-color', '#333')
+```
+
