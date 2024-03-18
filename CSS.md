@@ -191,6 +191,7 @@ Selectors, Position
         <h1 style="color:blue">This is blue</h1>
     </body>
 </html>
+```
 
 ### CSS Variables
 
