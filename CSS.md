@@ -228,4 +228,41 @@ Values
 - **inline-block**: Displays an element as an inline-level block container. The element itself is formatted as an inline element, but you can apply height and width values
 - **none**: The element is completely removed
 
+### BEM
 
+Sources:
+
+- https://www.youtube.com/watch?v=SLjHSVwXYq4
+- https://getbem.com/naming/
+
+Stands for blocks, elements and modifiers
+
+Examples
+
+```CSS
+/* block */
+.card {
+  margin: 2em;
+}
+
+/* modifiers */
+.card--light {
+  background: #eee
+}
+
+.card--dark {
+  background: #333;
+  color: white;
+}
+
+/* other example names: --size-big, --shadow-yes*/
+
+/* elements */
+.card__image { /* image contained in the card */
+
+}
+
+.card__title {
+
+}
+```
