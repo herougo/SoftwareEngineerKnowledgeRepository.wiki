@@ -1,0 +1,1 @@
+1) Use HSL instead of RGB for colours (e.g. easier to see changes such as lightness differences)
