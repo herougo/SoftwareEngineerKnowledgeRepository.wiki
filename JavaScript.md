@@ -10,9 +10,10 @@ Sources:
 
 - https://www.youtube.com/watch?v=DHvZLI7Db8E
 - https://javascript.info/promise-basics
+- https://javascript.info/promise-chaining
 - others
 
-The call .catch(f) is a complete analog of .then(null, f), it’s just a shorthand
+- The call .catch(f) is a complete analog of .then(null, f), it’s just a shorthand
 
 ```JavaScript
 p = new Promise((resolve, reject) => {  // function in promise constructor is called an executor
@@ -44,6 +45,20 @@ Promise.all([
 ]).then((messages) => {
   console.log(messages);
 })
+```
+
+A handler, used in .then(handler) may create and return a promise. In that case further handlers wait until it settles, and then get its result.
+
+```JavaScript
+loadScript("./one.js")
+  .then(script => loadScript("./two.js"))
+  .then(script => loadScript("./three.js"))
+  .then(script => {
+    // scripts are loaded, we can use functions declared there
+    one();
+    two();
+    three();
+  });
 ```
 
 ### ES6 Modules
