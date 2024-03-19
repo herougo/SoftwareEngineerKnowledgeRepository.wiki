@@ -15,7 +15,7 @@ Sources:
 The call .catch(f) is a complete analog of .then(null, f), it’s just a shorthand
 
 ```JavaScript
-p = new Promise((resolve, reject) => {  // function in promise constructor is called an **executor**
+p = new Promise((resolve, reject) => {  // function in promise constructor is called an executor
   console.log("Executed 1st"); // called synchronously and immediately
   resolve();
   reject(); // IGNORED: after resolve or reject is called, further calls to either are ignored
@@ -31,5 +31,16 @@ p = new Promise((resolve, reject) => {  // function in promise constructor is ca
   }
 );
 console.log("Executed 2nd");
+```
 
+Execute all promises and "then" when all are complete.
+
+```JavaScript
+Promise.all([
+  promise1,
+  promise2,
+  promise3
+]).then((messages) => {
+  console.log(messages);
+})
 ```
