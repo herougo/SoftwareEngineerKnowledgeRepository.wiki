@@ -13,7 +13,7 @@ Sources:
 - https://javascript.info/promise-chaining
 - others
 
-- The call .catch(f) is a complete analog of .then(null, f), it’s just a shorthand
+The call .catch(f) is a complete analog of .then(null, f), it’s just a shorthand
 
 ```JavaScript
 p = new Promise((resolve, reject) => {  // function in promise constructor is called an executor
