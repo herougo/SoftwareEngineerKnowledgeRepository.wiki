@@ -26,6 +26,7 @@ p = new Promise((resolve, reject) => {  // function in promise constructor is ca
 ).then(
   (result) => {
     console.log("Executed 3rd"); // Executed once after the current thread of execution
+    return 0;  // returns result for future then handlers
   }, (error) => {
     console.log("Not executed");
   }
@@ -43,4 +44,25 @@ Promise.all([
 ]).then((messages) => {
   console.log(messages);
 })
+```
+
+### ES6 Modules
+
+Source: https://www.youtube.com/watch?v=cRHQNNcYf6s
+
+```JavaScript
+class User {
+  constructor(name) {
+    this.name = name
+  }
+}
+
+function printName(user) { ... }
+
+export default User
+export { printName }
+```
+
+``` JavaScript
+import User, { printName } from './thing.js'
 ```
