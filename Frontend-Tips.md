@@ -7,6 +7,7 @@
 
 3) Avoid position absolute unless necessary (e.g. flex and grid not working)
 4) 1 h1 per page (use h2 etc for multiple headings).
+5) Try to "let the browser work for you". For example, instead of setting a constant height and media queries, use min-height to prevent overflow (or max-width).
 
 Sources:
 
@@ -14,3 +15,4 @@ Sources:
 2) https://www.youtube.com/watch?v=veEqYQlfNx8
 3) https://www.youtube.com/watch?v=fF_NVrd1s14
 4) https://www.youtube.com/watch?v=A6IpZ2GlMM4
+5) https://www.youtube.com/watch?v=x4u1yp3Msao
