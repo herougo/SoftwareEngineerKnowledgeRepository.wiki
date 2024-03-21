@@ -355,3 +355,14 @@ The following properties are inherited from parents by default.
 ```
 
 Note that CSS reads from top to bottom, so blue overwrites red for widths <= 500px.
+
+### Margin Revisited
+
+Source: https://www.w3schools.com/cssref/css_pr_margin-inline.php
+
+- **margin-inline** and **margin-block**: "horizontal" and "vertical" (wrt language direction) versions of margin (default 0).
+
+`margin-inline: auto` centres content "horizontally".
+
+- 
+
