@@ -17,3 +17,36 @@
 }
 /* card__footer has flex-grow 0 (default) */
 ```
+
+## Layouts
+
+### Holy Grail Layout
+
+    HEADER
+
+NAV ARTICLE ASIDE
+
+    FOOTER
+
+Source: https://www.youtube.com/watch?v=lbTvAYGUxP4
+
+```CSS
+.flex-main {
+  display: flex;
+}
+.flex-nav {
+  flex: 1 1 5rem;
+}
+.flex-article {
+  flex: 3 3;
+}
+.flex-aside {
+  flex: 1 1 5rem;
+}
+
+@media (max-width: 540px) {
+  .flex-main {
+    flex-direction: column;
+  }
+}
+```
