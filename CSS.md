@@ -122,6 +122,8 @@ Omitted:
 
 ![Margin-Border-Padding Model](https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxmodell-detail.png)
 
+- `box-sizing: border-box` makes the height and width include the padding and border
+
 Selectors, Position
 
 ```HTML
