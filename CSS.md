@@ -266,3 +266,45 @@ Examples
 
 }
 ```
+
+### Position
+
+Sources:
+
+- https://www.youtube.com/watch?v=fF_NVrd1s14
+
+```CSS
+.thing {
+  position: static; /* default */
+  top: 100px; /* does nothing because static is being used */
+}
+.thing-relative {
+  position: relative; /* similar to static, but top etc work */
+  top: 100px;
+  /* adjusted away from its normal position
+     other content is not adjusted to fit the gap left behind */
+  z-index: 1;
+  /* - determines overlap priority (higher means closer to the front)
+     - only works when position is not static
+  */
+}
+.thing-absolute {
+  position: absolute;
+  /* - positioned relative to the nearest positioned ancestor
+       (i.e. ancestor with position relative else the document)
+     - element are removed from the normal flow, and can overlap elements */
+  
+}
+.thing-fixed {
+  position: fixed;
+  /* - positioned relative to the viewport, which means it always stays
+       in the same place even if the page is scrolled
+     - doesn't leave a gap in the page where it would normally have been located */
+}
+.thing-sticky {
+  position: sticky;
+  /* toggles between relative and fixed, depending on the scroll position.
+     It is positioned relative until a given offset position is met in the
+     viewport - then it "sticks" in place (like position:fixed). */
+}
+```
