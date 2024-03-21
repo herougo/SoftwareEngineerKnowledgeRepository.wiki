@@ -426,14 +426,14 @@ Flex item properties
 
 - **order**: order of items (not advised to use)
   - default 0
-- flex-grow: remaining space is divided based on the grow values
+- **flex-grow**: remaining space is divided based on the grow values
   - default 0 (no growth)
   - all items having 1 -> items GROW evenly
   - 3 1 0 0 -> 1st child gets 0.75=(3/(3+1+0+0)) of the extra space in additional to its original space
-- flex-shrink: items shrink with smaller screen sizes (to a certain extent) relatively based shrink values
+- **flex-shrink**: items shrink with smaller screen sizes (to a certain extent) relatively based shrink values
   - default 1
-- flex-basis: sets the initial size of a flex item (pixels, percentages, etc)
+- **flex-basis**: sets the initial size of a flex item (pixels, percentages, etc)
   - auto (default)
-- flex: shorthand for (flex-grow) (flex-shrink) (flex-basis)
-- align-self: like align-items but for individual items
+- **flex**: shorthand for (flex-grow) (flex-shrink) (flex-basis)
+- **align-self**: like align-items but for individual items
   - auto (default, which means inherit from align-items of parent), flex-start, flex-end, center
