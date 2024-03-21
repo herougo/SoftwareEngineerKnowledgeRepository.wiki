@@ -325,3 +325,26 @@ The following properties are inherited from parents by default.
 - direction
 - visibility
 - word-spacing
+
+### Media Queries
+
+```CSS
+.hi {
+  color: red;
+}
+
+/* all screen types (including print) and width <= 500px
+@media all and (max-width: 500px) {
+  .hi {
+    color: blue;
+  }
+}
+/* equivalent syntax */
+@media (max-width: 500px) {
+  .hi {
+    color: blue;
+  }
+}
+```
+
+Note that CSS reads from top to bottom, so blue overwrites red for widths <= 500px.
