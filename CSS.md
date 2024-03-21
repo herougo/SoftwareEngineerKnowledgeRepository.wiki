@@ -345,6 +345,13 @@ The following properties are inherited from parents by default.
     color: blue;
   }
 }
+
+@media (max-width: 500px) and (orientation: landscape) {
+  /* and */
+}
+@media (max-width: 500px), (orientation: landscape) {
+  /* or */
+}
 ```
 
 Note that CSS reads from top to bottom, so blue overwrites red for widths <= 500px.
