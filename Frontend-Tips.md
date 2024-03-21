@@ -5,9 +5,10 @@
     - they do not account for address bars on mobile
     - zooms don't work
 
-3) 
+3) Avoid position absolute unless necessary (e.g. flex and grid not working)
 
 Sources:
 
 1) https://www.youtube.com/watch?v=EJtmfkKulNA
 2) https://www.youtube.com/watch?v=veEqYQlfNx8
+3) https://www.youtube.com/watch?v=fF_NVrd1s14
