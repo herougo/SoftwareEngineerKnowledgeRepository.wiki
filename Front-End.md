@@ -6,5 +6,6 @@ While Front-End isn't my main goal for what I want to work on, it is valuable an
 - [React Hooks](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/React-Hooks)
 - [HTML](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/HTML)
 - [CSS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSS)
+- [Frontend Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Frontend-Patterns)
 - [Bootstrap](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Bootstrap)
 - [Frontend Tips](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Frontend-Tips)
