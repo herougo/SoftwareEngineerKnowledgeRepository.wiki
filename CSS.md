@@ -363,4 +363,28 @@ Source: https://www.w3schools.com/cssref/css_pr_margin-inline.php
 - **margin-inline** and **margin-block**: "horizontal" and "vertical" (wrt language direction) versions of margin (default 0).
 - `margin-inline: auto` centres content "horizontally".
 
+### picture Tag
 
+`picture` contains 1 `img` tag and zero or more `source` tags.
+
+```HTML
+<picture>
+  <source srcset="/media/cc0-images/surfer-240-200.jpg" media="(orientation: portrait)" />
+  <img src="/media/cc0-images/painted-hand-298-332.jpg" alt="" />
+</picture>
+```
+
+`source` shows source image for particular situations and `img` provides fallback image.
+
+### main Tag
+
+Sources:
+
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main#:~:text=Technical%20summary-,%3A%20The%20Main%20element,central%20functionality%20of%20an%20application.
+- https://www.w3schools.com/tags/tag_main.asp
+
+The <main> HTML element represents the dominant content of the <body> of a document.
+
+The content inside the <main> element should be unique to the document. It should not contain any content that is repeated across documents such as sidebars, navigation links, copyright information, site logos, and search forms.
+
+Note: There must not be more than one <main> element in a document. The <main> element must NOT be a descendant of an <article>, <aside>, <footer>, <header>, or <nav> element.
