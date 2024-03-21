@@ -394,3 +394,29 @@ Note: There must not be more than one main element in a document. The main eleme
 Source: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article
 
 The article HTML element represents a self-contained composition in a document, page, application, or site, which is intended to be independently distributable or reusable (e.g., in syndication). Examples include: a forum post, a magazine or newspaper article, or a blog entry, a product card, a user-submitted comment, an interactive widget or gadget, or any other independent item of content.
+
+### Flexbox
+
+Source: https://www.youtube.com/playlist?list=PLC3y8-rFHvwg6rjbiMadCILrjh7QkvzoQ
+
+- Flexbox involves a **container** its **items**.
+- Axes are the **main** axis (left to right by default) and the **cross** axis.
+  - main start to main end (length of main size), cross start to cross end (length of cross size)
+
+Flex container properties with possible values
+
+- **display**
+  - flex, inline-flex (inline flex container that wraps around content)
+- **flex-direction**
+  - row (default left to right), row-reverse, column, column-reverse
+- **flex-wrap**
+  - nowrap (default), wrap (like text wrapping), wrap-reverse (pushes items above instead of below for wrap)
+- **flex-flow**: shorthand for (flex-direction) (flex-wrap)
+- **justify-content**: justify based on main axis
+  - flex-start (items "float" at start), flex-end (items "float" at end), center
+  - space-between (Item (space) Item (space) Item)
+  - space-around ((space) Item (space) (space) Item (space) (space) Item (space))
+  - space-evenly ((space) Item (space) Item (space) Item (space))
+- **align-items**: cross axis aligning of items
+  - stretch (default), flex-start (justify start on cross axis), flex-end (justify end on cross axis), center, baseline (lines up bottoms of text regardless of padding)
+- **align-content**
