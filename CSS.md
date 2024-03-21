@@ -308,3 +308,18 @@ Sources:
      viewport - then it "sticks" in place (like position:fixed). */
 }
 ```
+
+### Inheritance
+
+Source:
+
+- https://web.dev/learn/css/inheritance
+
+The following properties are inherited from parents by default.
+
+- color
+- font
+- text-align
+- direction
+- visibility
+- word-spacing
