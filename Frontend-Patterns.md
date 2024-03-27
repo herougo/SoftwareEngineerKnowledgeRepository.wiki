@@ -52,3 +52,12 @@ Source: https://www.youtube.com/watch?v=lbTvAYGUxP4
   }
 }
 ```
+
+### Responsive Navbar Menu (Hamburger at Small Screen Sizes)
+
+Inspired by
+
+- Kevin Powell's sliding behaviour: https://www.youtube.com/watch?v=8QKOaTYvYUA
+- Web Dev Simplified for everything else: https://youtu.be/At4B7A4GOPg
+
+[See Code](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Frontend-Patterns-Responsive-Navbar)
