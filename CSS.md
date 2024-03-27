@@ -450,4 +450,4 @@ Zooming
   - source: https://stackoverflow.com/questions/29390155/what-exactly-changes-in-the-css-rendering-when-desktop-browsers-zoom-in-or-out#:~:text=Zooming%20as%20implemented%20in%20modern,pixels%20are%20doubled%20in%20size.
 - From personal experience, 100% -> 200% means
   - viewport dimension remain the same
-  - actual pixel width is halved and "stretched up to the screen"
+  - actual pixel width is halved (affects things with px units like media queries) and "stretched up to the screen"
