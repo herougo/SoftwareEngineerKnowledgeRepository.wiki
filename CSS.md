@@ -437,3 +437,17 @@ Flex item properties
 - **flex**: shorthand for (flex-grow) (flex-shrink) (flex-basis)
 - **align-self**: like align-items but for individual items
   - auto (default, which means inherit from align-items of parent), flex-start, flex-end, center
+
+### Units
+
+- rem: relative to the HTML root font size
+- em: relative to the parent font size (e.g. 1em is the parent's font size)
+- px: pixels (self-explanatory)
+
+Zooming
+
+- "Zooming as implemented in modern browsers consists of nothing more than “stretching up” pixels. That is, the width of the element is not changed from 128 to 256 pixels; instead the actual pixels are doubled in size"
+  - source: https://stackoverflow.com/questions/29390155/what-exactly-changes-in-the-css-rendering-when-desktop-browsers-zoom-in-or-out#:~:text=Zooming%20as%20implemented%20in%20modern,pixels%20are%20doubled%20in%20size.
+- From personal experience, 100% -> 200% means
+  - viewport dimension remain the same
+  - actual pixel width is halved and "stretched up to the screen"
