@@ -444,6 +444,10 @@ Flex item properties
 - em: relative to the parent font size (e.g. 1em is the parent's font size)
 - px: pixels (self-explanatory)
 
+Defaults
+
+- root font size: 16px
+
 Zooming
 
 - "Zooming as implemented in modern browsers consists of nothing more than “stretching up” pixels. That is, the width of the element is not changed from 128 to 256 pixels; instead the actual pixels are doubled in size"
