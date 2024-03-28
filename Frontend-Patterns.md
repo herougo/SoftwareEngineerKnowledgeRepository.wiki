@@ -61,3 +61,21 @@ Inspired by
 - Web Dev Simplified for everything else: https://youtu.be/At4B7A4GOPg
 
 [See Code (Without Padding and Font Sizing)](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Frontend-Patterns-Responsive-Navbar)
+
+## Simple Layout
+
+### Evenly Distributed Columns
+
+```CSS
+.flex-container {
+  display: flex;
+}
+.flex-container > * {
+  flex-basis: 100%;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+```
