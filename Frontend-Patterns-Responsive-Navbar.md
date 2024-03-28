@@ -1,3 +1,32 @@
+### Padding, Margin, Font Size Choices
+
+```CSS
+:root {
+	--clr-navbar-text: #FFF;
+	--clr-navbar-link-hover: #555;
+	--clr-navbar-bg: #333;
+	
+	/* default 16px with line-height 1.2 (may change based on font family)*/
+
+	/* customizable */
+	--line-height-root: 1.2;
+	--font-size-brand-name: 1.5rem;
+	--margin-brand-name: .5rem;
+	--height-hamburger-icon: var(--font-size-brand-name) * var(--line-height-root);
+	--margin-navbar-links: 0.5rem;
+	
+	/* computed */
+	--height-navbar-approximate: calc(
+		var(--font-size-brand-name) * var(--line-height-root)
+		+ 2 * var(--margin-brand-name)
+	);
+	
+	line-height: var(--line-height-root);
+}
+```
+
+### Code Without Padding, Margins, and Font Size
+
 ```HTML
 <!DOCTYPE html>
 <html>
