@@ -443,6 +443,11 @@ Flex item properties
 - rem: relative to the HTML root font size
 - em: relative to the parent font size (e.g. 1em is the parent's font size)
 - px: pixels (self-explanatory)
+- fr: a relation unit using remaining space
+  - e.g. width: 800px, grid-template-columns: 300px 12.5% 1fr 1fr
+    - 300px 100px 200px 200px
+  - e.g. width: 800px, grid-template-columns: 1fr 3fr
+    - 200px 600px
 
 Defaults
 
