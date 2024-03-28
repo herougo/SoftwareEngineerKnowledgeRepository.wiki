@@ -438,6 +438,54 @@ Flex item properties
 - **align-self**: like align-items but for individual items
   - auto (default, which means inherit from align-items of parent), flex-start, flex-end, center
 
+### Grid
+
+```CSS
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);  /* 4 equally-sized columns */
+  grid-auto-rows: minmax(100px, auto); /* default row size to be min 
+                                         of 150px and max of fitting the content */
+  grid-template-rows: 150px; /* explicit row size for 1st row */
+  gap: 10px;
+}
+
+.grid-container2 {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar content"
+    "sidebar content"
+}
+.grid-item-1 {
+  grid-area: header;
+}
+.grid-item-2 {
+  grid-area: sidebar;
+}
+
+.grid-container2-v2 {
+  display: grid;
+}
+.grid-item-1-v2 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  /* equivalent to grid-column: 1 / 3; */
+  /* alternatively use grid-column: span 2; */
+}
+.grid-item-2-v2 {
+  grid-row-start: 1;
+  grid-row-end: 3;
+  /* equivalent to grid-row: 1 / 3; */
+  /* alternatively use grid-row: span 2; */
+}
+
+```
+
+(Can use justify-content, align-content, etc with grid)
+
+- What does this mean??
+
 ### Units
 
 - rem: relative to the HTML root font size
