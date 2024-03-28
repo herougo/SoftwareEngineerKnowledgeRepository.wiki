@@ -79,3 +79,22 @@ Inspired by
   grid-template-columns: 1fr 1fr 1fr 1fr;
 }
 ```
+
+### Evenly Distributed Columns With Minimum Column Size
+
+```CSS
+.grid {
+  --min-col-size: 200px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(var(--min-col-size), 1fr));
+}
+```
+
+Explanation
+
+- minmax
+    - takes in 2 arguments minmax(min, max)
+    - Defines a size range greater than or equal to min and less than or equal to max.
+    - if max < min, then max is ignored and minmax(min,max) is treated as min.
+- auto-fill
+    - If the grid container has a definite or maximal size in the relevant axis, then the number of repetitions is the largest possible positive integer that does not cause the grid to overflow its grid container.
