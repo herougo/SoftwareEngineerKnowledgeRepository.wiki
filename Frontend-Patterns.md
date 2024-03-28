@@ -53,6 +53,23 @@ Source: https://www.youtube.com/watch?v=lbTvAYGUxP4
 }
 ```
 
+### Content with "Constant Length" Sidebar
+
+```CSS
+.main-with-sidebar {
+  display: flex;
+  flex-wrap: wrap;
+}
+.main-with-sidebar > :first-child {
+  flex-basis: 500px;
+  flex-grow: 9999;
+}
+.main-with-sidebar > :last-child {
+  flex-basis: 300px;
+  flex-grow: 1; /* make sure it grows on 2nd row */
+}
+```
+
 ### Responsive Navbar Menu (Hamburger at Small Screen Sizes)
 
 Inspired by
