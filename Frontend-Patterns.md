@@ -67,14 +67,14 @@ Inspired by
 ### Evenly Distributed Columns
 
 ```CSS
-.flex-container {
+.even-columns-flex {
   display: flex;
 }
-.flex-container > * {
+.even-columns-flex > * {
   flex-basis: 100%;
 }
 
-.grid-container {
+.even-columns-grid {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr;
 }
