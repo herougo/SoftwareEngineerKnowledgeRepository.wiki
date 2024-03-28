@@ -96,5 +96,8 @@ Explanation
     - takes in 2 arguments minmax(min, max)
     - Defines a size range greater than or equal to min and less than or equal to max.
     - if max < min, then max is ignored and minmax(min,max) is treated as min.
+    - e.g. minmax(30%, 70%) 1fr 1fr -> 70% 1fr 1fr
+    - minmax(30%, 70%) minmax(30%, 70%) 1fr -> 246px 246px 8px (3rd using minimum size for the content)
+    - What exactly does it do? I don't know!
 - auto-fill
     - If the grid container has a definite or maximal size in the relevant axis, then the number of repetitions is the largest possible positive integer that does not cause the grid to overflow its grid container.
