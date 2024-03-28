@@ -50,6 +50,9 @@ body {
 	position: fixed;
 	width: 100%;
 	display: flex;
+	flex-wrap: wrap; /* just in case the root font size is changed
+	                    and we need to display the brand title and links
+	                    on separate lines */
 	align-items: center;
 	justify-content: space-between;
 	background-color: var(--clr-navbar-bg);
@@ -83,7 +86,7 @@ body {
 .icon-btn {
 	border: none;
 	background-color: transparent;
-    cursor: pointer;
+	cursor: pointer;
 }
 
 .navbar__hamburger-icon {
