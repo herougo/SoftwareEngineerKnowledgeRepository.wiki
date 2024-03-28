@@ -118,3 +118,15 @@ Explanation
     - What exactly does it do? I don't know!
 - auto-fill
     - If the grid container has a definite or maximal size in the relevant axis, then the number of repetitions is the largest possible positive integer that does not cause the grid to overflow its grid container.
+
+### Wrapper/Container
+
+```CSS
+.wrapper {
+  margin-right: auto; /* centres the content */
+  margin-left:  auto;
+  max-width: 960px;
+  padding-right: 10px; /* make sure content isn't next to the edge */
+  padding-left:  10px;
+}
+```
