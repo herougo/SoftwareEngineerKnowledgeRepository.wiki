@@ -8,6 +8,11 @@
 3) Avoid position absolute unless necessary (e.g. flex and grid not working)
 4) 1 h1 per page (use h2 etc for multiple headings).
 5) Try to "let the browser work for you". For example, instead of setting a constant height and media queries, use min-height to prevent overflow (or max-width).
+6) You can use `--clr-neutral-hsl-300: 241, 100%, 89%` then `hsl(var(--clr-neutral-hsl-200), 0.7)`. 
+7) Short forms
+
+    - fs = font size
+    - fw = font weight
 
 Sources:
 
