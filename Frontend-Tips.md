@@ -21,3 +21,14 @@ Sources:
 3) https://www.youtube.com/watch?v=fF_NVrd1s14
 4) https://www.youtube.com/watch?v=A6IpZ2GlMM4
 5) https://www.youtube.com/watch?v=x4u1yp3Msao
+
+# Tricks
+
+1) Making the body height 100%.
+
+```CSS
+html, 
+body {
+    height: 100%; /* just body may not be enough */
+}
+```
