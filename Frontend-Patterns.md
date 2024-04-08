@@ -182,3 +182,16 @@ For example, have icon and title aligned to the left and buttons aligned on the 
   justify-content: space-between;
 }
 ```
+
+## CSS Code Patterns
+
+### Colour Reuse Within a Div
+
+```CSS
+.summary-item[data-item-type="accent1"] {
+  --item-color-hsl: var(--clr-hsl-accent1);
+}
+.summary-item__title {
+  color: hsl(var(--item-color-hsl), 0.5);
+}
+```
