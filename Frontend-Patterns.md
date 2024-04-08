@@ -158,3 +158,27 @@ Margin
   margin-inline: auto;
 }
 ```
+
+### Left and Right Aligned Divs
+
+For example, have icon and title aligned to the left and buttons aligned on the right.
+
+```HTML
+<div class="left-right-aligned">
+  <div>
+    <img />
+    <p>Stuff</p>
+  </div>
+  <div>
+    <button>Hi</button>
+  </div>
+</div>
+
+```
+
+```CSS
+.left-right-aligned {
+  display: flex;
+  justify-content: space-between;
+}
+```
