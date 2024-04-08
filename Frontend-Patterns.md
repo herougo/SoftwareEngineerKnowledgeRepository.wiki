@@ -152,3 +152,9 @@ Grid
                             (1 value means set both to be that value). */
 }
 ```
+Margin
+```CSS
+.element {
+  margin-inline: auto;
+}
+```
