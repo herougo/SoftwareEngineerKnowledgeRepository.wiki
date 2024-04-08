@@ -130,3 +130,25 @@ Explanation
   padding-left:  10px;
 }
 ```
+
+### Centre a Div
+
+Flexbox
+
+```CSS
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+```
+
+Grid
+
+```CSS
+.container {
+  display: grid;
+  place-content: center; /* shorthand for align-content and justify-content
+                            (1 value means set both to be that value). */
+}
+```
