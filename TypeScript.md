@@ -210,5 +210,57 @@ const wrappedValue: Wrapped<number> = { value: 10 };
 class NamedValue<S = string, T extends string> {
   ...
 }
-
 ```
+// Partial changes all the properties in an object to be optional.
+let pointPart: Partial<Point> = {};
+
+// Required changes all the properties in an object to be required.
+let pointPart: Required<NamedPoint> = {x: 1, y: 2, name: "my_point"};
+
+// Record<string, number> is equivalent to { [key: string]: number }
+
+// Omit removes keys from an object type.
+let pointPart: Omit<NamedPoint, 'x' | 'y'> = {name: 'hello'};
+
+// Pick removes all but the specified keys from an object type.
+let pointPart: Omit<NamedPoint, 'x' | 'y'> = {x: 1, y: 2};
+
+// Exclude removes types from a union.
+type Primitive = string | number | boolean
+const value: Exclude<Primitive, string> = true;
+
+// ReturnType extracts the return type of a function type.
+// Parameters extracts the parameter types of a function type as an array.
+type PointGenerator = (param: number) => { x: number; y: number; };
+const point: ReturnType<PointGenerator> = {
+  x: 10,
+  y: 20
+};
+const param: Parameters<PointGenerator>[0] = 0;
+
+// Readonly is used to create a new type where all properties are readonly, meaning they cannot be modified once assigned a value.
+const person: Readonly<Person> = {
+  name: "Dylan",
+  age: 35,
+};
+person.name = 'Israel';
+
+// keyof is a keyword in TypeScript which is used to extract the key type from an object type.
+// keyof with explicit keys: When used on an object type with explicit keys,
+// keyof creates a union type with those keys.
+function printPersonProperty(person: Person, property: keyof Person) {
+  ...
+}
+
+// keyof can also be used with index signatures to extract the index type.
+type StringMap = { [key: string]: unknown };
+// `keyof StringMap` resolves to `string` here
+function createStringPair(property: keyof StringMap, value: string): StringMap {
+  ...
+}
+```
+
+NULL
+
+- By default null and undefined handling is disabled, and can be enabled by setting strictNullChecks to true.
+- When strictNullChecks is enabled, TypeScript requires values to be set unless undefined is explicitly added to the type.
