@@ -1,3 +1,7 @@
+Source:
+
+- https://www.w3schools.com/typescript/index.php
+
 ```
 npm install typescript --save-dev
 tsc sandbox.ts  # compile
@@ -179,4 +183,32 @@ abstract class Polygon {
 class Rectangle extends Polygon {
   ...
 }
+```
+GENERICS
+
+```Typescript
+// with functions
+function createPair<S, T>(v1: S, v2: T): [S, T] {
+  return [v1, v2];
+}
+console.log(createPair<string, number>('hello', 42)); // ['hello', 42]
+
+// with classes
+class NamedValue<T> {
+  private _value: T | undefined;
+
+  ...
+}
+let value = new NamedValue<number>('myNumber');
+value.setValue(10);
+
+// with type aliases
+type Wrapped<T> = { value: T };
+const wrappedValue: Wrapped<number> = { value: 10 };
+
+// default type values AND extends
+class NamedValue<S = string, T extends string> {
+  ...
+}
+
 ```
