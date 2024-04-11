@@ -211,6 +211,10 @@ class NamedValue<S = string, T extends string> {
   ...
 }
 ```
+
+OTHER
+
+```TYpescript
 // Partial changes all the properties in an object to be optional.
 let pointPart: Partial<Point> = {};
 
