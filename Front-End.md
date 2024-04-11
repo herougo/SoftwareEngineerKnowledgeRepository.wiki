@@ -9,3 +9,4 @@ While Front-End isn't my main goal for what I want to work on, it is valuable an
 - [Frontend Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Frontend-Patterns)
 - [Bootstrap](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Bootstrap)
 - [Frontend Tips](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Frontend-Tips)
+- [TypeScript](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/TypeScript)
