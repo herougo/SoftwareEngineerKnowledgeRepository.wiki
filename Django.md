@@ -4,6 +4,8 @@ Notes:
 - **Views**: Django views are Python functions that takes http requests and returns http response, like HTML documents.
 Views are usually put in a file called views.py located on your app's folder.
 
+## Commands
+
 ```
 django-admin startproject my_tennis_club  # create project
 python manage.py migrate  # apply model migrations
@@ -12,7 +14,7 @@ python manage.py runserver  # run the project
 python manage.py startapp members  # create members app
 ```
 
-File Structure (React App)
+## File Structure (React App)
 
 ```
 my_tennis_club
@@ -39,6 +41,8 @@ my_tennis_club
         urls.py
         wsgi.py
 ```
+
+## Add an App and View
 
 my_tennis_club/members/urls.py:
 
@@ -85,4 +89,34 @@ INSTALLED_APPS = [
     ...
     'members'
 ]
+```
+
+## Add API Get Endpoint
+
+api/urls.py
+
+```python
+from django.urls import path
+from .views import UserInRoom
+
+urlpatterns = [
+    path('user-in-room', UserInRoom.as_view())
+]
+```
+
+api/views.py
+
+```python
+from rest_framework.views import APIView
+from django.http import JsonResponse
+
+class UserInRoom(APIView):
+    def get(self, request, format=None):
+        if not self.request.session.exists(self.request.session.session_key):
+            self.request.session.create()
+
+        data = {
+            'code': self.request.session.get('room_code')
+        }
+        return JsonResponse(data, status=status.HTTP_200_OK)
 ```
