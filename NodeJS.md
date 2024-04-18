@@ -89,3 +89,10 @@ import * as math from './add.mjs';  // note the mjs
 // OR use import {add} from './add.mjs';
 ```
 
+## UNNAMED
+
+Can import json files as variables
+
+```JavaScript
+const data = require("./data.json");
+```
