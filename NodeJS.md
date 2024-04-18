@@ -17,3 +17,40 @@ Source:
 ### Hello World
 
 `node index.js  # run index.js`
+
+### Modules
+
+Types of modules
+
+- built-in
+- local
+- third party modules
+
+- CommonJS is a standard that states how a module should be structured and shared (adopted by Node.js in its early days).
+- In node.js, each file is a module that is isolated by default
+- Before a module's code is executed, Node.js will wrap it with a function wrapper that provides module scope (i.e. `(function(...) { // module code }`). Here are the parameters of said function.
+    - exports - copy of module.exports
+    - require
+    - module
+    - __filename
+    - __dirname
+- module caching: sebsequent requires to the same module will not reload it (it is cached).
+
+CommonJS way of doing modules
+
+```JavaScript
+const add = (a, b) => {
+  return a + b;
+}
+
+module.exports = add;
+/* Can also do
+module.exports = { add };
+exports.add = add;
+*/
+```
+
+```JavaScript
+const add = require('./add.js');  // require('./add'); also works and is common
+```
+
