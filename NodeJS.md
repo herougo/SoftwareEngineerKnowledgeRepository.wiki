@@ -18,7 +18,7 @@ Source:
 
 `node index.js  # run index.js`
 
-### Modules
+## Modules
 
 Types of modules
 
@@ -36,7 +36,7 @@ Types of modules
     - __dirname
 - module caching: sebsequent requires to the same module will not reload it (it is cached).
 
-CommonJS way of doing modules
+### CommonJS Way of Doing Modules
 
 ```JavaScript
 const add = (a, b) => {
@@ -45,12 +45,47 @@ const add = (a, b) => {
 
 module.exports = add;
 /* Can also do
-module.exports = { add };
+module.exports = { add }
 exports.add = add;
 */
 ```
 
 ```JavaScript
 const add = require('./add.js');  // require('./add'); also works and is common
+```
+
+## ES Modules
+
+- Introduced with ES2015
+- export can be default or named
+- default exports can be assigned any name while importing
+- named exports must have the imported name be the same
+- mjs is the file format for this and is only for node.js
+
+```JavaScript
+const add = (a, b) => {
+  return a + b;
+}
+
+export default add;
+/* Can also do
+export default (a, b) => { ... }
+export default { add }
+*/
+```
+
+```JavaScript
+import add from './add.mjs';  // note the mjs
+```
+
+Alternatively
+
+```JavaScript
+export const add = (a, b) => { ... };
+```
+
+```JavaScript
+import * as math from './add.mjs';  // note the mjs
+// OR use import {add} from './add.mjs';
 ```
 
