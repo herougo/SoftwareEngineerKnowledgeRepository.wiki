@@ -132,3 +132,18 @@ emitter.on("order-pizza", (size) => {
 }
 emitter.emit("order-pizza", "large");  // trigger event
 ```
+
+```JavaScript
+const EventEmitter = require("node:events");
+
+class PizzaShop extends EventEmitter {
+  constructor() {
+    super();
+    this.orderNumber = 0;
+  }
+  order(size, topping) {
+    this.orderNumber++;
+    this.emit("order", size, topping);
+  }
+}
+```
