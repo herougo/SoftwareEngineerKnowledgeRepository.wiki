@@ -89,10 +89,31 @@ import * as math from './add.mjs';  // note the mjs
 // OR use import {add} from './add.mjs';
 ```
 
-## UNNAMED
+## Unsorted
 
 Can import json files as variables
 
 ```JavaScript
 const data = require("./data.json");
+```
+
+## Built-In Modules
+
+### Path module
+
+```JavaScript
+const path = require("node:path");
+
+console.log(__filename);  // /path/to/file.js
+console.log(__dirname);  // /path/to
+
+console.log(path.basename(__filename));  // file.js
+console.log(path.basename(__dirname));  // to
+
+console.log(path.extname(__filename));  // .js
+console.log(path.extname(__dirname));  // 
+
+console.log(path.isAbsolute(__filename));  // true
+
+console.log(path.join("folder1", "folder2", "index.html"); // folder1/folder2/index.html
 ```
