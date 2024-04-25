@@ -147,3 +147,29 @@ class PizzaShop extends EventEmitter {
   }
 }
 ```
+
+### fs Module
+
+```JavaScript
+const fs = require("node:fs");
+
+const fileContents = fs.readFileSync("file.txt", "utf-8");
+
+fs.readFile("file.txt", "utf-8", (error, data) => {
+  if (error) {
+    console.log(error);
+  } else {
+    console.log(data);
+  }
+});
+
+fs.writeFileSync("greet.txt", "Hello");
+
+fs.writeFile("greet.txt", " world", { flag: "a" }, (err) => {
+  if (err) {
+    console.log(err);
+  } else {
+    console.log("File written");
+  }
+});
+```
