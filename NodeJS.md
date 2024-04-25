@@ -209,3 +209,34 @@ readableStream.pipe(writeableStream);
 //   writeableStream.write(chunk);
 // });
 ```
+
+### http Module
+
+Simple Node server (you should use a web framework instead for your own projects)
+
+Content Type options
+
+- text/plain
+- application/json
+- text/html
+
+```JavaScript
+const http = require("node:http");
+
+const server = http.createServer((req, res) => {
+  if (req.url === "/about") {
+    // ...
+  } else {
+    const superHero = {
+      firstName: "Bruce",
+      lastName: "Wayne",
+    }
+    res.writeHead(200, { "Content-Type": "application/json" });
+    res.end(JSON.stringify(superHero));
+  }
+}
+
+server.listen(3000, () => {
+  console.log("Server running on port 3000");
+});
+```
