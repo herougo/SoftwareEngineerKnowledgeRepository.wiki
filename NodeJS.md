@@ -173,3 +173,22 @@ fs.writeFile("greet.txt", " world", { flag: "a" }, (err) => {
   }
 });
 ```
+
+Promises version of fs (less performant, but otherwise recommended)
+
+```JavaScript
+const fs = require("node:fs/promises");
+fs.readFile("file.txt", "utf-8")
+  .then((data) => console.log(data))
+  .catch((error) => console.log(error));
+
+async function readFile() {
+  try {
+    const data = await fs.readFile("file.txt", "utf-8");
+    console.log(data);
+  } catch (err) {
+    console.log(err);
+  }
+}
+readFile();
+```
