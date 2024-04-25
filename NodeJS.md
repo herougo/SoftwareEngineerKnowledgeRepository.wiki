@@ -192,3 +192,20 @@ async function readFile() {
 }
 readFile();
 ```
+
+Streams
+
+Question: How is the data event emitted?
+
+```JavaScript
+const readableStream = fs.createReadStream("file.txt", {encoding: "utf-8"});
+const writeableStream = fs.createWriteStream("file2.txt");
+
+readableStream.pipe(writeableStream);
+
+// Alternatively
+// readableStream.on("data", (chunk) => {
+//   console.log(chunk);
+//   writeableStream.write(chunk);
+// });
+```
