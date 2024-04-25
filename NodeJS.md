@@ -117,3 +117,18 @@ console.log(path.isAbsolute(__filename));  // true
 
 console.log(path.join("folder1", "folder2", "index.html"); // folder1/folder2/index.html
 ```
+
+### Events Module
+
+- **event**: an action or an occurrence that has happened in our application that we can respond to
+
+```JavaScript
+const EventEmitter = require("node:events");
+
+const emitter = new EventEmitter();
+
+emitter.on("order-pizza", (size) => {
+  console.log("Order received");
+}
+emitter.emit("order-pizza", "large");  // trigger event
+```
