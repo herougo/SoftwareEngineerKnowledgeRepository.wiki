@@ -214,3 +214,6 @@ Source:
   - extract method - highlight and Ctrl+R Ctrl+M (refactor method)
   - property - type "prop" then hit tab twice
     - also works for "ctor" and "dtor"
+- Testing a console app
+  - move logic into a class and test the class
+  - source: https://stackoverflow.com/questions/43160873/how-to-unit-test-a-console-program-that-reads-input-and-writes-to-the-console
