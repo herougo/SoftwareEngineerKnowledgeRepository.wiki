@@ -217,3 +217,7 @@ Source:
 - Testing a console app
   - move logic into a class and test the class
   - source: https://stackoverflow.com/questions/43160873/how-to-unit-test-a-console-program-that-reads-input-and-writes-to-the-console
+- "Mocking" a function that uses Console.ReadLine
+  - put readline in its own class
+  - write a subclass in the test (public class TestNameRetriever : ConsoleNameRetriever)
+  - https://stackoverflow.com/questions/3161341/c-sharp-unit-test-for-a-method-which-calls-console-readline
