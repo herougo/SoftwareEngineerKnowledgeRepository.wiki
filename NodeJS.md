@@ -241,3 +241,40 @@ server.listen(3000, () => {
   console.log("Server running on port 3000");
 });
 ```
+
+### Express
+
+```JavaScript
+const express = require('express')
+const app = express()
+const port = 3000
+
+app.get('/', (req, res) => {
+  res.send('Hello World!')  // sends a text HTTP response
+})
+
+// middleware
+function loadUser(req, res, next) {
+  // You would fetch your user from the db
+  var user = Users.fetchOne(req.params.id);
+  if (user) {
+    req.user = user;
+    next();
+  } else {
+    next(new Error('Failed to load user ' + req.params.id));
+  }
+}
+
+app.get('/user/:id/edit', loadUser, function(req, res){
+  res.send('Editing user ' + req.user.name);
+});
+
+app.listen(port, () => {
+  console.log(`Example app listening on port ${port}`)
+})
+```
+
+Explanation
+
+- loadUser and andRestrictToSelf: 
+- res.send: 
