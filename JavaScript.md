@@ -136,8 +136,23 @@ Solution:
 Sources:
 
 - https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+- https://aws.amazon.com/what-is/cross-origin-resource-sharing/#:~:text=Cross%2Dorigin%20resource%20sharing%20(CORS,resources%20in%20a%20different%20domain.
 
-**Cross-Origin Resource Sharing (CORS)** is an HTTP-header based mechanism that allows a server to indicate any origins (domain, scheme, or port) other than its own from which a browser should permit loading resources.
+**Cross-Origin Resource Sharing (CORS)** is an HTTP-header based mechanism which defines a way for client web applications that are loaded in one domain can interact with resources in another.
 
-(TO DO)
+Problem:
 
+- Before CORS, one could log into a banking application and be tricked into loading a different website in a separate tab. The website would use cookie data to maliciously interact with the bank.
+
+Solution:
+
+- prevent bank servers from accepting requests from these 3rd party websites.
+
+**current origin** - current browser URL
+
+**cross-origin** - the third-party URL
+
+Best practices
+
+- avoid wildcards in your CORS requirements
+- avoid null in your CORS requirements
