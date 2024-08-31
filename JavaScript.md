@@ -81,3 +81,52 @@ export { printName }
 ``` JavaScript
 import User, { printName } from './thing.js'
 ```
+
+### Closures
+
+Sources:
+
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+- https://medium.com/@mohdtalib.dev/lexical-environment-in-javascript-a2112b78a3cb
+- https://javascript.info/closure#lexical-environment
+
+**Closures** - the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment).
+
+- i.e. a closure gives functions access to variables from their outer scopes, even after the outer scopes have returned.
+- closures are created every time a function is created
+
+**lexical environment** - composed of 2 parts: Lexical Environment Record (object that stores all local variables like properties) and a reference to the outer lexical environment
+
+Example
+
+```JavaScript
+function createAdder(x) {
+    return function(y) {
+        return x+y;
+    }
+}
+const add5 = createAdder(5);
+console.log(add5(2)); // 7
+```
+Note:
+
+- The 5 is stored in the lexical environment with add5.
+- This value can change over time depending on the code.
+
+Interview Question
+
+What is the output of the following?
+
+```JavaScript
+// A
+for (var i = 0; i < 3; i++) {
+  setTimeout(() => console.log(i), 100);
+}
+// B
+for (let i = 0; i < 3; i++) {
+  setTimeout(() => console.log(i), 100);
+}
+```
+
+A: (prints "3" three times) var is defined outside each for block scope (function/global scoped)
+B: (prints "0", "1", and "2") let is defined inside each for block scope (block scoped)
