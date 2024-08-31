@@ -113,9 +113,7 @@ Note:
 - The 5 is stored in the lexical environment with add5.
 - This value can change over time depending on the code.
 
-Interview Question
-
-What is the output of the following?
+Interview Question: What is the output of the following?
 
 ```JavaScript
 // A
@@ -128,5 +126,18 @@ for (let i = 0; i < 3; i++) {
 }
 ```
 
-A: (prints "3" three times) var is defined outside each for block scope (function/global scoped)
-B: (prints "0", "1", and "2") let is defined inside each for block scope (block scoped)
+Solution:
+
+- A: (prints "3" three times) var is defined outside each for block scope (function/global scoped)
+- B: (prints "0", "1", and "2") let is defined inside each for block scope (block scoped)
+
+### Cross-Origin Resource Sharing (CORS)
+
+Sources:
+
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+
+**Cross-Origin Resource Sharing (CORS)** is an HTTP-header based mechanism that allows a server to indicate any origins (domain, scheme, or port) other than its own from which a browser should permit loading resources.
+
+(TO DO)
+
