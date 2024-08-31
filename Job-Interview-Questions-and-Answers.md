@@ -58,7 +58,7 @@ Source:
 - **Polymorphism** - when you can treat an object as a generic version of something, but when you access it, the code determines which exact type it is and calls the associated code (e.g. array of Vehicles which can have subclass type Car).
 virtual keyword for C++
 
-## REST
+## Web Development
 
 ### What is RPC? Vs REST?
 
@@ -81,6 +81,32 @@ Source:
 Source:
 
 - https://aws.amazon.com/compare/the-difference-between-grpc-and-rest/#:~:text=In%20gRPC%2C%20one%20component%20(the,updates%20data%20on%20the%20server.
+
+### Cross-Origin Resource Sharing (CORS)
+
+Sources:
+
+- https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
+- https://aws.amazon.com/what-is/cross-origin-resource-sharing/#:~:text=Cross%2Dorigin%20resource%20sharing%20(CORS,resources%20in%20a%20different%20domain.
+
+**Cross-Origin Resource Sharing (CORS)** is an HTTP-header based mechanism which defines a way for client web applications that are loaded in one domain can interact with resources in another.
+
+Problem:
+
+- Before CORS, one could log into a banking application and be tricked into loading a different website in a separate tab. The website would use cookie data to maliciously interact with the bank.
+
+Solution:
+
+- prevent bank servers from accepting requests from these 3rd party websites.
+
+**current origin** - current browser URL
+
+**cross-origin** - the third-party URL
+
+Best practices
+
+- avoid wildcards in your CORS requirements
+- avoid null in your CORS requirements
 
 ## Databases
 
@@ -153,29 +179,3 @@ Examples:
 - **Integration Tests** - (testing how modules interact together)
 - **Unit Tests** - (testing a particular module)
 - **Regression Tests** - tests that ensure no regression (e.g. tests for bug fixes)
-
-### Cross-Origin Resource Sharing (CORS)
-
-Sources:
-
-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS
-- https://aws.amazon.com/what-is/cross-origin-resource-sharing/#:~:text=Cross%2Dorigin%20resource%20sharing%20(CORS,resources%20in%20a%20different%20domain.
-
-**Cross-Origin Resource Sharing (CORS)** is an HTTP-header based mechanism which defines a way for client web applications that are loaded in one domain can interact with resources in another.
-
-Problem:
-
-- Before CORS, one could log into a banking application and be tricked into loading a different website in a separate tab. The website would use cookie data to maliciously interact with the bank.
-
-Solution:
-
-- prevent bank servers from accepting requests from these 3rd party websites.
-
-**current origin** - current browser URL
-
-**cross-origin** - the third-party URL
-
-Best practices
-
-- avoid wildcards in your CORS requirements
-- avoid null in your CORS requirements
