@@ -245,36 +245,77 @@ server.listen(3000, () => {
 ### Express
 
 ```JavaScript
-const express = require('express')
-const app = express()
-const port = 3000
+const express = require("express");
+const PORT = process.env.PORT || 3001;
+const app = express();
 
-app.get('/', (req, res) => {
-  res.send('Hello World!')  // sends a text HTTP response
-})
-
-// middleware
-function loadUser(req, res, next) {
-  // You would fetch your user from the db
-  var user = Users.fetchOne(req.params.id);
-  if (user) {
-    req.user = user;
-    next();
-  } else {
-    next(new Error('Failed to load user ' + req.params.id));
-  }
-}
-
-app.get('/user/:id/edit', loadUser, function(req, res){
-  res.send('Editing user ' + req.user.name);
+app.use((req, res, next) => {
+  console.log("App-wide middleware");
+  next(); // runs next middleware/route
 });
 
-app.listen(port, () => {
-  console.log(`Example app listening on port ${port}`)
-})
+function apiSpecificMiddleware(req, res, next) {
+  console.log("API-specific middleware");
+  next();
+  // next(new Error("error")); // causes an error to occur in the middleware chain
+}
+
+app.get("/api", (req, res) => {
+  console.log(`Saying hello`);
+  res.send("Hello 1 from server!" );
+});
+
+app.get("/api2/:id", apiSpecificMiddleware, (req, res) => {
+  let id = req.params.id;
+  console.log(`Saying hello 2`);
+  res.send(`Hello 2 from server with ${id}!`);
+});
+
+// General error handler
+app.use(function (err, req, res, next) {
+  if (process.env.NODE_ENV !== "test") console.error(err.stack);
+  const status = err.status || 500;
+  const message = err.message;
+
+  return res.status(status).json({
+    error: { message, status },
+  });
+});
+
+app.listen(PORT, () => {
+  console.log(`Server listening on ${PORT}`);
+});
+
+/* localhost:3001/api
+App-wide middleware
+Hello 1 from server!
+*/
+
+/* localhost:3001/api2/2
+App-wide middleware
+API-specific middleware
+Hello 2 from server with 2!
+*/
+```
+Routes
+```JavaScript
+router = express.Router();
+
+router.use(loggerMiddleware);
+
+// method 1
+router
+  .route("/:id")
+  .get(userGet)
+  .put(userPut)
+  .delete(userDelete);
+
+// method 2
+/*
+router.get("/:id", userGet);
+router.put("/:id", userGet);
+router.delete("/:id", userGet);
+*/
 ```
 
-Explanation
 
-- loadUser and andRestrictToSelf: 
-- res.send: 
