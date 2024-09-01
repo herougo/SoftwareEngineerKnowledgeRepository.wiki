@@ -341,3 +341,17 @@ app.get('/products/:id', cors(corsOptions), function (req, res, next) {
   res.json({msg: 'This is CORS-enabled for an allowed domain.'})
 })
 ```
+
+### Express morgan
+
+Source: https://dev.to/devland/how-to-use-morgan-in-your-nodejs-project-21im
+
+morgan is a logging library
+
+```JavaScript
+app.use(morgan('tiny'));
+
+// equivalent to
+// app.use(morgan(':method :url :status :res[content-length] - :response-time ms'))
+// prints e.g. "GET / 404 139 - 7.136 ms
+```
