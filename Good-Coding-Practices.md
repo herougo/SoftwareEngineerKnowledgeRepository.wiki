@@ -84,6 +84,58 @@ Nick Chapsas guidelines (C#) (https://www.youtube.com/watch?v=gyrSiY4SHxI)
 - Interface segregation principle: "Many client-specific interfaces are better than one general-purpose interface."
 - Dependency inversion principle: "Depend upon abstractions, [not] concretions."
 
+# Folder Structure
+
+### React
+
+Beginner
+
+- src
+  - components
+  - hooks
+  - utils
+
+Intermediate
+
+- public
+- src
+  - assets (global.css, logo.svg, images, etc)
+  - components
+    - form
+    - ui
+  - context
+  - data (json)
+  - hooks
+  - pages
+    - Home
+    - Login
+    - Settings
+    - Signup
+  - utils
+
+Advanced
+
+- public
+- src
+  - assets
+  - components
+  - context
+  - data
+  - features
+    - authentication (folder structure is same as src minus what you don't need)
+      - components
+      - hooks
+      - services
+      - index.js (when importing from src/features/authentication/..., import from this file instead)
+    - todos
+      - ...
+  - hooks
+  - layouts (e.g. navbar, page container, sidebar, etc)
+  - lib (i.e. facade for things like fetch)
+  - pages (Home.js, Login.js, Settings.js, Signup.js)
+  - services (i.e. API integration such as logging analytics)
+  - utils
+
 # Rejected
 
 Nick Chapsas
