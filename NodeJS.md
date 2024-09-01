@@ -320,4 +320,24 @@ router.delete("/:id", userGet);
 */
 ```
 
+### Express CORS
 
+Source: https://expressjs.com/en/resources/middleware/cors.html#enable-cors-for-a-single-route
+
+```JavaScript
+var cors = require('cors')
+
+var corsOptions = {
+  origin: function (origin, callback) {
+    // db.loadOrigins is an example call to load
+    // a list of origins from a backing database
+    db.loadOrigins(function (error, origins) {
+      callback(error, origins)
+    })
+  }
+}
+
+app.get('/products/:id', cors(corsOptions), function (req, res, next) {
+  res.json({msg: 'This is CORS-enabled for an allowed domain.'})
+})
+```
