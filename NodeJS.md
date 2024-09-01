@@ -260,8 +260,10 @@ function apiSpecificMiddleware(req, res, next) {
   // next(new Error("error")); // causes an error to occur in the middleware chain
 }
 
-app.get("/api", (req, res) => {
+// use async when dealing with a DB
+app.get("/api", async (req, res) => {
   console.log(`Saying hello`);
+  const dbResult = await prisma.post.findUnique(...);
   res.send("Hello 1 from server!" );
 });
 
