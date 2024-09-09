@@ -1,6 +1,11 @@
-source:
+Sources:
 
+- https://mui.com/material-ui/getting-started/
 - Codevolution: https://www.youtube.com/playlist?list=PLC3y8-rFHvwh-K9mDlrrcDywl7CeVL2rO
+
+### Questions
+
+How do you add css styles to material UI components?
 
 ### Installation
 
@@ -8,14 +13,14 @@ https://mui.com/material-ui/getting-started/installation/
 
 Please note that react and react-dom are peer dependencies, meaning you should ensure they are installed before installing Material UI.
 
+```
 "peerDependencies": {
   "react": "^17.0.0 || ^18.0.0",
   "react-dom": "^17.0.0 || ^18.0.0"
 },
 
 npm install @mui/material @emotion/react @emotion/styled
-
-How do you add css styles to material UI components?
+```
 
 ### Typography
 
