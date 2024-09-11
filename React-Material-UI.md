@@ -163,12 +163,300 @@ export const MuiButton = () => {
 ### Radio
 
 ```JavaScript
+import { useState } from 'react'
 import {
+  Box,
   FormControl,
   FormLabel,
   FormControlLabel,
   RadioGroup,
   Radio
 } from '@mui/material'
+
+const MuiRadioButton = () => {
+  const [value, setValue] = setState('')
+  const handleChange = (event) => {
+    setValue(event.target.value)
+  }
+  return (
+    <Box>
+      <FormControl>
+        <FormLabel id='job-experience-group-label'>
+          Years of Experience
+        </FormLabel>
+        <RadioGroup
+          name='job-experience-group'
+          aria-labelledby='job-experience-group-label'
+          value={value}
+          onChange={handleChange}
+        >
+          <FormControlLabel control={<Radio />} label='0-2' value='0-2' />
+          <FormControlLabel control={<Radio />} label='3-5' value='3-5' />
+          <FormControlLabel control={<Radio />} label='6-10' value='6-10' />
+        </RadioGroup>
+      </FormControl>
+    </Box>
+  )
+}
+```
+
+### Checkbox
+
+```JavaScript
+import { useState } from 'react'
+import {
+  Box,
+  FormControlLabel,
+  Checkbox,
+  FormControl,
+  FormLabel,
+  FormGroup
+} from '@mui/material'
+import BookmarkBorderIcon from '@mui/icons-material/BookmarkBorder'
+import BookmarkIcon from '@mui/icons-material/Bookmark'
+
+export const MuiCheckbox = () => {
+  const [acceptTnC, setAcceptTnC] = useState(false)
+  const [skills, setSkills] = useState<string[]>([])
+  console.log(skills)
+
+  const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    setAcceptTnC(event.target.checked)
+  }
+  const handleSkillChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    const index = skills.indexOf(event.target.value)
+    if (index === -1) {
+      setSkills([...skills, event.target.value])
+    } else {
+      setSkills(skills.filter(skill => skill !== event.target.value))
+    }
+  }
+  return (
+    <Box>
+      <Box>
+        <FormControlLabel
+          control={
+            <Checkbox
+              checked={acceptTnC}
+              onChange={handleChange}
+              size='small'
+              color='secondary'
+            />
+          }
+          label='Accept terms and conditions'
+        />
+      </Box>
+      <Box>
+        <Checkbox
+          icon={<BookmarkBorderIcon />}
+          checkedIcon={<BookmarkIcon />}
+          checked={acceptTnC}
+          onChange={handleChange}
+        />
+      </Box>
+      <Box>
+        <FormControl error>
+          <FormLabel>Skills</FormLabel>
+          <FormGroup>
+            <FormControlLabel
+              control={
+                <Checkbox
+                  value='html'
+                  checked={skills.includes('html')}
+                  onChange={handleSkillChange}
+                />
+              }
+              label='HTML'
+            />
+            <FormControlLabel
+              control={
+                <Checkbox
+                  value='css'
+                  checked={skills.includes('css')}
+                  onChange={handleSkillChange}
+                />
+              }
+              label='CSS'
+            />
+            <FormControlLabel
+              control={
+                <Checkbox
+                  value='javascript'
+                  checked={skills.includes('javascript')}
+                  onChange={handleSkillChange}
+                />
+              }
+              label='JavaScript'
+            />
+          </FormGroup>
+        </FormControl>
+      </Box>
+    </Box>
+  )
+}
+```
+
+### Switch
+
+```JavaScript
+import { Box, FormControlLabel, Switch } from '@mui/material'
+import { useState } from 'react'
+
+export const MuiSwitch = () => {
+  const [checked, setChecked] = useState(false)
+  console.log(checked)
+  const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    setChecked(event.target.checked)
+  }
+  return (
+    <Box>
+      <FormControlLabel
+        control={<Switch checked={checked} onChange={handleChange} />}
+        label='Dark mode'
+      />
+    </Box>
+  )
+}
+```
+
+### Rating
+
+```JavaScript
+import { Stack, Rating } from '@mui/material'
+import { useState } from 'react'
+import FavoriteIcon from '@mui/icons-material/Favorite'
+import FavoriteBorderIcon from '@mui/icons-material/FavoriteBorder'
+
+export const MuiRating = () => {
+  const [value, setValue] = useState<number | null>(3)
+  console.log(value)
+  const handleChange = (
+    _event: React.ChangeEvent<{}>,
+    newValue: number | null
+  ) => {
+    setValue(newValue)
+  }
+  return (
+    <Stack spacing={2}>
+      <Rating
+        value={value}
+        onChange={handleChange}
+        precision={0.5}
+        size='large'
+        icon={<FavoriteIcon fontSize='inherit' color='error' />}
+        emptyIcon={<FavoriteBorderIcon fontSize='inherit' />}
+        readOnly
+      />
+    </Stack>
+  )
+}
+
+```
+
+### Autocomplete
+
+```JavaScript
+import { Stack, Autocomplete, TextField } from '@mui/material'
+import { useState } from 'react'
+
+type Skill = {
+  id: number
+  label: string
+}
+
+const skills = ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React']
+const skillsOptions = skills.map((skill, index) => ({
+  id: index + 1,
+  label: skill
+}))
+
+export const MuiAutocomplete = () => {
+  const [value, setValue] = useState<string | null>(null)
+  const [skill, setSkill] = useState<Skill | null>(null)
+  console.log(skill)
+  return (
+    <Stack spacing={2} width='250px'>
+      <Autocomplete
+        options={skills}
+        renderInput={params => <TextField {...params} label='Skills' />}
+        value={value}
+        onChange={(event: any, newValue: string | null) => {
+          setValue(newValue)
+        }}
+      />
+      <Autocomplete
+        options={skillsOptions}
+        renderInput={params => <TextField {...params} label='Skills' />}
+        value={skill}
+        onChange={(_event: any, newValue: Skill | null) => {
+          setSkill(newValue)
+        }}
+      />
+    </Stack>
+  )
+}
+```
+
+### Paper, Box, Grid, Stack
+
+The Paper component is a container for displaying content on an elevated surface.
+
+The Box component is a generic container for grouping other components. It's a fundamental building block when working with Material UI—you can think of it as a <div> with extra built-in features, like access to your app's theme and the sx prop.
+
+Stack is a container component for arranging elements vertically or horizontally.
+
+```JavaScript
+import { Box, Stack, Grid, Paper } from '@mui/material'
+
+export const MuiLayout = () => {
+  return (
+    <Paper sx={{ padding: '32px' }} elevation={2}>
+      <Stack border='1px solid' spacing={2} direction='row'>
+        <Box
+          component='span'
+          sx={{
+            backgroundColor: 'primary.main',
+            color: 'white',
+            height: '100px',
+            width: '100px',
+            padding: '16px',
+            '&:hover': {
+              backgroundColor: 'primary.light'
+            }
+          }}>
+          Codevolution
+        </Box>
+        <Box
+          display='flex'
+          height='100px'
+          width='100px'
+          bgcolor='success.light'
+          p={2}></Box>
+      </Stack>
+      <Grid rowSpacing={2} columnSpacing={1} container my={4}>
+        <Grid item xs={6}>
+          <Box p={2} bgcolor='primary.light'>
+            Item 1
+          </Box>
+        </Grid>
+        <Grid item xs={6}>
+          <Box p={2} bgcolor='primary.light'>
+            Item 2
+          </Box>
+        </Grid>
+        <Grid item xs={6}>
+          <Box p={2} bgcolor='primary.light'>
+            Item 3
+          </Box>
+        </Grid>
+        <Grid item xs={6}>
+          <Box p={2} bgcolor='primary.light'>
+            Item 4
+          </Box>
+        </Grid>
+      </Grid>
+    </Paper>
+  )
+}
 ```
 
