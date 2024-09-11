@@ -7,6 +7,8 @@ Sources:
 
 How do you add css styles to material UI components?
 
+- answer: sx prop
+
 ### Installation
 
 https://mui.com/material-ui/getting-started/installation/
