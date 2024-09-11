@@ -701,3 +701,312 @@ export const MuiNavbar = () => {
   )
 }
 ```
+
+### Link
+
+```JavaScript
+import { Stack, Link, Typography } from '@mui/material'
+
+export const MuiLink = () => {
+  return (
+    <Stack spacing={2} m={4} direction='row'>
+      <Typography variant='h6'>
+        <Link href='#'>Link</Link>
+      </Typography>
+      <Link href='#' color='secondary' underline='hover'>
+        Secondary
+      </Link>
+      <Link href='#' variant='body2' underline='none'>
+        Body 2 link
+      </Link>
+    </Stack>
+  )
+}
+```
+
+### Breadcrumbs
+
+When displaying a path with each section of the path clickable.
+
+Example:
+
+Home / Catalog / Accessories / New Collection
+
+```JavaScript
+import { Box, Breadcrumbs, Link, Typography } from '@mui/material'
+import NavigateNextIcon from '@mui/icons-material/NavigateNext'
+
+export const MuiBreadcrumbs = () => {
+  return (
+    <Box m={2}>
+      <Breadcrumbs
+        separator={<NavigateNextIcon fontSize='small' />}
+        maxItems={3}
+        itemsAfterCollapse={2}
+        aria-label='breadcrumb'>
+        <Link underline='hover' href='#'>
+          Home
+        </Link>
+        <Link underline='hover' href='#'>
+          Catalog
+        </Link>
+        <Link underline='hover' href='#'>
+          Accessories
+        </Link>
+        <Link underline='hover' href='#'>
+          New Collection
+        </Link>
+        <Typography color='text.primary'>Shoes</Typography>
+      </Breadcrumbs>
+    </Box>
+  )
+}
+```
+
+### Drawer
+
+i.e. sliding section from hamburger buttons
+
+```JavaScript
+import { Drawer, Box, Typography, IconButton } from '@mui/material'
+import { useState } from 'react'
+import MenuIcon from '@mui/icons-material/Menu'
+
+export const MuiDrawer = () => {
+  const [isDrawerOpen, setIsDrawerOpen] = useState(false)
+
+  return (
+    <>
+      <IconButton
+        onClick={() => setIsDrawerOpen(true)}
+        size='large'
+        edge='start'
+        color='inherit'
+        aria-label='logo'>
+        <MenuIcon />
+      </IconButton>
+      <Drawer
+        anchor='left'
+        open={isDrawerOpen}
+        onClose={() => setIsDrawerOpen(false)}>
+        <Box p={2} width='250px' role='presentation' textAlign='center'>
+          <Typography variant='h6' component='div'>
+            Side Panel
+          </Typography>
+        </Box>
+      </Drawer>
+    </>
+  )
+}
+```
+
+### SpeedDial
+
+i.e. + circle button which expands to other icon buttons (usually used on mobile)
+
+```JavaScript
+import { SpeedDial, SpeedDialAction, SpeedDialIcon } from '@mui/material'
+import CopyIcon from '@mui/icons-material/FileCopyOutlined'
+import PrintIcon from '@mui/icons-material/Print'
+import ShareIcon from '@mui/icons-material/Share'
+import EditIcon from '@mui/icons-material/Edit'
+
+export const MuiSpeedDial = () => {
+  return (
+    <SpeedDial
+      ariaLabel='Navigation speed dial'
+      sx={{ position: 'absolute', bottom: 16, right: 16 }}
+      icon={<SpeedDialIcon openIcon={<EditIcon />} />}>
+      <SpeedDialAction icon={<CopyIcon />} tooltipTitle='Copy' tooltipOpen />
+      <SpeedDialAction icon={<PrintIcon />} tooltipTitle='Print' tooltipOpen />
+      <SpeedDialAction icon={<ShareIcon />} tooltipTitle='Share' tooltipOpen />
+    </SpeedDial>
+  )
+}
+```
+
+### BottomNavigation
+
+used more for mobile
+
+```JavaScript
+import { BottomNavigation, BottomNavigationAction } from '@mui/material'
+import HomeIcon from '@mui/icons-material/Home'
+import FavoriteIcon from '@mui/icons-material/Favorite'
+import PersonIcon from '@mui/icons-material/Person'
+import { useState } from 'react'
+
+export const MuiBottomNavigation = () => {
+  const [value, setValue] = useState(0)
+  return (
+    <BottomNavigation
+      sx={{ width: '100%', position: 'absolute', bottom: 0 }}
+      showLabels
+      value={value}
+      onChange={(event, newValue) => {
+        setValue(newValue)
+      }}>
+      <BottomNavigationAction label='Home' icon={<HomeIcon />} />
+      <BottomNavigationAction label='Favorites' icon={<FavoriteIcon />} />
+      <BottomNavigationAction label='Profile' icon={<PersonIcon />} />
+    </BottomNavigation>
+  )
+}
+```
+
+### Avatar
+
+circular profile pictures
+
+```JavaScript
+import { Stack, Avatar, AvatarGroup } from '@mui/material'
+export const MuiAvatar = () => {
+  return (
+    <Stack spacing={4}>
+      <Stack direction='row' spacing={1}>
+        <Avatar sx={{ bgcolor: 'primary.light' }}>BW</Avatar>
+        <Avatar sx={{ bgcolor: 'success.light' }}>CK</Avatar>
+      </Stack>
+      <Stack direction='row' spacing={1}>
+        <AvatarGroup max={3}>
+          <Avatar sx={{ bgcolor: 'primary.light' }}>BW</Avatar>
+          <Avatar sx={{ bgcolor: 'success.light' }}>CK</Avatar>
+          <Avatar
+            src='https://randomuser.me/api/portraits/women/79.jpg'
+            alt='Jane Doe'
+          />
+          <Avatar
+            src='https://randomuser.me/api/portraits/men/51.jpg'
+            alt='John Doe'
+          />
+        </AvatarGroup>
+      </Stack>
+      <Stack direction='row' spacing={1}>
+        <Avatar
+          variant='rounded'
+          sx={{ bgcolor: 'primary.light', width: 48, height: 48 }}>
+          BW
+        </Avatar>
+        <Avatar
+          variant='rounded'
+          sx={{ bgcolor: 'success.light', width: 48, height: 48 }}>
+          CK
+        </Avatar>
+      </Stack>
+    </Stack>
+  )
+}
+```
+
+### Badge
+
+e.g. showing how many notifications you got (circle on top right of icon)
+
+```JavaScript
+import { Stack, Badge } from '@mui/material'
+import MailIcon from '@mui/icons-material/Mail'
+
+export const MuiBadge = () => {
+  return (
+    <Stack spacing={2} direction='row'>
+      <Badge badgeContent={5} color='secondary'>
+        <MailIcon />
+      </Badge>
+      <Badge badgeContent={0} color='secondary' showZero>
+        <MailIcon />
+      </Badge>
+      <Badge badgeContent={100} color='secondary' max={999}>
+        <MailIcon />
+      </Badge>
+      <Badge color='secondary' variant='dot'>
+        <MailIcon />
+      </Badge>
+    </Stack>
+  )
+}
+```
+
+### List
+
+e.g. Email List
+
+```JavaScript
+import {
+  Box,
+  List,
+  ListItem,
+  ListItemText,
+  ListItemButton,
+  ListItemIcon,
+  Divider,
+  ListItemAvatar,
+  Avatar
+} from '@mui/material'
+import InboxIcon from '@mui/icons-material/Inbox'
+
+export const MuiList = () => {
+  return (
+    <Box sx={{ width: '400px', bgcolor: '#efefef' }}>
+      <List>
+        <ListItem disablePadding>
+          <ListItemButton>
+            <ListItemIcon>
+              <InboxIcon />
+            </ListItemIcon>
+            <ListItemText primary='List item 1' />
+          </ListItemButton>
+        </ListItem>
+        <Divider />
+        <ListItem>
+          <ListItemAvatar>
+            <Avatar>
+              <InboxIcon />
+            </Avatar>
+          </ListItemAvatar>
+          <ListItemText primary='List item 2' secondary='Secondary text' />
+        </ListItem>
+        <ListItem>
+          <ListItemText primary='List item 3' />
+        </ListItem>
+      </List>
+    </Box>
+  )
+}
+```
+
+### Chip
+
+Pill-shaped things which can be used for (possibly closeable) tags
+
+```JavaScript
+import { Stack, Chip, Avatar } from '@mui/material'
+import { useState } from 'react'
+
+export const MuiChip = () => {
+  const [chips, setChips] = useState(['Chip 1', 'Chip 2', 'Chip 3'])
+  const handleDelete = (chipToDelete: string) => {
+    setChips(chips => chips.filter(chip => chip !== chipToDelete))
+  }
+  return (
+    <Stack direction='row' spacing={1}>
+      <Chip label='Chip' color='primary' size='small' />
+      <Chip
+        label='Chip Outlined'
+        variant='outlined'
+        color='secondary'
+        avatar={<Avatar>V</Avatar>}
+      />
+      <Chip label='Click' color='success' onClick={() => alert('Clicked')} />
+      <Chip
+        label='Delete'
+        color='error'
+        onClick={() => alert('Clicked')}
+        onDelete={() => alert('Delete')}
+      />
+      {chips.map(chip => (
+        <Chip key={chip} label={chip} onDelete={() => handleDelete(chip)} />
+      ))}
+    </Stack>
+  )
+}
+```
