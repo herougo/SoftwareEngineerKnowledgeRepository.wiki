@@ -2,6 +2,7 @@ Sources:
 
 - https://mui.com/material-ui/getting-started/
 - Codevolution: https://www.youtube.com/playlist?list=PLC3y8-rFHvwh-K9mDlrrcDywl7CeVL2rO
+  - code: https://github.com/gopinav/React-MUI-Tutorials/tree/master/react-mui-demo
 
 ### Questions
 
@@ -1007,6 +1008,421 @@ export const MuiChip = () => {
         <Chip key={chip} label={chip} onDelete={() => handleDelete(chip)} />
       ))}
     </Stack>
+  )
+}
+```
+
+### Tooltip
+
+For example, when you hover over an edit icon, the "Edit" text shows up to describe it.
+
+```JavaScript
+import { Tooltip, IconButton } from '@mui/material'
+import DeleteIcon from '@mui/icons-material/Delete'
+
+export const MuiTooltip = () => {
+  return (
+    <Tooltip
+      title='Delete'
+      placement='right'
+      arrow
+      enterDelay={500}
+      leaveDelay={200}>
+      <IconButton>
+        <DeleteIcon />
+      </IconButton>
+    </Tooltip>
+  )
+}
+```
+
+### Table
+
+```JavaScript
+import {
+  TableContainer,
+  Table,
+  TableHead,
+  TableBody,
+  TableRow,
+  TableCell,
+  Paper
+} from '@mui/material'
+
+export const MuiTable = () => {
+  return (
+    <TableContainer sx={{ maxHeight: '300px' }} component={Paper}>
+      <Table stickyHeader aria-label='simple table'>
+        <TableHead>
+          <TableRow>
+            <TableCell>Id</TableCell>
+            <TableCell>First Name</TableCell>
+            <TableCell>Last Name</TableCell>
+            <TableCell align='center'>Email</TableCell>
+          </TableRow>
+        </TableHead>
+        <TableBody>
+          {tableData.map(row => (
+            <TableRow
+              key={row.id}
+              sx={{ '&:last-child td, &:last-child th': { border: 0 } }}>
+              <TableCell>{row.id}</TableCell>
+              <TableCell>{row.first_name}</TableCell>
+              <TableCell>{row.last_name}</TableCell>
+              <TableCell align='center'>{row.email}</TableCell>
+            </TableRow>
+          ))}
+        </TableBody>
+      </Table>
+    </TableContainer>
+  )
+}
+
+const tableData = [
+  {
+    id: 1,
+    first_name: 'Beret',
+    last_name: 'Lennard',
+    email: 'blennard0@pcworld.com',
+    gender: 'Female',
+    ip_address: '213.196.192.52'
+  },
+  ...
+]
+```
+
+### Alert
+
+```JavaScript
+import { Stack, Alert, AlertTitle, Button } from '@mui/material'
+import CheckIcon from '@mui/icons-material/Check'
+export const MuiAlert = () => {
+  return (
+    <Stack spacing={2}>
+      <Alert severity='error' onClose={() => alert('Close alert')}>
+        <AlertTitle>Error</AlertTitle>This is an error alert
+      </Alert>
+      <Alert severity='warning'>
+        <AlertTitle>Warning</AlertTitle>This is a warning alert
+      </Alert>
+      <Alert severity='info'>
+        <AlertTitle>Info</AlertTitle>This is an info alert
+      </Alert>
+      <Alert
+        severity='success'
+        icon={<CheckIcon fontSize='inherit' />}
+        action={
+          <Button color='inherit' size='small'>
+            UNDO
+          </Button>
+        }>
+        <AlertTitle>Success</AlertTitle>This is a success alert
+      </Alert>
+      <Alert variant='outlined' severity='error'>
+        This is an outlined error alert
+      </Alert>
+      <Alert variant='filled' severity='error'>
+        This is an filled error alert
+      </Alert>
+    </Stack>
+  )
+}
+```
+
+### Snackbar
+
+e.g. when you send an email and a popup shows up saying the email is sent
+
+```JavaScript
+import { Snackbar, Button, Alert, AlertProps } from '@mui/material'
+import { useState, forwardRef } from 'react'
+
+const SnackbarAlert = forwardRef<HTMLDivElement, AlertProps>(
+  function SnackbarAlert(props, ref) {
+    return <Alert elevation={6} ref={ref} {...props} />
+  }
+)
+
+export const MuiSnackbar = () => {
+  const [open, setOpen] = useState(false)
+  const handleClose = (
+    event?: React.SyntheticEvent | Event,
+    reason?: string
+  ) => {
+    if (reason === 'clickaway') {
+      return
+    }
+    setOpen(false)
+  }
+  return (
+    <>
+      <Button onClick={() => setOpen(true)}>Submit</Button>
+      <Snackbar
+        open={open}
+        autoHideDuration={4000}
+        onClose={handleClose}
+        message='Form submitted successfully!'
+        anchorOrigin={{ vertical: 'bottom', horizontal: 'center' }}
+      />
+      <Snackbar open={open} autoHideDuration={6000} onClose={handleClose}>
+        <SnackbarAlert onClose={handleClose} severity='success'>
+          Form submitted successfully!
+        </SnackbarAlert>
+      </Snackbar>
+    </>
+  )
+}
+```
+
+### Dialog
+
+i.e. popup / modal
+
+```JavaScript
+import {
+  Button,
+  Dialog,
+  DialogTitle,
+  DialogContent,
+  DialogContentText,
+  DialogActions
+} from '@mui/material'
+import { useState } from 'react'
+
+export const MuiDialog = () => {
+  const [open, setOpen] = useState(false)
+  return (
+    <>
+      <Button onClick={() => setOpen(true)}>Open dialog</Button>
+      <Dialog
+        open={open}
+        onClose={() => setOpen(false)}
+        aria-labelledby='dialog-title'
+        aria-describedby='dialog-description'>
+        <DialogTitle id='dialog-title'>Submit the test?</DialogTitle>
+        <DialogContent>
+          <DialogContentText id='dialog-description'>
+            Are you sure you want to submit the test? You will not be able to
+            edit it after submitting.
+          </DialogContentText>
+        </DialogContent>
+        <DialogActions>
+          <Button onClick={() => setOpen(false)}>Cancel</Button>
+          <Button onClick={() => setOpen(false)} autoFocus>
+            Submit
+          </Button>
+        </DialogActions>
+      </Dialog>
+    </>
+  )
+}
+```
+### CircularProgress
+
+```JavaScript
+import { Stack, CircularProgress, LinearProgress } from '@mui/material'
+export const MuiProgress = () => {
+  return (
+    <Stack spacing={2}>
+      <CircularProgress />
+      <CircularProgress color='success' />
+      <CircularProgress variant='determinate' value={60} />
+      <LinearProgress />
+      <LinearProgress color='success' />
+      <LinearProgress variant='determinate' value={60} />
+    </Stack>
+  )
+}
+```
+
+### Skeleton
+
+Flashing grey background as substitute when things are loading
+
+```JavaScript
+import { Avatar, Box, Skeleton, Stack, Typography } from '@mui/material'
+import { useState, useEffect } from 'react'
+
+export const MuiSkeleton = () => {
+  const [loading, setLoading] = useState(true)
+  useEffect(() => {
+    setTimeout(() => {
+      setLoading(false)
+    }, 3000)
+  }, [])
+  return (
+    <Box sx={{ width: '250px' }}>
+      {loading ? (
+        <Skeleton
+          variant='rectangular'
+          width={256}
+          height={144}
+          animation='wave'
+        />
+      ) : (
+        <img
+          src='https://source.unsplash.com/random/256x144'
+          alt='skeleton'
+          width={256}
+          height={144}
+        />
+      )}
+
+      <Stack
+        direction='row'
+        spacing={1}
+        sx={{ width: '100%', marginTop: '12px' }}>
+        {loading ? (
+          <Skeleton
+            variant='circular'
+            width={40}
+            height={40}
+            animation='wave'
+          />
+        ) : (
+          <Avatar>V</Avatar>
+        )}
+
+        <Stack sx={{ width: '80%' }}>
+          {loading ? (
+            <>
+              <Typography variant='body1'>
+                <Skeleton variant='text' width='100%' animation='wave' />
+              </Typography>
+              <Typography variant='body2'>
+                <Skeleton variant='text' width='100%' animation='wave' />
+              </Typography>
+            </>
+          ) : (
+            <>
+              <Typography variant='body1'>React MUI Tutorial</Typography>
+            </>
+          )}
+        </Stack>
+      </Stack>
+    </Box>
+  )
+}
+```
+
+## Material UI Lab
+
+### Loading Button
+
+useful for submit buttons which you don't want to click twice
+
+```JavaScript
+import { Stack } from '@mui/material'
+import { LoadingButton } from '@mui/lab'
+import SaveIcon from '@mui/icons-material/Save'
+
+export const MuiLoadingButton = () => {
+  return (
+    <Stack direction='row' spacing={2}>
+      <LoadingButton variant='outlined'>Submit</LoadingButton>
+      <LoadingButton loading variant='outlined'>
+        Submit
+      </LoadingButton>
+      <LoadingButton loadingIndicator='Loading...' variant='outlined'>
+        Fetch data
+      </LoadingButton>
+      <LoadingButton loading loadingIndicator='Loading...' variant='outlined'>
+        Fetch data
+      </LoadingButton>
+      <LoadingButton
+        loadingPosition='start'
+        startIcon={<SaveIcon />}
+        variant='outlined'>
+        Save
+      </LoadingButton>
+      <LoadingButton
+        loading
+        loadingPosition='start'
+        startIcon={<SaveIcon />}
+        variant='outlined'>
+        Save
+      </LoadingButton>
+    </Stack>
+  )
+}
+```
+
+### DatePicker, TimePicker, DateTimePicker
+
+```JavaScript
+import { Stack, TextField } from '@mui/material'
+import { DatePicker, TimePicker, DateTimePicker } from '@mui/lab'
+import { useState } from 'react'
+
+export const MuiDateTimePicker = () => {
+  const [selectedDate, setSelectedDate] = useState<Date | null>(null)
+  const [selectedTime, setSelectedTime] = useState<Date | null>(null)
+  const [selectedDateTime, setSelectedDateTime] = useState<Date | null>(null)
+
+  console.log({
+    selectedDate,
+    selectedTime: selectedTime && selectedTime.toLocaleTimeString(),
+    selectedDateTime
+  })
+  return (
+    <Stack spacing={4} sx={{ width: '250px' }}>
+      <DatePicker
+        label='Date Picker'
+        value={selectedDate}
+        onChange={newValue => {
+          setSelectedDate(newValue)
+        }}
+        renderInput={params => <TextField {...params} />}
+      />
+      <TimePicker
+        label='Time Picker'
+        value={selectedTime}
+        onChange={newValue => {
+          setSelectedTime(newValue)
+        }}
+        renderInput={params => <TextField {...params} />}
+      />
+      <DateTimePicker
+        label='Date Time Picker'
+        value={selectedDateTime}
+        onChange={newValue => {
+          setSelectedDateTime(newValue)
+        }}
+        renderInput={params => <TextField {...params} />}
+      />
+    </Stack>
+  )
+}
+```
+
+### DateRangePicker
+
+```JavaScript
+import { Box, TextField } from '@mui/material'
+import { DateRangePicker, DateRange } from '@mui/lab'
+import { useState } from 'react'
+
+export const MuiDateRangePicker = () => {
+  const [value, setValue] = useState<DateRange<Date>>([null, null])
+  console.log('value', value)
+  return (
+    <Box width='500px'>
+      <DateRangePicker
+        startText='Check-in'
+        endText='Check-out'
+        value={value}
+        onChange={newValue => {
+          setValue(newValue)
+        }}
+        renderInput={(startProps, endProps) => (
+          <>
+            <TextField {...startProps} />
+            <Box sx={{ mx: 2 }}> to </Box>
+            <TextField {...endProps} />
+          </>
+        )}
+      />
+    </Box>
   )
 }
 ```
