@@ -624,7 +624,9 @@ const itemData = [
 ]
 ```
 
-### Navbar
+### Navbar, Menu
+
+**Menu** - popup display of options next to something
 
 ```JavaScript
 import {
