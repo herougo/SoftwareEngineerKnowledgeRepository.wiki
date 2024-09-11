@@ -1426,3 +1426,204 @@ export const MuiDateRangePicker = () => {
   )
 }
 ```
+
+### Tabs
+
+```JavaScript
+import { Box, Tab } from '@mui/material'
+import { TabContext, TabList, TabPanel } from '@mui/lab'
+import { useState } from 'react'
+import FavoriteIcon from '@mui/icons-material/Favorite'
+
+export const MuiTabs = () => {
+  const [value, setValue] = useState('1')
+
+  const handleChange = (event: React.SyntheticEvent, newValue: string) => {
+    setValue(newValue)
+  }
+  return (
+    <Box sx={{ width: '300px' }}>
+      <TabContext value={value}>
+        <Box sx={{ borderBottom: 1, borderColor: 'divider' }}>
+          <TabList
+            onChange={handleChange}
+            aria-label='Tabs example'
+            textColor='secondary'
+            indicatorColor='secondary'
+            centered
+            variant='scrollable'
+            scrollButtons='auto'>
+            <Tab
+              icon={<FavoriteIcon />}
+              iconPosition='start'
+              label='Tab One'
+              value='1'
+            />
+            <Tab label='Tab Two' value='2' disabled />
+            <Tab label='Tab Three' value='3' />
+            <Tab label='Tab Four' value='4' />
+            <Tab label='Tab Five' value='5' />
+            <Tab label='Tab Six' value='6' />
+          </TabList>
+        </Box>
+        <TabPanel value='1'>Item One</TabPanel>
+        <TabPanel value='2'>Item Two</TabPanel>
+        <TabPanel value='3'>Item Three</TabPanel>
+        <TabPanel value='4'>Item Four</TabPanel>
+        <TabPanel value='5'>Item Five</TabPanel>
+        <TabPanel value='6'>Item Six</TabPanel>
+      </TabContext>
+    </Box>
+  )
+}
+```
+
+### Timeline
+
+```
+import {
+  Timeline,
+  TimelineItem,
+  TimelineSeparator,
+  TimelineConnector,
+  TimelineContent,
+  TimelineDot,
+  TimelineOppositeContent
+} from '@mui/lab'
+export const MuiTimeline = () => {
+  return (
+    <Timeline>
+      <TimelineItem>
+        <TimelineOppositeContent color='text.secondary'>
+          09:30 am
+        </TimelineOppositeContent>
+        <TimelineSeparator>
+          <TimelineDot color='secondary' variant='outlined' />
+          <TimelineConnector />
+        </TimelineSeparator>
+        <TimelineContent>Eat</TimelineContent>
+      </TimelineItem>
+      <TimelineItem>
+        <TimelineOppositeContent color='text.secondary'>
+          10:30 am
+        </TimelineOppositeContent>
+        <TimelineSeparator>
+          <TimelineDot color='secondary' variant='outlined' />
+          <TimelineConnector />
+        </TimelineSeparator>
+        <TimelineContent>Code</TimelineContent>
+      </TimelineItem>
+      <TimelineItem>
+        <TimelineOppositeContent color='text.secondary'>
+          10:30 am
+        </TimelineOppositeContent>
+        <TimelineSeparator>
+          <TimelineDot color='secondary' variant='outlined' />
+          <TimelineConnector />
+        </TimelineSeparator>
+        <TimelineContent>Sleep</TimelineContent>
+      </TimelineItem>
+      <TimelineItem>
+        <TimelineOppositeContent color='text.secondary'>
+          09:00 am
+        </TimelineOppositeContent>
+        <TimelineSeparator>
+          <TimelineDot color='secondary' variant='outlined' />
+        </TimelineSeparator>
+        <TimelineContent>Repeat</TimelineContent>
+      </TimelineItem>
+    </Timeline>
+  )
+}
+```
+
+### Masonry
+
+display of N rectangular elements (with variable heights) in fixed length columns
+
+```JavaScript
+import { Masonry } from '@mui/lab'
+import {
+  Box,
+  Paper,
+  Accordion,
+  AccordionSummary,
+  AccordionDetails,
+  Typography
+} from '@mui/material'
+import ExpandMoreIcon from '@mui/icons-material/ExpandMore'
+
+const heights = [
+  150, 30, 90, 70, 110, 150, 130, 80, 50, 90, 100, 150, 30, 50, 80
+]
+
+export const MuiMasonry = () => {
+  return (
+    <Box sx={{ width: 500, minHeight: 400 }}>
+      <Masonry columns={4} spacing={1}>
+        {heights.map((height, index) => (
+          <Paper
+            key={index}
+            sx={{
+              //   display: 'flex',
+              //   justifyContent: 'center',
+              //   alignItems: 'center',
+              //   height,
+              border: '1px solid'
+            }}>
+            <Accordion sx={{ minHeight: height }}>
+              <AccordionSummary expandIcon={<ExpandMoreIcon />}>
+                <Typography>Accordion {index + 1}</Typography>
+              </AccordionSummary>
+              <AccordionDetails>Contents</AccordionDetails>
+            </Accordion>
+          </Paper>
+        ))}
+      </Masonry>
+    </Box>
+  )
+}
+```
+
+## Extra Topics
+
+### Responsiveness
+
+```JavaScript
+<Box
+  sx={{
+    width: {
+      xs: 100, // 0 px
+      sm: 200, // 600 px
+      md: 300, // 900 px
+      lg: 400, // 1200 px
+      xl: 500, // 1536 px
+    }
+  }} />
+```
+
+### Custom Themes
+
+
+
+```JavaScript
+import { createTheme } from '@mui/material'
+
+const theme = createTheme({
+  palette: {
+    secondary: {
+      main: colors.orange[500]
+    }
+  }
+})
+
+function App() {
+  return (
+    <ThemeProvider theme={theme}>
+      <div className='App'>
+        ...
+      </div>
+    </ThemeProvider>
+  )
+}
+```
