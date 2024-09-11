@@ -460,3 +460,240 @@ export const MuiLayout = () => {
 }
 ```
 
+### Card
+
+```JavaScript
+import {
+  Box,
+  Card,
+  CardContent,
+  CardActions,
+  Typography,
+  Button,
+  CardMedia
+} from '@mui/material'
+
+export const MuiCard = () => {
+  return (
+    <Box width='300px'>
+      <Card>
+        <CardMedia
+          component='img'
+          height='140'
+          image='https://source.unsplash.com/random'
+          alt='unsplash image'
+        />
+        <CardContent>
+          <Typography gutterBottom variant='h5' component='div'>
+            React
+          </Typography>
+          <Typography variant='body2' color='text.secondary'>
+            React is a JavaScript library for building user interfaces. React
+            can be used as a base in the development of single-page or mobile
+            applications.
+          </Typography>
+        </CardContent>
+        <CardActions>
+          <Button size='small'>Share</Button>
+          <Button size='small'>Learn More</Button>
+        </CardActions>
+      </Card>
+    </Box>
+  )
+}
+```
+
+### Accordion
+
+Accordion = Collapsible thing
+
+```JavaScript
+import {
+  Accordion,
+  AccordionSummary,
+  AccordionDetails,
+  Typography
+} from '@mui/material'
+import ExpandMoreIcon from '@mui/icons-material/ExpandMore'
+import { useState } from 'react'
+
+export const MuiAccordion = () => {
+  const [expanded, setExpanded] = useState<string | false>(false)
+  const handleChange = (isExpanded: boolean, panel: string) => {
+    setExpanded(isExpanded ? panel : false)
+  }
+  return (
+    <>
+      <Accordion
+        expanded={expanded === 'panel1'}
+        onChange={(event, isExpanded) => handleChange(isExpanded, 'panel1')}>
+        <AccordionSummary
+          aria-controls='panel1-content'
+          id='panel1-header'
+          expandIcon={<ExpandMoreIcon />}>
+          <Typography>Accordion 1</Typography>
+        </AccordionSummary>
+        <AccordionDetails>
+          <Typography>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
+            malesuada lacus ex, sit amet blandit leo lobortis eget.
+          </Typography>
+        </AccordionDetails>
+      </Accordion>
+      <Accordion
+        expanded={expanded === 'panel2'}
+        onChange={(event, isExpanded) => handleChange(isExpanded, 'panel2')}>
+        <AccordionSummary
+          aria-controls='panel2-content'
+          id='panel2-header'
+          expandIcon={<ExpandMoreIcon />}>
+          <Typography>Accordion 2</Typography>
+        </AccordionSummary>
+        <AccordionDetails>
+          <Typography>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse
+            malesuada lacus ex, sit amet blandit leo lobortis eget.
+          </Typography>
+        </AccordionDetails>
+      </Accordion>
+    </>
+  )
+}
+```
+
+### ImageList
+
+(lazy loading means loaded as needed (i.e. in view))
+
+```JavaScript
+import { Stack, ImageList, ImageListItem, Box } from '@mui/material'
+export const MuiImageList = () => {
+  return (
+    <Stack spacing={4}>
+      <ImageList sx={{ width: 500, height: 450 }} cols={3} rowHeight={164}>
+        {itemData.map(item => (
+          <ImageListItem key={item.img}>
+            <img
+              src={`${item.img}?w=164&h=164&fit=crop&auto=format&dpr=2`}
+              alt={item.title}
+              loading='lazy'
+            />
+          </ImageListItem>
+        ))}
+      </ImageList>
+      <ImageList
+        sx={{ width: 500, height: 450 }}
+        variant='woven'
+        cols={3}
+        gap={8}>
+        {itemData2.map(item => (
+          <ImageListItem key={item.img}>
+            <img
+              src={`${item.img}?w=164&h=164&fit=crop&auto=format&dpr=2`}
+              alt={item.title}
+              loading='lazy'
+            />
+          </ImageListItem>
+        ))}
+      </ImageList>
+      <Box sx={{ width: 500, height: 450, overflowY: 'scroll' }}>
+        <ImageList variant='masonry' cols={3} gap={8}>
+          {itemData3.map(item => (
+            <ImageListItem key={item.img}>
+              <img
+                src={`${item.img}?w=248&fit=crop&auto=format&dpr=2`}
+                alt={item.title}
+                loading='lazy'
+              />
+            </ImageListItem>
+          ))}
+        </ImageList>
+      </Box>
+    </Stack>
+  )
+}
+
+const itemData = [
+  {
+    img: 'https://images.unsplash.com/photo-1551963831-b3b1ca40c98e',
+    title: 'Breakfast'
+  },
+  ...
+]
+```
+
+### Navbar
+
+```JavaScript
+import {
+  AppBar,
+  Toolbar,
+  IconButton,
+  Typography,
+  Button,
+  Stack,
+  Menu,
+  MenuItem
+} from '@mui/material'
+import CatchingPokemonIcon from '@mui/icons-material/CatchingPokemon'
+import KeyboardArrowDownIcon from '@mui/icons-material/KeyboardArrowDown'
+import { useState } from 'react'
+
+export const MuiNavbar = () => {
+  const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null)
+  const open = Boolean(anchorEl)
+  const handleClick = (event: React.MouseEvent<HTMLButtonElement>) => {
+    setAnchorEl(event.currentTarget)
+  }
+  const handleClose = () => {
+    setAnchorEl(null)
+  }
+  return (
+    <AppBar position='static' color='transparent'>
+      <Toolbar>
+        <IconButton size='large' edge='start' color='inherit' aria-label='logo'>
+          <CatchingPokemonIcon />
+        </IconButton>
+        <Typography variant='h6' component='div' sx={{ flexGrow: 1 }}>
+          POKEMONAPP
+        </Typography>
+        <Stack direction='row' spacing={2}>
+          <Button color='inherit'>Features</Button>
+          <Button color='inherit'>Pricing</Button>
+          <Button color='inherit'>About</Button>
+          <Button
+            color='inherit'
+            id='resources-button'
+            aria-controls={open ? 'resources-menu' : undefined}
+            aria-haspopup='true'
+            aria-expanded={open ? 'true' : undefined}
+            endIcon={<KeyboardArrowDownIcon />}
+            onClick={handleClick}>
+            Resources
+          </Button>
+          <Button color='inherit'>Login</Button>
+        </Stack>
+        <Menu
+          id='resources-menu'
+          anchorEl={anchorEl}
+          open={open}
+          onClose={handleClose}
+          anchorOrigin={{
+            vertical: 'bottom',
+            horizontal: 'right'
+          }}
+          transformOrigin={{
+            vertical: 'top',
+            horizontal: 'right'
+          }}
+          MenuListProps={{
+            'aria-labelledby': 'resources-button'
+          }}>
+          <MenuItem onClick={handleClose}>Blog</MenuItem>
+          <MenuItem onClick={handleClose}>Podcast</MenuItem>
+        </Menu>
+      </Toolbar>
+    </AppBar>
+  )
+}
+```
