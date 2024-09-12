@@ -11,3 +11,4 @@ While Front-End isn't my main goal for what I want to work on, it is valuable an
 - [Frontend Tips](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Frontend-Tips)
 - [TypeScript](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/TypeScript)
 - [React Material UI](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/React-Material-UI)
+- [React Redux](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/React-Redux)
