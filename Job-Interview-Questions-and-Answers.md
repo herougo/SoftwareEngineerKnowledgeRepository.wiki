@@ -211,12 +211,15 @@ Examples:
     - react redux
     - ???
 
-8) How do you decide whether to choose Context API or Redux
+8) How do you decide whether to choose Context API or Redux?
 
-9) What exactly does the connect function do from the react-redux library?
+    - depends on the app size and complexity
 
-10) What do mapStateToProps and mapDispatchToProps actually do?
+9) Why should you dispatch an action to update the state and not update store directly?
 
-11) Why should you dispatch an action to update the state and not update store directly?
+    - Redux has a unidirectional data flow which ensures predictability and traceability
 
-12) In a reducer why should you return a new object as state and not modify the existing state object?
+10) In a reducer why should you return a new object as state and not modify the existing state object?
+
+    - It allows redux to detect changes in the state more easily
+    - It helps with debugging
