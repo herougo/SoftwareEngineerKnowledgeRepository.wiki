@@ -179,3 +179,44 @@ Examples:
 - **Integration Tests** - (testing how modules interact together)
 - **Unit Tests** - (testing a particular module)
 - **Regression Tests** - tests that ensure no regression (e.g. tests for bug fixes)
+
+## React
+
+1) What do you like/dislike about react?
+
+  - like: JSX
+  - dislike: state management gets complicated
+
+2) (Class components)
+
+3) What are React hooks?
+
+  - e.g. useState
+
+4) Why use hooks over classes?
+
+  - simpler and shorter syntax
+  - code reusability
+
+5) (useMemo and useCallback)
+
+6) 3 ways to share logic across components?
+
+  a) (Higher order components)
+  b) (Render props pattern)
+  c) Custom hooks
+
+7) What are some of the packages that you use along with React?
+
+  - react redux
+  - ???
+
+8) How do you decide whether to choose Context API or Redux
+
+9) What exactly does the connect function do from the react-redux library?
+
+10) What do mapStateToProps and mapDispatchToProps actually do?
+
+11) Why should you dispatch an action to update the state and not update store directly?
+
+12) In a reducer why should you return a new object as state and not modify the existing state object?
