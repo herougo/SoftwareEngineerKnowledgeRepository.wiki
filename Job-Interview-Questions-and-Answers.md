@@ -202,9 +202,9 @@ Examples:
 
 6) 3 ways to share logic across components?
 
-    a) (Higher order components)
-    b) (Render props pattern)
-    c) Custom hooks
+    1) (Higher order components)
+    2) (Render props pattern)
+    3) Custom hooks
 
 7) What are some of the packages that you use along with React?
 
