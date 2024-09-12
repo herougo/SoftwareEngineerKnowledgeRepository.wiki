@@ -646,7 +646,7 @@ export default { UserProvider, UserConsumer }
 
 ContextType ??????? (Omitted)
 
-### axios GET Reqiest
+### axios GET Request
 
 ```JavaScript
 import axios from 'axios'
