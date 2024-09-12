@@ -184,32 +184,32 @@ Examples:
 
 1) What do you like/dislike about react?
 
-  - like: JSX
-  - dislike: state management gets complicated
+    - like: JSX
+    - dislike: state management gets complicated
 
 2) (Class components)
 
 3) What are React hooks?
 
-  - e.g. useState
+    - e.g. useState
 
 4) Why use hooks over classes?
 
-  - simpler and shorter syntax
-  - code reusability
+    - simpler and shorter syntax
+    - code reusability
 
 5) (useMemo and useCallback)
 
 6) 3 ways to share logic across components?
 
-  a) (Higher order components)
-  b) (Render props pattern)
-  c) Custom hooks
+    a) (Higher order components)
+    b) (Render props pattern)
+    c) Custom hooks
 
 7) What are some of the packages that you use along with React?
 
-  - react redux
-  - ???
+    - react redux
+    - ???
 
 8) How do you decide whether to choose Context API or Redux
 
