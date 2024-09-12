@@ -511,6 +511,7 @@ function PortalDemo() {
 ### Higher-Order Component
 
 - a pattern where a function takes a component as an argument and returns a new component
+- can be used to add new props to the input component
 - used for code reuse
 
 ```JavaScript
@@ -521,7 +522,7 @@ const NewComponent = higherOrderComponent(originalComponent)
 // withCounter.js
 import React from 'react'
 
-const UpdatedComponent = WrappedComponent => {
+const withCounter = WrappedComponent => {
   class WithCounter extends React.Component {
     constructor(props) {
       super(props)
