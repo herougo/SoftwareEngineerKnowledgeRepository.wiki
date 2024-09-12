@@ -22,7 +22,6 @@ Core concepts for redux
 ### Example Redux Code
 
 - We have 2 sections of the state space (ice cream and cake).
-- Note: redux.createStore is deprecated
 
 ```JavaScript
 const redux = require('redux')
