@@ -210,3 +210,12 @@ For example, have icon and title aligned to the left and buttons aligned on the 
   gap: 2rem;
 }
 ```
+### Colour SVG
+
+```CSS
+.summary-icon {
+  stroke: hsl(var(--item-color));
+}
+
+<svg class="summary-icon" ... />
+```
