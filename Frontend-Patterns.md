@@ -195,3 +195,18 @@ For example, have icon and title aligned to the left and buttons aligned on the 
   color: hsl(var(--item-color-hsl), 0.5);
 }
 ```
+
+### Column of Spaced Content
+
+```CSS
+.grid-flow {
+  display: grid;
+  direction: column;
+
+  gap: 1rem;
+}
+
+.grid-flow[data-spacing="large"] {
+  gap: 2rem;
+}
+```
