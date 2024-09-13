@@ -219,3 +219,21 @@ For example, have icon and title aligned to the left and buttons aligned on the 
 
 <svg class="summary-icon" ... />
 ```
+
+### Separate Icon and Text with Gap
+
+```CSS
+<div class="flex-group">
+  <svg ... />
+  <h3 ... ></h3>
+</div>
+
+.flex-group {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  flex-wrap: wrap;
+}
+```
+
+Question: Why do it this way?
