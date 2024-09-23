@@ -355,3 +355,53 @@ app.use(morgan('tiny'));
 // app.use(morgan(':method :url :status :res[content-length] - :response-time ms'))
 // prints e.g. "GET / 404 139 - 7.136 ms
 ```
+
+### Socket.io
+
+**Socket.IO** - a library that enables low-latency, bidirectional and event-based communication between a client and a server.
+
+By default, every user has a room with with their id
+
+```JavaScript
+# server.js
+const io = require("socket.io")(3000, {
+  cors: {
+    origin: ["http://localhost:8080"]  // where the client lives
+  },
+});
+
+io.on("connection", socket => {
+  console.log(socket.id);
+  socket.on('send-message', (message, room) => {
+    console.log(message);
+    if (room === '') {
+      socket.broadcast.emit('receive-message', message);
+      // broadcast: to all clients but sender
+      // emit: send to all clients
+    } else {
+      socket.to(room).emit('receive-message', message);
+      // broadcast is assumed
+    }
+  });
+
+  socket.on("join-room", (room, cb) => {
+    socket.join(room);
+    cb(`Joined ${room}`);
+  })
+});
+
+# script.js
+import { io } from 'socket.io-client';
+
+const socket = io("http://localhost:3000");
+socket.on('connect', () => {
+  displayMessage(`You connected with id: ${socket.id}`);
+});
+...
+  socket.emit("send-message", message, room);
+...
+  socket.emit("join-room", room, message => {
+    displayMessage(message);
+  });
+...
+```
