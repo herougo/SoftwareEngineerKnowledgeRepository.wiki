@@ -370,6 +370,15 @@ const io = require("socket.io")(3000, {
   },
 });
 
+io.use((socket, next) => {
+  if (socket.handshake.auth.token) {
+    socket.username = getUsernameFromToken(socket.handshake.auth.token);
+    next();
+  } else {
+    next(new Error("Please send token"));
+  }
+});
+
 io.on("connection", socket => {
   console.log(socket.id);
   socket.on('send-message', (message, room) => {
