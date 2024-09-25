@@ -60,7 +60,7 @@ with hooks, the consumption is simpler
 ```JavaScript
 // App.js (same as before)
 ...
-    <UserContext.Provider ...
+    <UserContext.Provider value={{user, setUser}} ...
     </UserContext.Provider>
 ...
 
@@ -69,8 +69,8 @@ with hooks, the consumption is simpler
 import { UserContext, ChannelContext } from 'App'
 
 function ComponentE() {
-  const [user, setUser] = useContext(UserContext)
-  const [channel, setChannel] = useContext(ChannelContext)
+  const {user, setUser} = useContext(UserContext)
+  const {channel, setChannel} = useContext(ChannelContext)
 
   return (
     <div>
