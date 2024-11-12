@@ -492,7 +492,3 @@ Events indicate significant occurrences that have occurred in the domain and nee
 
 Modules are little mentioned by the developers, however, their use can be very interesting.
 Modules help us segregate concepts, can be defined as a Java package or a C# namespace, and always follow the Ubiquitous Language.
-
-### Learning From a Code Base
-
-- Ask someone on the team, "What best practices are we using in code base X?"
