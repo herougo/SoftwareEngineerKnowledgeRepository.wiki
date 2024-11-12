@@ -19,3 +19,4 @@
     - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
 - [Job Interview Questions and Answers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Interview-Questions-and-Answers)
 - [Unanswered Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unanswered-Questions)
+- [Things to Do on the Job](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Things-to-Do-on-the-Job)
