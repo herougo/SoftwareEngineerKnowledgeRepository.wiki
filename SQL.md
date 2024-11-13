@@ -10,7 +10,7 @@ Source: https://www.youtube.com/watch?v=HubezKbFL7E
 - MySQL stores index in memory
 - multi-column index on (col1, col2, col3) can index over (col1), (col1, col2), (col1, col2, col3) (no skipping) because indexing is hierarchical
 
-access types (how you can retrieve data from the database)
+access types (how you can retrieve data from the database, fastest to slowest)
 
 - const / eq_ref: B-tree traversal to find a single value
 - ref / range: B-tree traversal to find start point and scan within range
@@ -38,7 +38,7 @@ still slow because it needs to retrieve total from the table per row in the inde
 
 Overall takeaway
 
-- design indices for a specific set of queries
+- design your indices for a specific set of queries
 
 Extra Knowledge from Googling
 
