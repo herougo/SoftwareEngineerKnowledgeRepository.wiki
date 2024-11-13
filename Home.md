@@ -1,5 +1,7 @@
 Welcome to the SoftwareEngineerKnowledgeRepository wiki!
 
+How can I be a better software engineer? This is a place for documenting my learning process and knowledge while pursuing this goal.
+
 Goals with this wiki:
 
 - always provide sources
