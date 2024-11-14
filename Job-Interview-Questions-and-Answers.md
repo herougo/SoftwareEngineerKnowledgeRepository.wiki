@@ -223,3 +223,58 @@ Examples:
 
     - It allows redux to detect changes in the state more easily
     - It helps with debugging
+
+## JavaScript Syntax to Remember for Leetcode
+
+1) For each in array
+2) Object keys
+3) Object keys iteration
+4) Remove property
+5) Is key in object
+6) Array length
+7) Sort array
+8) Copy array
+9) Array of N zeroes
+10) Array of 0 ... N-1
+11) In-place "map"
+
+
+Answers
+
+1) Use "of"
+
+```JavaScript
+var hi = [1, 2, 3];
+for (let i of hi) {
+    console.log(i);
+}
+```
+
+2) `Object.keys`
+
+3) for in 
+
+```JavaScript
+var hi = {"c": 1, "a": 2, "r": 3};
+for (let key in hi) {
+    console.log(key);
+}
+```
+
+4) `delete hi.c`
+
+5) `"c" in hi`
+
+6) `arr.length`
+
+7) `arr.sort(function(a, b){return a - b})` (IN-PLACE) compare function is necessary for numbers because it is lexicographical by default.
+
+8) `[...arr]`
+
+9) `Array(N).fill(0)` (IN-PLACE and returns itself!)
+
+10) `[...Array(N).keys()].map(i => i+1)` OR `Array(N).fill().map((_, i) => i+1)` (map is NOT in-place)
+
+    - note `.keys()` is an iterator
+
+11) forEach `persons.forEach(item => item.salary += 1000);`
