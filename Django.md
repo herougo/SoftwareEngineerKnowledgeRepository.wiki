@@ -129,7 +129,7 @@ class UserInRoom(APIView):
 
 ## Add Tests
 
-Use `django.test.TestCase`, a subclass of `unittest.TestCase`.
+Use `django.test.TestCase`, a subclass of `unittest.TestCase`. Tests go in the tests folder in the appropriate application folder (i.e. my_tennis_club/members/tests).
 
 ```python
 from django.test import TestCase
