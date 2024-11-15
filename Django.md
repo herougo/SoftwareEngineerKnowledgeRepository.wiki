@@ -2,6 +2,7 @@ Sources:
 
 - https://www.w3schools.com/django/index.php
 - https://github.com/techwithtim/Music-Controller-Web-App-Tutorial/tree/main
+- https://docs.djangoproject.com/en/5.1/
 
 Notes:
 
@@ -47,6 +48,22 @@ my_tennis_club
         urls.py
         wsgi.py
 ```
+
+## File Explanations
+
+**manage.py**: A command-line utility that lets you interact with this Django project in various ways.
+
+my_tennis_club/
+
+1) **urls.py**: The URL declarations for this Django project; a “table of contents” of your Django-powered site
+2) **mysite/asgi.py**: An entry-point for ASGI-compatible web servers to serve your project. See [How to deploy with ASGI](https://docs.djangoproject.com/en/5.1/howto/deployment/asgi/) for more details.
+3) **mysite/wsgi.py**: An entry-point for WSGI-compatible web servers to serve your project. See [How to deploy with WSGI](https://docs.djangoproject.com/en/5.1/howto/deployment/wsgi/) for more details.
+4) **settings.py**: settings file (BIG)
+
+members/
+
+1) **apps.py**: contains the config for the application; name corresponds to the Full Python path to the application (e.g. 'music_project.frontend')
+2) **admin.py**: register models so you can use admin dashboard to modify the data fields
 
 ## Add an App and View
 
