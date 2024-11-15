@@ -17,6 +17,7 @@ python manage.py migrate  # apply model migrations
 py manage.py makemigrations members  # create migrations based on python code changes
 python manage.py runserver  # run the project
 python manage.py startapp members  # create members app
+python manage.py test
 ```
 
 ## File Structure (React App)
@@ -124,4 +125,19 @@ class UserInRoom(APIView):
             'code': self.request.session.get('room_code')
         }
         return JsonResponse(data, status=status.HTTP_200_OK)
+```
+
+## Add Tests
+
+Use `django.test.TestCase`, a subclass of `unittest.TestCase`.
+
+```python
+from django.test import TestCase
+
+class AnimalTestCase(TestCase):
+    def setUp(self):
+        ...
+
+    def test_animals_can_speak(self):
+        ...
 ```
