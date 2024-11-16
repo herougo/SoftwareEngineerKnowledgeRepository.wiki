@@ -30,6 +30,7 @@ The video mentioned above refers to an "interactor" object. What is an interacto
 **Model-View-Presenter Pattern**: have a presenter module between the model and view, which transforms the data into something usable by the view (e.g. converting objects to strings).
 
 **Command** - a directive to a computer program to perform a specific task
+
 **Query** - request for information
 
 ### Clean Architecture Template by Jason Taylor
