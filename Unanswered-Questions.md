@@ -2,3 +2,8 @@
 - DDD: dealing with many to many relationships?
 - Should a validator have DB access?
 - How do you address concurrent DB validation? For example, let's say you want to enforce that a team needs at least 1 team leader in the DB. You write your team role modification logic to check if the previous role is team leader and check that there are at least 2 team leaders in the team before proceeding. However, what if the only 2 team leaders try to change their role at the same time? Both validation checks would see that there are 2 team leaders and proceed with changing the roles, leaving the team with no team leader.
+- Meaning of the following Onion architecture disadvantages
+    - https://www.reddit.com/r/dotnet/comments/lw13r2/comment/gpeybtz/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button
+    - The overly prescriptive guidance on layering. It was too complex for most scenarios and didn't actually solve our problems
+    - Relying on abstractions for every type (IRepository, IService etc) leading to brittle mock-heavy tests. And the abstractions didn't solve the problems they said they did, it just created new ones
+    - Didn't actually result in clean code. The code in the services was just as ugly as the controller, except it used abstractions
