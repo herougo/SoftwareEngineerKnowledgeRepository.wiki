@@ -86,6 +86,14 @@ Nick Chapsas guidelines (C#) (https://www.youtube.com/watch?v=gyrSiY4SHxI)
 
 ## Folder Structure
 
+### Django
+
+See https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Django-Folder-Structure
+
+### Other
+
+See https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Software-Architecture
+
 ### React
 
 Beginner
@@ -146,6 +154,7 @@ Sources:
 Aliases
 
 ```bash
+# OLD commit message types
 alias gc-sc='misc: small change'
 alias gc-snap='fix: updated test snapshots'
 alias gc-wip='feat: work in progress'
@@ -160,7 +169,7 @@ alias gc-lint='clean: lint changes'
 alias gc-clean='clean: various code cleaning'
 # - e.g. remove debug statements
 
-# NEW
+# NEW commit message types
 alias gc-draft1='feat: feature code complete (draft 1)'
 alias gc-test='test: added test case(s)'
 alias gc-ft-wip='fix: getting tests to pass (work in progress)'
@@ -196,7 +205,6 @@ Cons
 - What if bug fix with test fix?
 
 Situations
--  
 
 Example commit message history
 
