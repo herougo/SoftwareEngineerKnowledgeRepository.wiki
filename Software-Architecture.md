@@ -175,3 +175,58 @@ Modular monoliths have many benefits. So, I want to highlight a few that I consi
 - **Easier transaction management** - Managing transactions in a distributed system is very challenging. Modular monoliths simplify this since modules can share the same database.
 - **Lower operational complexity** - Modular monoliths reduce the operational overhead that comes with managing and deploying a distributed microservices system.
 - **Easier transition to Microservices** - A well-structured modular monolith offers a clear path to a microservices architecture. You can gradually extract modules into separate services when the need arises.
+
+### Article: by Shopify
+
+Source: https://shopify.engineering/deconstructing-monolith-designing-software-maximizes-developer-productivity
+
+Folder Structure Before
+
+- app
+    - assets
+    - channels
+    - controllers
+    - helpers
+    - jobs
+    - mailers
+    - models
+    - views
+- bin
+- config
+- db
+- lib
+- test
+
+Folder Structure After
+
+- components
+    - apps
+    - billing
+    - checkouts
+    - taxes
+        - app
+            - assets
+            - channels
+            - controllers
+            - helpers
+            - jobs
+            - mailers
+            - models
+            - views
+        - config
+        - lib
+        - test
+- bin
+- config
+- db
+- lib
+- test
+
+## Monolith
+
+Monolith disadvantages
+
+- Simple changes can result to a cascade of test failures.
+- Steep learning curves
+- Scalability (can't scale individual components)
+- Deployment (can't deploy frequently)
