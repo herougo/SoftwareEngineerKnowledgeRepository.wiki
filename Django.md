@@ -172,7 +172,7 @@ class AnimalTestCase(TestCase):
         ...
 ```
 
-## Article: DoorDash Best Practices
+## Article: Django Best Practices from DoorDash
 
 source: https://medium.com/@DoorDash/tips-for-building-high-quality-django-apps-at-scale-a5a25917b2b5
 
