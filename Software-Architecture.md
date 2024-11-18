@@ -143,3 +143,35 @@ class GameController(EventReceiver):
 
   def register_click(self):
     pass
+```
+
+## Modular Monolith
+
+### Article: Milan Jovanovic
+
+source: https://www.milanjovanovic.tech/blog/what-is-a-modular-monolith
+
+A modular monolith is an architectural pattern that structures the application into independent modules or components with well-defined boundaries. The modules are split based on logical boundaries, grouping together related functionalities. This approach significantly improves the cohesion of the system.
+
+The modules are loosely coupled, which further promotes modularity and separation of concerns. Modules communicate through a public API.
+
+![Modular Monolith Diagram](https://www.milanjovanovic.tech/blogs/mnw_080/modular_monolith.png?imwidth=3840)
+
+Example folder structure
+
+- components
+    - payments
+        - public_api.py?, controllers, validators, etc
+    - reviews
+    - users
+    - bookings
+    - notifications
+
+Modular monoliths have many benefits. So, I want to highlight a few that I consider important:
+
+- **Simplified deployment** - Unlike microservices, which require complex deployment strategies, a modular monolith can be deployed as a single unit.
+- **Improved performance** - Communication between modules occurs in-process. This means that there's no network latency or data serialization/deserialization overhead.
+- **Enhanced development velocity** - There's a single codebase to manage, simplifying debugging and the overall development experience.
+- **Easier transaction management** - Managing transactions in a distributed system is very challenging. Modular monoliths simplify this since modules can share the same database.
+- **Lower operational complexity** - Modular monoliths reduce the operational overhead that comes with managing and deploying a distributed microservices system.
+- **Easier transition to Microservices** - A well-structured modular monolith offers a clear path to a microservices architecture. You can gradually extract modules into separate services when the need arises.
