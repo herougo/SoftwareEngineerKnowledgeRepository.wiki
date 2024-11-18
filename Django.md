@@ -171,3 +171,28 @@ class AnimalTestCase(TestCase):
     def test_animals_can_speak(self):
         ...
 ```
+
+## Article: DoorDash Best Practices
+
+source: https://medium.com/@DoorDash/tips-for-building-high-quality-django-apps-at-scale-a5a25917b2b5
+
+1) **Don't be afraid of having one big app**: If you don’t really understand the point of apps, ignore them and stick with a single app for your backend. You can still organize a growing codebase without using separate apps.
+2) **If you do want to create separate applications, you will want to be very intentional about how you define them**: Be very explicit about and minimize any dependencies between different apps. (If you are planning to migrate to microservices down the line, I can imagine that “apps” might be a useful construct to define precursors to a future microservice).
+3) **Organize your apps inside a package**: For example, twitter/app1, twitter/app2, etc. This helps with namespace conflicts.
+4) **Explicitly name your DB tables**
+
+```python
+class Foo(Model):
+    class Meta:
+        db_table = 'foo'
+```
+
+5) **Explicitly create your many-to-many tables**: That way, you can access them easily.
+6) **Avoid GenericForeignKey**: ???
+7) **Keep migrations safe**: For example, make sure you have a stable deploy which doesn't reference a column before deploying a migration which deletes the column.
+8) **Squash your migrations**: Many migrations can be time-consuming when running tests, etc.
+9) **Make sure you handle conflicting migration files**: i.e. 0001_a, 0002_b, 0003_c, 0003_d
+10) **Avoid fat models**: Avoid putting the bulk of your business logic inside model methods. 
+11) **Be careful with (or even avoid) signals**: Putting too much logic in signals can make program flow difficult to trace and read. Passing custom arguments or information through a signal is not really possible.
+12) **Avoid using the ORM as the main interface to your data**: Suppose you want to create a ModelB every time ModelA is created. You can use signals or overload the model.save. A better solution for this is to establish a pattern in which you route all important database operations (create/update/delete) through some kind of simple interface that wraps the ORM layer. This gives you clean entry points to add additional logic before or after database events.
+13) **Don't cache Django models**: If you migrate your schema (add/change/delete fields from your model), Django actually does not handle this very gracefully when dealing with cached instances. If Django tries to read a model instance that was written to the cache from an earlier version of the schema, it will pretty much die. Under the hood, it’s deserializing a pickled object from the cache backend, but that object will be incompatible with the latest code. This is more of an unfortunate Django implementation detail than anything else.
