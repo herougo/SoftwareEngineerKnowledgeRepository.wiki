@@ -56,12 +56,12 @@ https://www.jamesbeith.co.uk/blog/how-to-structure-django-projects/
 
 https://www.reddit.com/r/django/comments/ryyxtk/the_best_structure_for_a_django_project_in_your/
 
-#### One Big App (Less Preferred)
+#### All Models in One App, Other Apps Added (Less Preferred)
 
 - all models and admin in one app (ex: core app)
 - views and serializers are separated in their respective apps
 
-#### Many Apps (Less Preferred)
+#### Many Apps with Models in Each App (Less Preferred)
 
 - every time I create a new app I write my models inside of it
 
