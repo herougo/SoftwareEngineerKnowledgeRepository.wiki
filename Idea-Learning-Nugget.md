@@ -1,0 +1,62 @@
+## What is Learning Nugget?
+
+Learning Nugget is a methodology of learning I came up with for learning computer science knowledge that makes use of a parallel programming concept called [MapReduce](https://en.wikipedia.org/wiki/MapReduce). It can be extended to be its own platform in the future.
+
+## How does it work?
+
+1) Keep a backlog of things to learn 
+2) Distribute the learning goals to people on the team
+3) Each team member
+    a) learns their material
+    b) optional: creates personal notes based on their learning
+    c) optional: creates concise notes of their learning and shares it with the team
+        - or simply says: "This is a great explanation of X: <link>"
+4) Each team member
+    a) Reads the notes they are interested in
+    b) Asks the "experts" questions related to what they learned
+
+## Some Problems This Technique Addresses
+
+1) "I spent 4 hours on a course and learned one page of new knowledge."
+2) "I spent 10 days on a side project and the key things learned could've simply been summed up in a 1-hour talk. The rest was pretty straight-forward."
+3) "I'd like to learn something new and useful, but I don't know where to go."
+4) "I read this article, but its topic probably won't come up again in my career. How do I know an article is a 'must-read' before reading?"
+
+These problems get addressed by having multiple people in the group. If the group has 10 people, by distributing tasks, one person gets 10x the exposure to new knowledge. Furthermore, the notes can be tagged as say "must-read for CSS", so you make sure you get the knowledge you want. As another point, if someone spends more time learning something than it takes to read the finalized notes of the material, only 1 person needs to go through that struggle, and the other 9 people can learn the "faster way" using the notes.
+
+## Why Should this System Exist?
+
+1) **Bridge the learning gap between being junior/intermediate and being an expert**: Suppose you were given the task of building the Spotify code base from scratch yourself. Would you be able to do it while following best practices?
+2) **Discover new (and useful) knowledge easier**: "Juniors don't know what they don't know"
+3) **Learn things you wouldn't have otherwise learned unless you were working with technology X for a company**: For example, how to properly test frontend code
+4) **Learn things guaranteed to be new for you**
+5) **Faster learning**: ... by making use of a distributed systems concept (map reduce).
+
+## How Would this be Implemented?
+
+### Discord with Github wikis
+
+- Discord would be used for co-ordination
+- Each team member would have their own space on github for their notes
+- A single github wiki would be for notes shared with the team
+    - Put your notes in the github wiki under the appropriate section (e.g. backend, JavaScript, etc)
+    - Post a link in the "Notes" page so people can refresh (once per week?) and check for new articles
+
+### New Website/Platform
+
+This idea can be generalized into a project I've had in mind. Essentially, you can do the following.
+
+1) **Add "learning nuggets"**: learning nuggets are basically (usually small) pieces of information such as binary search, pros/cons of microservices, etc. When adding notes to the platform, they should be hierarchical in nature and structured.
+    - one key aspect of these nuggets is tags (e.g. CSS, must-know, design pattern, etc)
+        - helps with recommendation and filtering
+2) **Browse "learning nuggets"**
+3) **Learning "Vault"**: You can mark material as the following.
+    a) read and mastered (your "vault" of information you shouldn't need to study anymore)
+    b) read, but not mastered
+    c) to learn
+    d) interested
+    e) uninterested
+4) **Have a "feed" of learning material**: Instead of doomscrolling, you can go through this feed, learn new and useful things personalized to you, and be productive.
+5) **Test Yourself**: Users can test themselves based on what knowledge they've read, but not mastered
+6) **Add comments and ask questions?**
+
