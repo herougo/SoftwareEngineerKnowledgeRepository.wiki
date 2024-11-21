@@ -9,7 +9,7 @@ Learning Nugget is a methodology of learning (and potential platform) I came up 
 3) Each team member
     - learns their material
     - optional: creates personal notes based on their learning
-    - optional: creates concise notes of their learning and shares it with the team or simply says: "This is a great explanation of X: <link>"
+    - optional: creates concise notes of their learning and shares it with the team or simply says: `"This is a great explanation of X: <link>"`
 4) Each team member
     - Reads the notes they are interested in
     - Asks the "experts" questions related to what they learned
