@@ -34,7 +34,7 @@ These problems get addressed by having multiple people in the group. If the grou
 
 ## How Would this be Implemented?
 
-### Discord with Github wikis
+### Implementation 1) Discord with Github wikis
 
 - Discord would be used for co-ordination
 - Each team member would have their own space on github for their notes
@@ -42,7 +42,7 @@ These problems get addressed by having multiple people in the group. If the grou
     - Put your notes in the github wiki under the appropriate section (e.g. backend, JavaScript, etc)
     - Post a link in the "Notes" page so people can refresh (once per week?) and check for new articles
 
-### New Website/Platform
+### Implementation 2) New Website/Platform
 
 This idea can be generalized into a project I've had in mind. Essentially, you can do the following.
 
