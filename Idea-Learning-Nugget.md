@@ -7,12 +7,17 @@ Learning Nugget is a methodology of learning I came up with for learning compute
 1) Keep a backlog of things to learn 
 2) Distribute the learning goals to people on the team
 3) Each team member
+
     a) learns their material
+
     b) optional: creates personal notes based on their learning
-    c) optional: creates concise notes of their learning and shares it with the team
-        - or simply says: "This is a great explanation of X: <link>"
+
+    c) optional: creates concise notes of their learning and shares it with the team or simply says: "This is a great explanation of X: <link>"
+
 4) Each team member
+
     a) Reads the notes they are interested in
+
     b) Asks the "experts" questions related to what they learned
 
 ## Some Problems This Technique Addresses
