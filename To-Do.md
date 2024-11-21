@@ -10,7 +10,6 @@
 ### More Specific Tasks
 
 - Systems design: Go through the following resources:
-  - https://github.com/donnemartin/system-design-primer
   - https://tianpan.co/notes/120-designing-uber
   - grokking the systems design interview
   - https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
@@ -22,7 +21,6 @@
 - C#
   - https://github.com/Elfocrash/.NET-Backend-Developer-Roadmap
   - https://github.com/Elfocrash/clean-minimal-api
-  - https://github.com/jasontaylordev/CleanArchitecture
   - https://github.com/sheilasward/SheilaWard_BugTracker
 - gather and answer job interview questions
   - python backend
@@ -51,15 +49,16 @@
   - [x] (2h) DB: NoSQL
   - [x] (2h) cache
   - [x] (2h) asynchronism
-  - [ ] (2h) communication
+  - [x] (2h) communication
   - [x] (2h) security
 - (23h) https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
   - [ ] (1h) README
   - [ ] (2h) x11 question attempt and answer review
+- 
 - (27h) Building Microservices 2nd edition
   - [x] (1.5h) Chapter 1
-  - [ ] (1.5h) Chapter 2
-  - [ ] (1.5h) Chapter 3
+  - [x] (1.5h) Chapter 2
+  - [x] (1.5h) Chapter 3
   - [ ] (1.5h) Chapter 4
   - [ ] (1.5h) Chapter 5
   - [ ] (1.5h) Chapter 6
@@ -75,5 +74,7 @@
   - [ ] (1.5h) Chapter 16
   - [ ] (1.5h) Chapter 17
   - [ ] (1.5h) Chapter 18
+- Code Reading
+  - [x] https://github.com/jasontaylordev/CleanArchitecture
 
 ### Questions
