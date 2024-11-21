@@ -13,3 +13,4 @@ Core pages:
 - [Learned](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Learned): Here is the documentation of the things I have learned.
 - [Job Interview Questions and Answers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Interview-Questions-and-Answers): self-explanatory
 - [Unanswered Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unanswered-Questions)
+- [Things to Do on the Job](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Things-to-Do-on-the-Job)
