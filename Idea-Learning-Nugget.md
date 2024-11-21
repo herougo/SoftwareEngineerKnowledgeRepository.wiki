@@ -49,7 +49,7 @@ This idea can be generalized into a project I've had in mind. Essentially, you c
     - one key aspect of these nuggets is tags (e.g. CSS, must-know, design pattern, etc)
         - helps with recommendation and filtering
 2) **Browse "learning nuggets"**
-3) **Learning "Vault"**: You can mark material as the following.
+3) **Learning "Vault"**: Users can mark material as the following.
     - read and mastered (your "vault" of information you shouldn't need to study anymore)
     - read, but not mastered
     - to learn
