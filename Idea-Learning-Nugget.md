@@ -1,6 +1,6 @@
 ## What is Learning Nugget?
 
-Learning Nugget is a methodology of learning I came up with for learning computer science knowledge that makes use of a parallel programming concept called [MapReduce](https://en.wikipedia.org/wiki/MapReduce). It can be extended to be its own platform in the future.
+Learning Nugget is a methodology of learning (and potential platform) I came up with for learning computer science knowledge that makes use of a parallel programming concept called [MapReduce](https://en.wikipedia.org/wiki/MapReduce). It can be extended to be its own platform in the future.
 
 ## How does it work?
 
