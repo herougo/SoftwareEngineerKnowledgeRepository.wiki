@@ -22,7 +22,7 @@ Learning Nugget is a methodology of learning I came up with for learning compute
 3) "I'd like to learn something new and useful, but I don't know where to go."
 4) "I read this article, but its topic probably won't come up again in my career. How do I know an article is a 'must-read' before reading?"
 
-These problems get addressed by having multiple people in the group. If the group has 10 people, by distributing tasks, one person gets 10x the exposure to new knowledge. Furthermore, the notes can be tagged as say "must-read for CSS", so you make sure you get the knowledge you want. As another point, if someone spends more time learning something than it takes to read the finalized notes of the material, only 1 person needs to go through that struggle, and the other 9 people can learn the "faster way" using the notes.
+These problems get addressed by having multiple people in the group. If the group has 10 people, by distributing tasks, one person possibly gets 10x the exposure to new knowledge. Furthermore, the notes can be tagged as say "must-read for CSS", so you make sure you get the knowledge you want. As another point, if someone spends more time learning something than it takes to read the finalized notes of the material, only 1 person needs to go through that struggle, and the other 9 people can learn the "faster way" using the notes.
 
 ## Why Should this System Exist?
 
