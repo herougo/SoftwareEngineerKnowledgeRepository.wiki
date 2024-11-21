@@ -35,7 +35,7 @@ These problems get addressed by having multiple people in the group. If the grou
 2) **Discover new (and useful) knowledge easier**: "Juniors don't know what they don't know"
 3) **Learn things you wouldn't have otherwise learned unless you were working with technology X for a company**: For example, how to properly test frontend code
 4) **Learn things guaranteed to be new for you**
-5) **Faster learning**: ... by making use of a distributed systems concept (map reduce).
+5) **Faster learning**: ... by making use of a distributed systems concept (MapReduce).
 
 ## How Would this be Implemented?
 
