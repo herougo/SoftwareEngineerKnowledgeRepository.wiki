@@ -7,18 +7,12 @@ Learning Nugget is a methodology of learning (and potential platform) I came up 
 1) Keep a backlog of things to learn 
 2) Distribute the learning goals to people on the team
 3) Each team member
-
-    a) learns their material
-
-    b) optional: creates personal notes based on their learning
-
-    c) optional: creates concise notes of their learning and shares it with the team or simply says: "This is a great explanation of X: <link>"
-
+    - learns their material
+    - optional: creates personal notes based on their learning
+    - optional: creates concise notes of their learning and shares it with the team or simply says: "This is a great explanation of X: <link>"
 4) Each team member
-
-    a) Reads the notes they are interested in
-
-    b) Asks the "experts" questions related to what they learned
+    - Reads the notes they are interested in
+    - Asks the "experts" questions related to what they learned
 
 ## Some Problems This Technique Addresses
 
@@ -56,11 +50,11 @@ This idea can be generalized into a project I've had in mind. Essentially, you c
         - helps with recommendation and filtering
 2) **Browse "learning nuggets"**
 3) **Learning "Vault"**: You can mark material as the following.
-    a) read and mastered (your "vault" of information you shouldn't need to study anymore)
-    b) read, but not mastered
-    c) to learn
-    d) interested
-    e) uninterested
+    - read and mastered (your "vault" of information you shouldn't need to study anymore)
+    - read, but not mastered
+    - to learn
+    - interested
+    - uninterested
 4) **Have a "feed" of learning material**: Instead of doomscrolling, you can go through this feed, learn new and useful things personalized to you, and be productive.
 5) **Test Yourself**: Users can test themselves based on what knowledge they've read, but not mastered
 6) **Add comments and ask questions?**
