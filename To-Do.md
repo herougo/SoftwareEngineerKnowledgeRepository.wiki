@@ -13,6 +13,7 @@
   - https://tianpan.co/notes/120-designing-uber
   - https://liuzhenglaichn.gitbook.io/system-design
   - https://bytebytego.com/courses/system-design-interview/scale-from-zero-to-millions-of-users
+  - Systems Design Questions 2.0 by Jordan Has No Life - https://www.youtube.com/playlist?list=PLjTveVh7FakJOoY6GPZGWHHl4shhDT8iV
 - Systems design: maybe
   - grokking the systems design interview
   - https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
