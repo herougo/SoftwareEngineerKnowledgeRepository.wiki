@@ -46,14 +46,15 @@
 
 ### JIRA-like Tasks
 
-- Systems Design Questions 2.0 by Jordan Has No Life - https://www.youtube.com/playlist?list=PLjTveVh7FakJOoY6GPZGWHHl4shhDT8iV
-  - [ ] (2.5h) Videos 1-5
-  - [ ] (2.5h) Videos 6-10
-  - [ ] (2.5h) Videos 11-15
-  - [ ] (2.5h) Videos 16-20
-  - [ ] (2.5h) Videos 21-25
-  - [ ] (2.5h) Videos 26-30
-  - [ ] (1.5h) Videos 31-33
+- (33h) Systems Design Questions 2.0 by Jordan Has No Life - https://www.youtube.com/playlist?list=PLjTveVh7FakJOoY6GPZGWHHl4shhDT8iV
+  - (watch, take brief notes, and translate notes into readable notes)
+  - [ ] (5h) Videos 1-5
+  - [ ] (5h) Videos 6-10
+  - [ ] (5h) Videos 11-15
+  - [ ] (5h) Videos 16-20
+  - [ ] (5h) Videos 21-25
+  - [ ] (5h) Videos 26-30
+  - [ ] (3h) Videos 31-33
 
 #### Done With
 
