@@ -1,3 +1,8 @@
+## Table of Contents
+
+- [Exponent Video: Design Tiktok](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#exponent-video-design-tiktok)
+- [Design TinyURL + Pastebin - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#exponent-video-design-tiktok)
+
 ## Exponent Video: Design Tiktok
 
 - source: https://www.youtube.com/watch?v=Z-0g_aJL5Fw
