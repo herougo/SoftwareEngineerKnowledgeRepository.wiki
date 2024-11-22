@@ -19,7 +19,6 @@
 
 - hashing
   - probing vs chaining
-
 - hash table db???
 - multi-leader / leaderless write???
 - speed up writes with a write back cache???
