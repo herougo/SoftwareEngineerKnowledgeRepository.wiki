@@ -1,3 +1,5 @@
+- [Article / Video Notes](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes)
+    - Everything learned from this section should be duplicated into the knowledge section
 - [Knowledge](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge)
 - [Knowledge Checklist](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge-Checklist)
 - [Examples](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Examples)
