@@ -62,3 +62,5 @@
 - [ ] When to use Kafka?
 - [ ] Examples of message/task queues
 - [ ] When to use graph DB?
+- [ ] How to use a message queue in a web crawler?
+- [ ] How to actually sort 1B hashes?
