@@ -37,7 +37,7 @@ These problems get addressed by having multiple people in the group. If the grou
 
 - Discord would be used for co-ordination
 - Each team member would have their own space on github for their notes
-- A single github wiki would be for notes shared with the team
+- A single github wiki would be for notes shared (every month?) with the team
     - Put your notes in the github wiki under the appropriate section (e.g. backend, JavaScript, etc)
     - Post a link in the "Notes" page so people can refresh (once per week?) and check for new articles
 
