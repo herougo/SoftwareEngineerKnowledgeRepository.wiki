@@ -10,3 +10,35 @@
 - **Chaining**: each cell has a linked list (chain) of elements, whose key's hash maps to that cell.
   - "DBs can't implement" linked lists
 
+### Cache Writing Policy
+
+- **write-through**: write to cache and db sequentially
+  - pros: fast retrieval, no loss of data if cache fails
+  - con: extra latency
+  - used for:
+    - write and then re-read data frequently
+    - read-focused
+- **write-around**: only write to db
+  - pro: no flooding cache with data that may not be re-read
+  - cons: cache misses of recently written data (higher latency)
+  - used for:
+    - don't re-read frequently recently written data
+    - write-focused
+- **write-back**: Application constantly writes to the cache, and sometimes sends an async process to write from cache to backing store
+  - pro: low latency of write
+  - con: potential data loss (if cache fails) <- fix with duplicate writes
+  - used for:
+    - mixed workloads
+    - balance of read and write
+
+If the cache content is easy to calculate, use write-through, otherwise, write-around.
+
+Cache eviction policies:
+
+- LRU (least recently used)
+- LFU (least frequently used)
+- FIFO (first in first out)
+
+## Sources
+
+1) https://shahriar.svbtle.com/Understanding-writethrough-writearound-and-writeback-caching-with-python
