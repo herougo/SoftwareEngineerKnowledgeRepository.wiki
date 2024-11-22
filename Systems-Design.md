@@ -1,2 +1,3 @@
 - [Knowledge](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge)
+- [Knowledge Checklist](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge-Checklist)
 - [Examples](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Examples)
