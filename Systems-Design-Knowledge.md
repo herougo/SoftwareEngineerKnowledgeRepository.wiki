@@ -216,7 +216,7 @@ We have a trade-off between consistency and availability, which doesn't necessar
 **Strong Consistency**
 
 - After a write, reads will see it. Data is replicated synchronously.
-- Examples: file systeems, RDBMSes
+- Examples: file systems, RDBMSes
 - Works well in systems that need transactions
 
 ### Availability Patterns
