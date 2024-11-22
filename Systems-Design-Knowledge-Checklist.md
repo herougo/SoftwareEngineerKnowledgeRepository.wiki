@@ -6,7 +6,7 @@
     - [x] **Vertical vs Horizontal Scaling: What are they?
     - **Sharding**:
         - [x] What is it? Why is it used?
-        - [ ] What are the 3 types?
+        - [ ] What are the 3 types? (vertical, key-based/hash-based, directory-based)
     - Networking metrics
         - [ ] **Bandwidth**
         - [ ] **Throughput**
