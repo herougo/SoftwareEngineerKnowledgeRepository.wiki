@@ -4,12 +4,12 @@
 
 ### Rough
 
-precache
-read-only db for get requests
-10x traffic
+- precache
+- read-only db for get requests
+- 10x traffic
 - CDN
 - load balancer
-db sharding
+- db sharding
 
 ## Design TinyURL + Pastebin - Jordan Has No Life
 
@@ -17,23 +17,22 @@ db sharding
 
 ### Rough
 
-hashing
-- probing vs chaining
+- hashing
+  - probing vs chaining
 
-hash table db???
-multi-leader / leaderless write???
+- hash table db???
+- multi-leader / leaderless write???
+- speed up writes with a write back cache???
+- partition vs sharding
+- consistent hshing
+- predicate locks - how???
+- write to DB
+- LSM tree ???
+- B-tree ???
+- write back, through, around???
+- analytics
+    - 10k clicks per minute -> simple increment is slow
+    - log based vs in-memory message broker
+    - hdfs + spark vs flink vs spark streaming
+    - idempotency key vs 2-phase commit???
 
-speed up writes with a write back cache???
-partition vs sharding
-consistent hshing
-predicate locks - how???
-write to DB
-LSM tree ???
-B-tree ???
-write back, through, around???
-
-analytics
-10k clicks per minute -> simple increment is slow
-log based vs in-memory message broker
-hdfs + spark vs flink vs spark streaming
-idempotency key vs 2-phase commit???
