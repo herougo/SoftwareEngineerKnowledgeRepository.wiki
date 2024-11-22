@@ -46,6 +46,17 @@
 
 ### JIRA-like Tasks
 
+- Systems Design Questions 2.0 by Jordan Has No Life - https://www.youtube.com/playlist?list=PLjTveVh7FakJOoY6GPZGWHHl4shhDT8iV
+  - [ ] (2.5h) Videos 1-5
+  - [ ] (2.5h) Videos 6-10
+  - [ ] (2.5h) Videos 11-15
+  - [ ] (2.5h) Videos 16-20
+  - [ ] (2.5h) Videos 21-25
+  - [ ] (2.5h) Videos 26-30
+  - [ ] (1.5h) Videos 31-33
+
+#### Done With
+
 - (22h) https://github.com/donnemartin/system-design-primer
   - [x] (2h) System design start here
   - [x] (2h) Performance to Availability vs consistency
@@ -58,9 +69,6 @@
   - [x] (2h) asynchronism
   - [x] (2h) communication
   - [x] (2h) security
-- (23h) https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
-  - [ ] (1h) README
-  - [ ] (2h) x11 question attempt and answer review
 - 
 - (27h) Building Microservices 2nd edition
   - [x] (1.5h) Chapter 1
