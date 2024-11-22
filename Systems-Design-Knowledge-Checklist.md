@@ -21,7 +21,7 @@
     - **Weighted Round Robin**
         - [ ] What is it? Why is it used?
         - [ ] cons
-- Availability and Consistency
+- [Availability and Consistency](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge#availability-vs-consistency)
     - [x] **Network Partition**: What is it?
     - [x] **CAP Theorem**: What is it?
     - [ ] **When to prioritize consistency**
@@ -30,9 +30,35 @@
     - [ ] **2 Availability Patterns** (failover and replication)
         - [ ] **2 failover patterns** (active-passive, active-active)
     - [ ] **Availability Calculation**
+- Internet/Network
+    - [x] **Domain Name System (DNS)**: What is it?
+    - [ ] **Proxy Server**: What is it?
+    - **Content Delivery Network (CDN)**
+        - [x] **What is it? Why is it used?**
+        - [x] **Push vs Pull**: What are they?
+        - [ ] **Pros vs Cons of Push CDN**
+        - [ ] **Pros vs Cons of Pull CDN**
+        - [ ] (examples for using each)
+    - **Reverse Proxy**
+        - [ ] **What is it?**
+        - [ ] **Benefits of using it?**
+    - [x] **Polling**
+    - [x] **Streaming**
+- DB
+    - **4 types of NoSQL** (key-value, document, and wide column stores and graph)
+- Other
+    - [ ] **4 Kinds of cache** (client, CDN, DB, application)
+    - [x] **Message Queue**
+    - [x] **Task Queue**
+    
 
 ### Investigate Further
 
-- [ ] **3 Types of consistency** (weak, eventual, strong)
+- [ ] 3 Types of consistency (weak, eventual, strong)
 - [ ] What is failover?
 - [ ] What is replication in the availability context?
+- [ ] What is a reverse proxy?
+- [ ] When to use Hadoop/Spark?
+- [ ] When to use Kafka?
+- [ ] Examples of message/task queues
+- [ ] When to use graph DB?
