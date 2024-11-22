@@ -11,6 +11,9 @@
 
 - Systems design: Go through the following resources:
   - https://tianpan.co/notes/120-designing-uber
+  - https://liuzhenglaichn.gitbook.io/system-design
+  - https://bytebytego.com/courses/system-design-interview/scale-from-zero-to-millions-of-users
+- Systems design: maybe
   - grokking the systems design interview
   - https://github.com/Jeevan-kumar-Raj/Grokking-System-Design
   - https://github.com/shashank88/system_design
