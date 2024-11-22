@@ -1,3 +1,5 @@
+(check mark means easy to remember)
+
 - Basics
     - [x] **Load Balancer**: What is it? Why is it used?
     - [x] **Denormalization**: What is it? Why is it used?
@@ -9,10 +11,14 @@
         - [ ] **Bandwidth**
         - [ ] **Throughput**
         - [x] **Latency**
+    - [x] 2 types of data redundancy (master-slave and master-master)
 
 - Load Balancer
-    - [ ] 2 Methods for load balancing
+    - [ ] 3 Methods for load balancing
     - [ ] [Consistent Hashing](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge#consistent-hashing): What is it? Why is it used?
     - **Round Robin**
+        - [x] What is it? Why is it used?
+        - [ ] cons
+    - **Weighted Round Robin**
         - [ ] What is it? Why is it used?
         - [ ] cons
