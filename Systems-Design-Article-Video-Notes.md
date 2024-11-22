@@ -18,6 +18,8 @@
 - load balancer
 - db sharding
 
+Update: these notes were kind of useless lol
+
 ## Design TinyURL + Pastebin - Jordan Has No Life
 
 - source: https://www.youtube.com/watch?v=5V6Lam8GZo4
