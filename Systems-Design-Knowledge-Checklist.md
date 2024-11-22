@@ -1,0 +1,18 @@
+- Basics
+    - [x] **Load Balancer**: What is it? Why is it used?
+    - [x] **Denormalization**: What is it? Why is it used?
+    - [x] **Vertical vs Horizontal Scaling: What are they?
+    - **Sharding**:
+        - [x] What is it? Why is it used?
+        - [ ] What are the 3 types?
+    - Networking metrics
+        - [ ] **Bandwidth**
+        - [ ] **Throughput**
+        - [x] **Latency**
+
+- Load Balancer
+    - [ ] 2 Methods for load balancing
+    - [ ] [Consistent Hashing](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge#consistent-hashing): What is it? Why is it used?
+    - **Round Robin**
+        - [ ] What is it? Why is it used?
+        - [ ] cons
