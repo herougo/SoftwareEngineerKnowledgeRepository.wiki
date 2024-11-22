@@ -1,5 +1,8 @@
 - [Article / Video Notes](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes)
     - Everything learned from this section should be duplicated into the knowledge section
 - [Knowledge](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge)
+    - Contains system design primer and cracking the code interview
+- [Knowledge Part 2](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge-Part-2)
+    - Contains new results from other sources
 - [Knowledge Checklist](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge-Checklist)
 - [Examples](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Examples)
