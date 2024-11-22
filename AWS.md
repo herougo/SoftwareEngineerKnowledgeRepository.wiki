@@ -1,5 +1,10 @@
 ## Rough
 
+Source:
+
+- AWS Networking Basics For Programmers | Hands On
+ - by Travis Media - https://www.youtube.com/watch?v=2doSoMN2xvI
+
 Could Fundamentals
 Solutions Architect
 Developer
