@@ -498,6 +498,7 @@ What is the difference between a load balancer and a reverse proxy?
 (repeat)
 
 **Federation** (or functional partitioning) splits up databases by function. For example, instead of a single, monolithic database, you could have three databases: forums, users, and products.
+
 **Denormalization** - Redundant copies of the data are written in multiple tables to avoid expensive joins. This attempts to improve read performance at the expense of some write performance.
 
 Disadvantage(s): denormalization
