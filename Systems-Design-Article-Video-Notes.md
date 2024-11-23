@@ -44,7 +44,7 @@ Update: these notes were kind of useless lol
     - hdfs + spark vs flink vs spark streaming
     - idempotency key vs 2-phase commit???
 
-## 2: Instagram + Twitter + Facebook + Reddit
+## 2: Instagram + Twitter + Facebook + Reddit - Jordan Has No Life
 
 source: https://www.youtube.com/watch?v=S2y9_XYOZsg
 
