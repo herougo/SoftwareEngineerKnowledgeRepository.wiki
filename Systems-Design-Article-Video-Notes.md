@@ -51,25 +51,19 @@ source: https://www.youtube.com/watch?v=S2y9_XYOZsg
 
 ### Rough
 
-2 tables followers and following
-derived data change data capture
-- instead of two-phase commit
-Kafka is fault tolerant because it's replicated
-Flink???
-(how to write to 2 tables)
-Cassandra uses leaderless write???
-partition based on userid
-hash range partitioning
-
-(how does the news feed work??)
-
-some users have millions of followers
-- too many caches to update per post
-  - hybrid solution: use popular posts caches
-
-
-(how does the hybrid solution finally work?? 25:30)
-
-2 types of graph DB: native vs non-native??
-
-DFS: implement with SQL indexed dfs column (aa, aaa, ab, etc)
+- 2 tables followers and following
+- derived data change data capture
+  - instead of two-phase commit
+- Kafka is fault tolerant because it's replicated
+- Flink???
+- (how to write to 2 tables)
+- Cassandra uses leaderless write???
+- partition based on userid
+- hash range partitioning
+- (how does the news feed work??)
+- some users have millions of followers
+  - too many caches to update per post
+    - hybrid solution: use popular posts caches
+- (how does the hybrid solution finally work?? 25:30)
+- 2 types of graph DB: native vs non-native??
+- DFS: implement with SQL indexed dfs column (aa, aaa, ab, etc)
