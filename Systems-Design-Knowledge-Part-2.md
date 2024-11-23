@@ -71,6 +71,13 @@ https://tikv.org/img/deep-dive/b-tree.png
 
 - document store (json objects)
 
+### Techniques for Improving Performance
+
+1) Pre-cache service
+2) Cache
+3) Write-back cache
+4) Multi-leader / leaderless write
+
 ## Sources
 
 1) https://shahriar.svbtle.com/Understanding-writethrough-writearound-and-writeback-caching-with-python
