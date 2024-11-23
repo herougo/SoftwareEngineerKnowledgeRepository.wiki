@@ -4,6 +4,7 @@
 
 - [x] [Exponent Video: Design Tiktok](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#exponent-video-design-tiktok)
 - [ ] [1: Design TinyURL + Pastebin - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#1-design-tinyurl--pastebin---jordan-has-no-life)
+- [ ] [2: Instagram + Twitter + Facebook + Reddit - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#2-instagram--twitter--facebook--reddit---jordan-has-no-life)
 
 ## Exponent Video: Design Tiktok
 
