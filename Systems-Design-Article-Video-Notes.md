@@ -3,7 +3,7 @@
 (checkbox indicates whether the video learnings have been translated into notes)
 
 - [x] [Exponent Video: Design Tiktok](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#exponent-video-design-tiktok)
-- [ ] [Design TinyURL + Pastebin - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#design-tinyurl--pastebin---jordan-has-no-life)
+- [ ] [1: Design TinyURL + Pastebin - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#design-tinyurl--pastebin---jordan-has-no-life)
 
 ## Exponent Video: Design Tiktok
 
@@ -20,7 +20,7 @@
 
 Update: these notes were kind of useless lol
 
-## Design TinyURL + Pastebin - Jordan Has No Life
+## 1: Design TinyURL + Pastebin - Jordan Has No Life
 
 - source: https://www.youtube.com/watch?v=5V6Lam8GZo4
 
