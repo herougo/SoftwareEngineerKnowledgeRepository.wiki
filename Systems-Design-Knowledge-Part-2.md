@@ -78,6 +78,19 @@ https://tikv.org/img/deep-dive/b-tree.png
 3) Write-back cache
 4) Multi-leader / leaderless write
 
+## Questions to Answer
+
+- What is an LSM tree?
+- Why is it good for WRITES?
+- What does PostgreSQL implement for collision resolution in hash-based indices?
+- What is multi-leader / leaderless write?
+- Difference between partition vs sharding?
+- Predicate locks
+- log-based message broker example
+- hdfs + spark vs flink vs spark streaming
+- idempotency key vs 2-phase commit
+- write-ahead log
+
 ## Sources
 
 1) https://shahriar.svbtle.com/Understanding-writethrough-writearound-and-writeback-caching-with-python
