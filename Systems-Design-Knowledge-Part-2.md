@@ -39,6 +39,40 @@ Cache eviction policies:
 - LFU (least frequently used)
 - FIFO (first in first out)
 
+### DB Index Implementations
+
+#### B-tree
+
+- **B-tree** - a generalization of binary search tree in which a node can have more than two children.
+- optimized for READS
+  - just need to find the node
+
+https://tikv.org/img/deep-dive/b-tree.png
+
+- PostgreSQL: handles equality and range queries
+
+#### Hash
+
+- PostgreSQL: handles equality queries
+
+#### Log-Structured Merge-tree (LSM tree)
+
+- primarily used in NoSQL (e.g. Apache Cassandra, MongoDB)
+- optimized for WRITES
+  - Why???
+
+### DB Technologies
+
+#### NoSQL: Apache Cassandra
+
+- Wide column store (i.e. nested column structure)
+
+#### NoSQL: MongoDB
+
+- document store (json objects)
+
 ## Sources
 
 1) https://shahriar.svbtle.com/Understanding-writethrough-writearound-and-writeback-caching-with-python
+2) https://www.postgresql.org/docs/current/indexes-types.html
+3) https://www.reddit.com/r/databasedevelopment/comments/187cp1g/write_throughput_differences_in_btree_vs_lsmtree/
