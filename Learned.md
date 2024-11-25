@@ -8,6 +8,7 @@
 - [Stress/Load Testing](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Stress-Load-Testing)
 - [Automation Details](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Automation-Details)
 - [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
+- [How to Improve as a Software Engineer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/How-to-Improve-as-a-Software-Engineer)
 
 ### Other Topics
 
