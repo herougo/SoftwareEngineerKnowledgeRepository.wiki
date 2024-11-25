@@ -90,6 +90,10 @@ https://tikv.org/img/deep-dive/b-tree.png
 - hdfs + spark vs flink vs spark streaming
 - idempotency key vs 2-phase commit
 - write-ahead log
+- What is "derived data change data capture"?
+- What is Flink?
+- Cassandra uses leaderless write?
+- 2 types of graph DB: native vs non-native??
 
 ## Sources
 
