@@ -38,3 +38,9 @@ source: https://www.reddit.com/r/cscareerquestions/comments/t91xk9/comment/hzsjh
 - Mid-level developers can define tactical tasks, write lots of code, guide junior developers, review complex code, understand and work on most things.
 - Senior developers have a larger role in resolving ambiguity, working on especially thorny problems, collaborating more, and hopefully still writing lots of good code.
 
+## More Project Links
+
+- https://build-your-own-x.vercel.app/
+  - cons: doesn't focus on full-stack apps
+- https://codecrafters.io/
+  - cons: doesn't focus on full-stack apps?
