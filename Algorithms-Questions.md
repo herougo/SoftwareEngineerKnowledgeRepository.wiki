@@ -1,3 +1,7 @@
+Lessons learned
+
+- when given 1 hour for 1 problem, break it down into pseudocode before writing pure python
+
 To Study:
 
 - [Three Columns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Algorithms-Question-Three-Columns)
