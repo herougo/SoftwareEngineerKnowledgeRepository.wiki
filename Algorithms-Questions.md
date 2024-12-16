@@ -1,3 +1,7 @@
+To Study:
+
+- [Three Columns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Algorithms-Question-Three-Columns)
+
 Problems:
 
 - [Coin-Tree-Problem](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Algorithms-Question-Coin-Tree)
