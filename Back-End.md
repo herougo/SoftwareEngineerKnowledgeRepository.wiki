@@ -3,3 +3,4 @@
 - [NodeJS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/NodeJS)
 - [JWT](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/JWT)
 - [SQL](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/SQL)
+- [GraphQL](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/GraphQL)
