@@ -6,3 +6,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 4. [Personal JIRA Clone Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews-Example-4-Personal-JIRA-Clone-Design)
 5. [C# MVC for Games](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-MVC-for-Games)
 6. [Wrapping Tangled Logic in a Function (e.g. Attempter Class)](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Wrapping-Tangled-Logic-in-a-Function)
+6. [Understanding RPC vs REST](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/REST-vs-RPC-Example-1)
