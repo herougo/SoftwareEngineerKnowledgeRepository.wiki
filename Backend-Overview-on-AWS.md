@@ -1,3 +1,8 @@
+## To Research
+
+- https://aws.amazon.com/eks/
+- https://aws.amazon.com/rds/
+
 ## Rough
 
 ### How to actually distribute a DB across multiple machines?
@@ -18,4 +23,6 @@ EC2 instance per
 
 
 ### How to scale to millions of users?
+
+
 
