@@ -129,8 +129,9 @@ Functional Requirements
 
 ### Rough
 
-Orchestrator?
-AWS Steps for Orchestration?
-CDC with DB triggers?
-SNS Notification?
-OLAP?
+- Orchestrator?
+- AWS Steps for Orchestration?
+- CDC with DB triggers?
+- SNS Notification?
+- OLAP?
+
