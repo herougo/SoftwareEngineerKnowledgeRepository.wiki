@@ -6,6 +6,7 @@
 - [x] [1: Design TinyURL + Pastebin - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#1-design-tinyurl--pastebin---jordan-has-no-life)
 - [x] [2: Instagram + Twitter + Facebook + Reddit - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#2-instagram--twitter--facebook--reddit---jordan-has-no-life)
 - [x] [Exponent Video: Design a Distributed LRU Cache](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#exponent-video-design-a-distributed-lru-cache)
+- [x] [System Design Fight Club: App Store](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#system-design-fight-club-app-store)
 
 ## Exponent Video: Design Tiktok
 
@@ -98,3 +99,38 @@ Scale to distributed
 - shard caching services based on key
 - use Zookeeper so calling service knows which cache machine to call
 - read replication to help with availability
+
+## System Design Fight Club: App Store
+
+Source: https://www.youtube.com/watch?v=xRKLvTXIF_w
+
+Description
+
+- handle "celebrity" apps
+
+Functional Requirements
+
+- users can download apps
+- app creators can upload apps
+- app updates can be pushed
+- malware check on upload
+
+(Numbers for download, update)
+
+(diagram)
+
+2 options for metadata replication:
+1) task runner handles replication only under relevant CDC events (chosen)
+2) use built-in leader-follower replication and just replicate all updates to all the followers
+
+2 options for updates
+1) Push
+2) Pull
+
+### Rough
+
+Orchestrator?
+AWS Steps for Orchestration?
+CDC with DB triggers?
+SNS Notification?
+OLAP?
