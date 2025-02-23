@@ -94,6 +94,11 @@ https://tikv.org/img/deep-dive/b-tree.png
 - What is Flink?
 - Cassandra uses leaderless write?
 - 2 types of graph DB: native vs non-native??
+- Orchestrator?
+- AWS Steps for Orchestration?
+- CDC with DB triggers?
+- SNS Notification?
+- OLAP?
 
 ## Sources
 
