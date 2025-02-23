@@ -67,3 +67,33 @@ source: https://www.youtube.com/watch?v=S2y9_XYOZsg
 - (how does the hybrid solution finally work?? 25:30)
 - 2 types of graph DB: native vs non-native??
 - DFS: implement with SQL indexed dfs column (aa, aaa, ab, etc)
+
+## Exponent Video: Design a Distributed LRU Cache
+
+source: https://www.youtube.com/watch?v=lZ5QuFLCVn0
+
+Functional Requirements
+
+- users can insert/retrieve data
+
+Non-functional Requirements
+
+- High Availability
+- Highly Scalable
+- High Performance
+
+API Design
+
+- insert(key, value)
+- retrieve(key)
+
+Assuming 1 machine
+
+- implement a doubly linked list
+- (implement LRU)
+
+Scale to distributed
+
+- shard caching services based on key
+- use Zookeeper so calling service knows which cache machine to call
+- read replication to help with availability
