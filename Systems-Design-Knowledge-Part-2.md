@@ -47,7 +47,7 @@ Cache eviction policies:
 - optimized for READS
   - just need to find the node
 
-https://tikv.org/img/deep-dive/b-tree.png
+![B Tree Diagram](https://tikv.org/img/deep-dive/b-tree.png)
 
 - PostgreSQL: handles equality and range queries
 
