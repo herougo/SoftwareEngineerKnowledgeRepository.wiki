@@ -142,12 +142,10 @@ source: https://www.youtube.com/watch?v=NHqdG-aZxOk
 
 ### Rough
 
-Diagram seems straight-forward
-
-(user metadata fields: id, following, video_history, uploaded, time_in_app, feed_profile, exclusion_profile)
-(video metadata fields: likes, reactions, feed_ml_features)
-
-Bottlenecks? -> Feed generation should be immediate
-Improvements? -> Try client side processing of the feed
+- Diagram seems straight-forward
+- (user metadata fields: id, following, video_history, uploaded, time_in_app, feed_profile, exclusion_profile)
+- (video metadata fields: likes, reactions, feed_ml_features)
+- Bottlenecks? -> Feed generation should be immediate
+- Improvements? -> Try client side processing of the feed
 
 
