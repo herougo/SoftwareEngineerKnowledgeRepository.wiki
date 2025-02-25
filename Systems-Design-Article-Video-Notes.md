@@ -7,6 +7,7 @@
 - [x] [2: Instagram + Twitter + Facebook + Reddit - Jordan Has No Life](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#2-instagram--twitter--facebook--reddit---jordan-has-no-life)
 - [x] [Exponent Video: Design a Distributed LRU Cache](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#exponent-video-design-a-distributed-lru-cache)
 - [x] [System Design Fight Club: App Store](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#system-design-fight-club-app-store)
+- [x] [IGotAnOffer Video: Design Tiktok](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#igotanoffer-video-design-tiktok)
 
 ## Exponent Video: Design Tiktok
 
@@ -134,4 +135,19 @@ Functional Requirements
 - CDC with DB triggers?
 - SNS Notification?
 - OLAP?
+
+## IGotAnOffer Video: Design Tiktok
+
+source: https://www.youtube.com/watch?v=NHqdG-aZxOk
+
+### Rough
+
+Diagram seems straight-forward
+
+(user metadata fields: id, following, video_history, uploaded, time_in_app, feed_profile, exclusion_profile)
+(video metadata fields: likes, reactions, feed_ml_features)
+
+Bottlenecks? -> Feed generation should be immediate
+Improvements? -> Try client side processing of the feed
+
 
