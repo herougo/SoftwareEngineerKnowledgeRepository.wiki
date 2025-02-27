@@ -100,6 +100,7 @@ Cache eviction policies:
 - SNS Notification?
 - OLAP?
 - AWS SQS or SNS
+- AWS DMS for CDC?
 
 ## Sources
 
