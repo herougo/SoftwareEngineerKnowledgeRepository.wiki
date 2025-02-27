@@ -99,6 +99,7 @@ Cache eviction policies:
 - CDC with DB triggers?
 - SNS Notification?
 - OLAP?
+- AWS SQS or SNS
 
 ## Sources
 
