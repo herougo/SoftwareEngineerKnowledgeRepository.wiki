@@ -103,6 +103,10 @@ When to use LSM trees
 3) Time-Series
 4) Metrics Collection
 
+### Multi-leader / Leaderless Write
+
+
+
 ### DB Technologies
 
 | Technology | Uses LSM Tree | Uses B-Tree | Database Type | Write Type       | Consistency |
@@ -122,7 +126,7 @@ When to use LSM trees
 
 ## Questions to Answer
 
-- What is multi-leader / leaderless write?
+- What is single leader / multi-leader / leaderless write?
 - Difference between partition vs sharding?
 - Predicate locks
 - log-based message broker example
