@@ -102,12 +102,13 @@ When to use LSM trees
 
 ### DB Technologies
 
-| Technology | Uses LSM Tree | Uses B-Tree | Database Type | Write |
-| ---------- | ------------- | ----------- | ------------- | ----- |
-| MongoDB    | ❌            | ✅         | Document Store   | Single Leader |
-| Cassandra  | ✅            | ❌         | Wide Column Store | Leaderless   |
-| HBase      | ✅            | ❌         | Wide Column Store | Single Leader |
-| DynamoDB   | ✅            | ❌         | Key-Value Store   | Leaderless   |
+| Technology | Uses LSM Tree | Uses B-Tree | Database Type | Write Type       | Consistency |
+| ---------- | ------------- | ----------- | ------------- | ---------------- | ----------- |
+| PostgreSQL | ❌            | ✅         | SQL           |                  | ----------- |
+| MongoDB    | ❌            | ✅         | Document Store   |               | ----------- |
+| Cassandra  | ✅            | ❌         | Wide Column Store |              | ----------- |
+| HBase      | ✅            | ❌         | Wide Column Store |              | ----------- |
+| DynamoDB   | ✅            | ❌         | Key-Value Store   |              | ----------- |
 
 ### Techniques for Improving Performance
 
