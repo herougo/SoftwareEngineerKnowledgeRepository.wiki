@@ -83,9 +83,9 @@ When there are too many SSTables, there is a compaction background operation, wh
 
 | Metric | LSM Tree | B-Tree |
 | ------ | -------- | ------ |
-| Writes | ✅ fast     | ✖ slow   |
-| Reads  | ✖ slower   | ✅ faster |
-| Range queries | ✖ slow | ✅ fast |
+| Writes | ✅ fast     | ❌ slow   |
+| Reads  | ❌ slower   | ✅ faster |
+| Range queries | ❌ slow | ✅ fast |
 | Durability | High (with WAL) | High |
 | Extra CPU usage | compaction | / |
 
@@ -102,13 +102,12 @@ When to use LSM trees
 
 ### DB Technologies
 
-#### NoSQL: Apache Cassandra
-
-- Wide column store (i.e. nested column structure)
-
-#### NoSQL: MongoDB
-
-- document store (json objects)
+| Technology | Uses LSM Tree | Uses B-Tree | Database Type | Write |
+| ---------- | ------------- | ----------- | ------------- | ----- |
+| MongoDB    | ❌            | ✅         | Document Store   | Single Leader |
+| Cassandra  | ✅            | ❌         | Wide Column Store | Leaderless   |
+| HBase      | ✅            | ❌         | Wide Column Store | Single Leader |
+| DynamoDB   | ✅            | ❌         | Key-Value Store   | Leaderless   |
 
 ### Techniques for Improving Performance
 
@@ -149,3 +148,4 @@ When to use LSM trees
 1) https://shahriar.svbtle.com/Understanding-writethrough-writearound-and-writeback-caching-with-python
 2) https://www.postgresql.org/docs/current/indexes-types.html
 3) https://www.reddit.com/r/databasedevelopment/comments/187cp1g/write_throughput_differences_in_btree_vs_lsmtree/
+4) LSM Tree - Jordan has no life: https://www.youtube.com/watch?v=ciGAVER_erw
