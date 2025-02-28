@@ -57,9 +57,48 @@ Cache eviction policies:
 
 #### Log-Structured Merge-tree (LSM tree)
 
-- primarily used in NoSQL (e.g. Apache Cassandra, MongoDB)
-- optimized for WRITES
-  - Why???
+**LSM Tree** - a data structure for storing key-value pairs for in disk- or flash-based storage systems. They are optimized for writes.
+
+##### Memtables
+
+Writes are first sent to an in-memory structure (usually using a balanced binary search tree) called a **memtable**, **memory tree**, or **write buffer**.
+
+##### SSTables
+
+When the memtable gets full, it is flushed to disk in the form of an **SSTable**, which is an immutable, sorted list of key-value pairs. 
+
+When performing reads, the DB (after checking the memtable) sequentially check each SSTable (recent first) and use binary search on each table to find the relevant key. Once the DB finds the key, it can be sure that it is the most up-to-date change, and it can return the value. If the final change was a delete, it will be marked in the SSTable as such.
+
+When there are too many SSTables, there is a compaction background operation, which takes 2 smaller SSTables and merges them into 1 SSTable (O(n)).
+
+##### Optimizations/Improvements
+
+1) **Sparse Index** - an index of keys and corresponding locations on disk, so we can check the sparse index first to narrow our scope, then do binary search on that range instead of the full SSTable.
+
+2) **Bloom Filter**???
+
+3) Write-Ahead Log (WAL): make sure the memtable doesn't disappear when the server crashes. 
+
+##### Comparison
+
+| Metric | LSM Tree | B-Tree |
+| ------ | -------- | ------ |
+| Writes | ✅ fast     | ✖ slow   |
+| Reads  | ✖ slower   | ✅ faster |
+| Range queries | ✖ slow | ✅ fast |
+| Durability | High (with WAL) | High |
+| Extra CPU usage | compaction | / |
+
+##### Use Cases
+
+DBs that use LSM trees: Cassandra, AWS DynamoDB, HBase
+
+When to use LSM trees
+
+1) Log Storage
+2) Messaging apps
+3) Time-Series
+4) Metrics Collection
 
 ### DB Technologies
 
@@ -101,6 +140,9 @@ Cache eviction policies:
 - OLAP?
 - AWS SQS or SNS
 - AWS DMS for CDC?
+- table for
+    - rows: DB technology
+    - columns: LSM, B-tree, Column store, document store, etc
 
 ## Sources
 
