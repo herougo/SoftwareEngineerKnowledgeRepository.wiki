@@ -104,11 +104,11 @@ When to use LSM trees
 
 | Technology | Uses LSM Tree | Uses B-Tree | Database Type | Write Type       | Consistency |
 | ---------- | ------------- | ----------- | ------------- | ---------------- | ----------- |
-| PostgreSQL | ❌            | ✅         | SQL           |                  | ----------- |
-| MongoDB    | ❌            | ✅         | Document Store   |               | ----------- |
-| Cassandra  | ✅            | ❌         | Wide Column Store |              | ----------- |
-| HBase      | ✅            | ❌         | Wide Column Store |              | ----------- |
-| DynamoDB   | ✅            | ❌         | Key-Value Store   |              | ----------- |
+| PostgreSQL | ❌            | ✅         | SQL           |                  |             |
+| MongoDB    | ❌            | ✅         | Document Store   |               |             |
+| Cassandra  | ✅            | ❌         | Wide Column Store |              |             |
+| HBase      | ✅            | ❌         | Wide Column Store |              |             |
+| DynamoDB   | ✅            | ❌         | Key-Value Store   |              |             |
 
 ### Techniques for Improving Performance
 
