@@ -142,7 +142,9 @@ When to use LSM trees
 - AWS DMS for CDC?
 - table for
     - rows: DB technology
-    - columns: LSM, B-tree, Column store, document store, etc
+    - columns: LSM, B-tree, DB type, replication type, consistency etc
+- key-value store vs document-store
+- why use a wide column store vs document store
 
 ## Sources
 
