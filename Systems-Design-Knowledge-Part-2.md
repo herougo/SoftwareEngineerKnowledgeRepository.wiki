@@ -55,6 +55,9 @@ Cache eviction policies:
 
 - PostgreSQL: handles equality queries
 
+- What does PostgreSQL implement for collision resolution in hash-based indices?
+    - Answer: The equivalent of a leaf page in a hash index is referred to as a **bucket page**. When inserts mean that the bucket page becomes full, additional **overflow pages** are chained to that specific bucket page, locally expanding the storage for index tuples that match that hash value. When scanning a hash bucket during queries, we need to scan through all of the overflow pages.
+
 #### Log-Structured Merge-tree (LSM tree)
 
 **LSM Tree** - a data structure for storing key-value pairs for in disk- or flash-based storage systems. They are optimized for writes.
@@ -119,9 +122,6 @@ When to use LSM trees
 
 ## Questions to Answer
 
-- What is an LSM tree?
-- Why is it good for WRITES?
-- What does PostgreSQL implement for collision resolution in hash-based indices?
 - What is multi-leader / leaderless write?
 - Difference between partition vs sharding?
 - Predicate locks
@@ -142,7 +142,7 @@ When to use LSM trees
 - AWS DMS for CDC?
 - table for
     - rows: DB technology
-    - columns: LSM, B-tree, DB type, replication type, consistency etc
+    - columns: LSM, B-tree, DB type, replication type, consistency (and why) etc
 - key-value store vs document-store
 - why use a wide column store vs document store
 
@@ -152,3 +152,4 @@ When to use LSM trees
 2) https://www.postgresql.org/docs/current/indexes-types.html
 3) https://www.reddit.com/r/databasedevelopment/comments/187cp1g/write_throughput_differences_in_btree_vs_lsmtree/
 4) LSM Tree - Jordan has no life: https://www.youtube.com/watch?v=ciGAVER_erw
+5) https://www.postgresql.org/docs/current/hash-index.html?utm_source=chatgpt.com
