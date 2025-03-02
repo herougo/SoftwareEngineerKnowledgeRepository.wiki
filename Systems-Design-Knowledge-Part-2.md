@@ -135,6 +135,7 @@ Debezium Message Delivery Components
 2) (Debezium) Source connector: reads log and sends to Kafka
 3) Kafka: connected to both conncetors via Kafka connect
 4) (Debezium) Sink Connector: takes Kafka event and writes to sink DB
+5) Sink
 
 Why use Kafka
 
