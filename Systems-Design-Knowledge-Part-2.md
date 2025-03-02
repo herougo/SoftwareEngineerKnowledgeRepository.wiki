@@ -153,9 +153,11 @@ Supported Sink DBs: Any DB that works with JDBC (Java Database Connectivity)
 
 - e.g. MySQL, PostgreSQL, Cassandra, HBase (via Apache Phoenix), MongoDB
 
+**Derived Data** - new information created by processing and combining existing raw data sets.
+
 Use Cases
 
-1) Move data from write-heavy DB to read-heavy DB for efficient retrieval
+1) Move data from write-heavy DB to read-heavy DB for efficient retrieval (e.g. derived data)
 2) Cache consistency
 3) Streaming queries for data windows
 4) CQRS (e.g. transfer changes from write DB partitioned by field x to read DB partitioned by field y)
@@ -196,7 +198,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 - hdfs + spark vs flink vs spark streaming
 - idempotency key vs 2-phase commit
 - write-ahead log
-- What is "derived data change data capture"?
 - What is Flink?
 - Cassandra uses leaderless write?
 - 2 types of graph DB: native vs non-native??
