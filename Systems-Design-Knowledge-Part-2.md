@@ -105,7 +105,71 @@ When to use LSM trees
 
 ### Multi-leader / Leaderless Write
 
+#### CQRS
 
+**CQRS (Command Query Responsibility Segretation)** - a design pattern that segregates read and write operations for a data store into separate data models. This approach allows each model to be optimized independently and can improve the performance, scalability, and security of an application.
+
+#### Change Data Capture
+
+**Change Data Capture** - a method used in databases to track and record changes made to data. It captures modifications like inserts, updates, and deletes, and stores them for analysis or replication.
+
+Naive CDC Implementations (Extra work for DB)
+
+1) Pull-based: each sink polls DB on an interval to get new changes
+
+    - Question: Does this use a log? Why is it extra work???
+
+2) Trigger-based: DB triggers run after each operation to push it somewhere
+
+**Debezium** - a technology that implements CDC and supports many different source and sink databases
+
+- open-sourced in 2016 by RedHat
+- log-based CDC
+    - hooks into a write-ahead/replication log
+    - converts it into a database-agnostic format
+- built on Apache Kafka
+
+##### Debezium Message Delivery
+
+Components
+
+1) Source
+2) (Debezium) Source connector: reads log and sends to Kafka
+3) Kafka: connected to both conncetors via Kafka connect
+4) (Debezium) Sink Connector: takes Kafka event and writes to sink DB
+
+Why use Kafka
+
+1) At least once message delivery (events should be handled idempotently, which means duplicate messages have no effect beyond the first)
+2) Asynchronous, so easy delivery to many consumers
+
+Some Supported Source DBs
+
+- MongoDB
+- MySQL
+- PostgreSQL
+- Cassandra
+
+Supported Sink DBs: Any DB that works with JDBC (Java Database Connectivity)
+
+- e.g. MySQL, PostgreSQL, Cassandra, HBase (via Apache Phoenix), MongoDB
+
+Use Cases
+
+1) Move data from write-heavy DB to read-heavy DB for efficient retrieval
+2) Cache consistency
+3) Streaming queries for data windows
+4) CQRS (e.g. transfer changes from write DB partitioned by field x to read DB partitioned by field y)
+5) Avoiding the client writing to multiple DBs (which need to be kept in sync)
+
+    - what if DB 2 fails?
+    - with CDC, if a sink DB fails, the sink connector goes back to Kafka and replay the idempotent message
+
+6) Microservice migration (i.e. start with microservice handling reads, set up CDC from monolith to microservice, switch writes to be handled by microservice eventually)
+
+Question: by using Kafka with CDC and multiple writes to a particular row, how do we ensure that the sink gets the most recent change?
+
+-  I'm assuming there is functionality which handles this to guarantee proper ordering???
 
 ### DB Technologies
 
@@ -158,3 +222,4 @@ When to use LSM trees
 3) https://www.reddit.com/r/databasedevelopment/comments/187cp1g/write_throughput_differences_in_btree_vs_lsmtree/
 4) LSM Tree - Jordan has no life: https://www.youtube.com/watch?v=ciGAVER_erw
 5) https://www.postgresql.org/docs/current/hash-index.html?utm_source=chatgpt.com
+6) Debezium - Jordan Has No Life: https://www.youtube.com/watch?v=6VbRlQ0rL3I
