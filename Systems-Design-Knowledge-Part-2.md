@@ -149,6 +149,7 @@ When to use LSM trees
     - columns: LSM, B-tree, DB type, replication type, consistency (and why) etc
 - key-value store vs document-store
 - why use a wide column store vs document store
+- CQRS
 
 ## Sources
 
