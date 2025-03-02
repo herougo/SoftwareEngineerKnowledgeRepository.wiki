@@ -105,11 +105,11 @@ When to use LSM trees
 
 ### Multi-leader / Leaderless Write
 
-#### CQRS
+### CQRS
 
 **CQRS (Command Query Responsibility Segretation)** - a design pattern that segregates read and write operations for a data store into separate data models. This approach allows each model to be optimized independently and can improve the performance, scalability, and security of an application.
 
-#### Change Data Capture
+### Change Data Capture
 
 **Change Data Capture** - a method used in databases to track and record changes made to data. It captures modifications like inserts, updates, and deletes, and stores them for analysis or replication.
 
@@ -129,9 +129,7 @@ Naive CDC Implementations (Extra work for DB)
     - converts it into a database-agnostic format
 - built on Apache Kafka
 
-##### Debezium Message Delivery
-
-Components
+Debezium Message Delivery Components
 
 1) Source
 2) (Debezium) Source connector: reads log and sends to Kafka
