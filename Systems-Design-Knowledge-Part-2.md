@@ -203,7 +203,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 - 2 types of graph DB: native vs non-native??
 - Orchestrator?
 - AWS Steps for Orchestration?
-- CDC with DB triggers?
 - SNS Notification?
 - OLAP?
 - AWS SQS or SNS
