@@ -56,7 +56,7 @@ Benefits
 - ???
 
 
-#### Message Brokers
+### Message Brokers
 
 **Event-driven architecture** - uses events to trigger and communicate between services.
 
@@ -113,15 +113,15 @@ What has higher throughput? RabbitMQ or Kafka? AWS says Kafka is faster, so why 
 - RabbitMQ is designed for complex message distributions (i.e. rule-based message distribution to consumers)
 - RabbitMQ has low latency because of it's in-memory
 
-##### RabbitMQ: How it Works
+#### RabbitMQ: How it Works
 
 ???
 
-##### Kafka: How it Works
+#### Kafka: How it Works
 
 ???
 
-##### Kafka vs RabbitMQ Comparison
+#### Kafka vs RabbitMQ Comparison
 
 | Feature | Kafka | RabbitMQ |
 | ------- | ----- | -------- |
