@@ -145,7 +145,7 @@ How Fault Tolerant is Kafka in practice?
 
 #### Kafka vs RabbitMQ Comparison
 
-| Feature | Kafka | RabbitMQ |
+| Feature | RabbitMQ | Kafka |
 | ------- | ----- | -------- |
 | Horizontal Scaling | ??? | ✅ Yes |
 Data Retention | Only while consumers are online | Configurable (days, weeks, forever) |
