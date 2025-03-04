@@ -187,7 +187,7 @@ Example
 
 To partition, partition by the partition key.
 
-##### Conclusions
+##### Stream Joining Conclusions
 
 In order to maximize performance, cache derived state in memory on the consumer.
 
@@ -202,6 +202,9 @@ BUT, this has issues.
 
     - consumer state is not fault tolerant (it's in memory)
     - A write ahead log isn't enough because other consumers can process more messages (while the failed consumer comes back) leading to inconsistency
+        - What does this mean???
+
+Solution: Apache Flink!
 
 ### DB Index Implementations
 
