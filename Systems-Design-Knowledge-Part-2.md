@@ -68,6 +68,10 @@ Disadvantages
 2) **Brittle WRT Co-ordinator**: If the coordinator fails permanently, some participants will never resolve their transactions: After a participant has sent an agreement message as a response to the commit-request message from the coordinator, it will block until a commit or rollback is received.
 3) **Receiver Failure**: Transaction can't commit, so coordinator needs to send it messages forever until it comes back up.
 
+### Idempotency Key
+
+**Idempotency Key** - a unique key for each transaction, so that when a server sees a duplicate key, it can skip that transaction.
+
 ### ZooKeeper
 
 **Coordination Service** - key-value store that allows us to store the following data in a reliable way
