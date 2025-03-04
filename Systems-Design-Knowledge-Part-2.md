@@ -50,6 +50,24 @@ Cache eviction policies:
 - LFU (least frequently used)
 - FIFO (first in first out)
 
+### Two-Phase Commit
+
+**Two-Phase Commit** - see the diagram
+
+![Two-Phase Commit typical procedure](https://upload.wikimedia.org/wikipedia/commons/8/86/Two_phase_commit_seq_diagram_success_01.png)
+
+The protocol assumes that:
+
+1) there is stable storage at each node with a write-ahead log,
+2) no node crashes forever,
+3) the data in the write-ahead log is never lost or corrupted in a crash, and
+4) any two nodes can communicate with each other.
+
+Disadvantages
+1) **Blocking**: The greatest disadvantage of the two-phase commit protocol is that it is a blocking protocol.
+2) **Brittle WRT Co-ordinator**: If the coordinator fails permanently, some participants will never resolve their transactions: After a participant has sent an agreement message as a response to the commit-request message from the coordinator, it will block until a commit or rollback is received.
+3) **Receiver Failure**: Transaction can't commit, so coordinator needs to send it messages forever until it comes back up.
+
 ### ZooKeeper
 
 **Coordination Service** - key-value store that allows us to store the following data in a reliable way
@@ -390,7 +408,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 - Predicate locks
 - log-based message broker example
 - hdfs + spark vs flink vs spark streaming
-- idempotency key vs 2-phase commit
 - write-ahead log
 - What is Flink?
 - Cassandra uses leaderless write?
