@@ -153,7 +153,55 @@ Stream Processing Use Cases
 **Exactly Once Messaging Processing** - means
 
 - event is processed at least once (fault tolerant brokers, some disk persistence and replication, consumer acknowledgements)
-- event is not processed more than once: two-phase commit (bad) OR idempotence (perferred ASSUMING only 1 consumer sees the duplicate messages)
+- event is not processed more than once: two-phase commit (bad) OR idempotence (preferred ASSUMING only 1 consumer sees the duplicate messages)
+
+#### Stream-Stream Joins
+
+Example
+
+1) 2 producers
+    - search term producer -> (user 22, phone case)
+    - link clicked producer -> (user 22, "amazon.com")
+2) 1 consumer for joining (keeps track of user data for a specified amount of time)
+
+##### Stream-Table Joins
+
+Example
+
+1) 1 search term producer
+2) demographics DB (producing via CDC)
+3) In-Memory version of DB for consumer
+4) Consumer
+
+##### Table-Table Joins
+
+Why do this?
+
+- Let's say you have analytics which is based on a join and you want it to be up-to-date every minute. Simply re-running the query repeatedly would be slow.
+
+Example
+
+1) 2 Tables
+2) 2 CDC (1 per table)
+3) In-memory copies of each table
+
+To partition, partition by the partition key.
+
+##### Conclusions
+
+In order to maximize performance, cache derived state in memory on the consumer.
+
+BUT, this has issues.
+
+1) Memory space issues
+
+    - less space per consumer
+    - we may need lots of partitioning and consumers
+
+2) Fault tolerancy
+
+    - consumer state is not fault tolerant (it's in memory)
+    - A write ahead log isn't enough because other consumers can process more messages (while the failed consumer comes back) leading to inconsistency
 
 ### DB Index Implementations
 
