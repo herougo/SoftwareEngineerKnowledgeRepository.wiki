@@ -1,3 +1,14 @@
+## Expansions on Previous Knowledge
+
+### What is the difference between partitioning vs sharding?
+
+**Partitioning** - splitting up a table into subtables within one DB instance
+**Sharding** - splitting up a table onto multiple DB instances (according to AWS)
+
+From hazelcast,
+
+- Sharding and partitioning are both about breaking up a large data set into smaller subsets. The difference is that sharding implies the data is spread across multiple computers while partitioning does not. Partitioning is about grouping subsets of data within a single database instance. In many cases, the terms sharding and partitioning are even used synonymously, especially when preceded by the terms “horizontal” and “vertical.” Thus, “horizontal sharding” and “horizontal partitioning” can mean the same thing.
+
 ## Unsorted
 
 ### Pre-cache (Technique)
@@ -376,7 +387,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 ## Questions to Answer
 
 - What is single leader / multi-leader / leaderless write?
-- Difference between partition vs sharding?
 - Predicate locks
 - log-based message broker example
 - hdfs + spark vs flink vs spark streaming
@@ -412,4 +422,5 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 9) https://www.openlogic.com/blog/kafka-vs-rabbitmq
 10) https://aws.amazon.com/compare/the-difference-between-rabbitmq-and-kafka/
 11) ZooKeeper - Jordan Has No Life: https://www.youtube.com/watch?v=F06tdYgcz_A
-
+12) https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-service/
+13) https://hazelcast.com/foundations/distributed-computing/sharding/
