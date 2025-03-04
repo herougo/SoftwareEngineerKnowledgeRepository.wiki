@@ -45,7 +45,7 @@ Cache eviction policies:
 
 Question: Is this not fault tolerant?
 
-- ???
+- Kafka is very fault tolerant (see the Kafka section).
 
 Question: Won't this lead to a growing backlog of unwritten changes to the DB?
 
@@ -113,11 +113,19 @@ What has higher throughput? RabbitMQ or Kafka? AWS says Kafka is faster, so why 
 - RabbitMQ is designed for complex message distributions (i.e. rule-based message distribution to consumers)
 - RabbitMQ has low latency because of it's in-memory
 
-#### RabbitMQ: How it Works
+#### RabbitMQ
 
 ???
 
-#### Kafka: How it Works
+#### Kafka
+
+How Fault Tolerant is Kafka in practice?
+
+| Failure Type | Fault Tolerance Mechanism | Outcome |
+| ------------ | ------------------------- | ------- |
+| Broker Crash | Replication + Leader Election | Zero data loss (with acks=all) |
+| Consumer Crash | Offsets stored in Kafka | Consumers resume where they left off |
+| Disk Failure | Replication | Zero data loss |
 
 ???
 
@@ -323,7 +331,7 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
     - columns: LSM, B-tree, DB type, replication type, consistency (and why) etc
 - key-value store vs document-store
 - why use a wide column store vs document store
-- CQRS
+- backpressure means what?
 
 ## Sources
 
@@ -333,3 +341,9 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 4) LSM Tree - Jordan has no life: https://www.youtube.com/watch?v=ciGAVER_erw
 5) https://www.postgresql.org/docs/current/hash-index.html?utm_source=chatgpt.com
 6) Debezium - Jordan Has No Life: https://www.youtube.com/watch?v=6VbRlQ0rL3I
+7) Stream Processing - Jordan Has No Life: https://www.youtube.com/watch?v=7PjPhgCoT9c
+8) Kafka vs RabbitMQ - Jordan Has No Life: https://www.youtube.com/watch?v=_5mu7lZz5X4
+9) https://www.openlogic.com/blog/kafka-vs-rabbitmq
+10) https://aws.amazon.com/compare/the-difference-between-rabbitmq-and-kafka/
+
+
