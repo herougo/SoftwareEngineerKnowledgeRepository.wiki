@@ -39,6 +39,23 @@ Cache eviction policies:
 - LFU (least frequently used)
 - FIFO (first in first out)
 
+### ZooKeeper
+
+**Coordination Service** - key-value store that allows us to store the following data in a reliable way
+
+- IPs for servers and databases
+- replication schema (who is the leader, etc)
+- partition breakdown (what nodes have what partitions)
+
+**ZooKeeper** - a popular coordination service
+
+Example: Read replication with leader and 2 followers
+
+- What if a follower is behind?
+    1) Slow Solution: Always read from the leader
+    2) Better Solution: Write SYNC keyword into the log of changes, and only return the read once the SYNC has been processed
+        - Question: Doesn't this slow things down???
+
 ### Event Sourcing
 
 **Event Sourcing** - instead of writing to the DB, send a write event which eventually gets sent to a consumer which writes to the DB.
@@ -394,5 +411,5 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 8) Kafka vs RabbitMQ - Jordan Has No Life: https://www.youtube.com/watch?v=_5mu7lZz5X4
 9) https://www.openlogic.com/blog/kafka-vs-rabbitmq
 10) https://aws.amazon.com/compare/the-difference-between-rabbitmq-and-kafka/
-
+11) ZooKeeper - Jordan Has No Life: https://www.youtube.com/watch?v=F06tdYgcz_A
 
