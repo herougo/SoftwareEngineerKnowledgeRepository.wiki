@@ -49,7 +49,12 @@ Question: Is this not fault tolerant?
 
 Question: Won't this lead to a growing backlog of unwritten changes to the DB?
 
-- ???
+- ChatGPT:
+    - Yes, if not configured correctly to scale, this can happen.
+    - You an handle this problem with different approaches
+        - more consumers processing in parallel
+        - grouping multiple events into a single DB transaction
+        - (others)
 
 Benefits
 
@@ -70,14 +75,6 @@ Instead of maintaining P producers and and C Consumers (PC connections), have a 
 If you have > 1 consumer, the events may not be consumed in the order they are produced.
 
 Question: How exactly does a message broker receive and send events, and acknowledge that the sending was successful?
-
-- ???
-
-Question: is Kafka fault tolerant?
-
-- ???
-
-Question: is RabbitMQ fault tolerant?
 
 - ???
 
@@ -332,6 +329,7 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 - key-value store vs document-store
 - why use a wide column store vs document store
 - backpressure means what?
+- can you horizontally scale RabbitMQ?
 
 ## Sources
 
