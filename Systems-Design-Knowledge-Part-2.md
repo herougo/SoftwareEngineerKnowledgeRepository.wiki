@@ -39,6 +39,117 @@ Cache eviction policies:
 - LFU (least frequently used)
 - FIFO (first in first out)
 
+### Event Sourcing
+
+**Event Sourcing** - instead of writing to the DB, send a write event which eventually gets sent to a consumer which writes to the DB.
+
+Question: Is this not fault tolerant?
+
+- ???
+
+Question: Won't this lead to a growing backlog of unwritten changes to the DB?
+
+- ???
+
+Benefits
+
+- ???
+
+
+#### Message Brokers
+
+**Event-driven architecture** - uses events to trigger and communicate between services.
+
+We have the following
+
+1) Producers (of events)
+2) Consumers (of events)
+
+Instead of maintaining P producers and and C Consumers (PC connections), have a message broker as a middleman between P producers and C consumers (P+C connections).
+
+If you have > 1 consumer, the events may not be consumed in the order they are produced.
+
+Question: How exactly does a message broker receive and send events, and acknowledge that the sending was successful?
+
+- ???
+
+Question: is Kafka fault tolerant?
+
+- ???
+
+Question: is RabbitMQ fault tolerant?
+
+- ???
+
+Types of message brokers
+
+1) **In-memory message brokers**: RabbitMQ, Amazon SQS
+
+    - use round robin to pass events along
+
+2) **Log-based message brokers**: Kafka
+
+    - Message queue entries stored seqentially on disk (and not deleted when done with them)
+        - Also store a "consumer i pointer", which points to the current message of consumer i
+        - "Consumer i  pointers" can only increment. Thus, with one consumer, you have events processed in order.
+
+Message Broker Use Cases
+
+1) In-Memory: Want maximum throughput, order of events doesn't matter
+
+    - Users posting videos to YouTube and they want to encode them
+    - Users posting tweets that will be sent to "news feed caches" of followers
+
+2) Log-based: Want all items in queue to be handled by 1 consumer, in order, ability to replay
+
+    - sensor metrics (i.e. average over last 20)
+    - each write from a database that we will put in a search index
+        - Why is this better for log-based?
+            - prevent event deletion
+
+What has higher throughput? RabbitMQ or Kafka? AWS says Kafka is faster, so why would we want RabbitMQ?
+
+- Kafka has better throughput because it was designed for throughput.
+- RabbitMQ is designed for complex message distributions (i.e. rule-based message distribution to consumers)
+- RabbitMQ has low latency because of it's in-memory
+
+##### RabbitMQ: How it Works
+
+???
+
+##### Kafka: How it Works
+
+???
+
+##### Kafka vs RabbitMQ Comparison
+
+| Feature | Kafka | RabbitMQ |
+| ------- | ----- | -------- |
+| Horizontal Scaling | ??? | ✅ Yes |
+Data Retention | Only while consumers are online | Configurable (days, weeks, forever) |
+Message Ordering | Per queue | Per partition |
+Throughput | Low-Medium | Very High 🔥 |
+Exactly-Once Guarantees | No (only at-least-once) | Yes |
+Replay Messages | ❌ | ✅ Built-in |
+Operational Complexity | Simple | Complex (Zookeeper, partitions, etc.) |
+
+### Stream Processing
+
+**Stream processing** - a continuous method of ingesting, analyzing, and processing data as it is generated (as opposed to batch processing). 
+
+Unlike traditional batch processing, where data is collected and processed in chunks, stream processing works on the data as it is produced in real time. Actionable insights are readily available within seconds or even milliseconds of data generation.
+
+Stream Processing Use Cases
+
+1) Metric/log time grouping and bucketing
+2) Change Data Capture (CDC)
+3) Event Sourcing
+
+**Exactly Once Messaging Processing** - means
+
+- event is processed at least once (fault tolerant brokers, some disk persistence and replication, consumer acknowledgements)
+- event is not processed more than once: two-phase commit (bad) OR idempotence (perferred ASSUMING only 1 consumer sees the duplicate messages)
+
 ### DB Index Implementations
 
 #### B-tree
