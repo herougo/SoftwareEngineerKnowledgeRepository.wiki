@@ -309,14 +309,14 @@ Why use Kafka
 1) At least once message delivery (events should be handled idempotently, which means duplicate messages have no effect beyond the first)
 2) Asynchronous, so easy delivery to many consumers
 
-Some Supported Source DBs
+Debezium Supported Source DBs
 
 - MongoDB
 - MySQL
 - PostgreSQL
 - Cassandra
 
-Supported Sink DBs: Any DB that works with JDBC (Java Database Connectivity)
+Debezium Supported Sink DBs: Any DB that works with JDBC (Java Database Connectivity)
 
 - e.g. MySQL, PostgreSQL, Cassandra, HBase (via Apache Phoenix), MongoDB
 
