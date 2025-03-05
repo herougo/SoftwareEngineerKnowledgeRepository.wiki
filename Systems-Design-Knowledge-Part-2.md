@@ -3,6 +3,7 @@
 ### What is the difference between partitioning vs sharding?
 
 **Partitioning** - splitting up a table into subtables within one DB instance
+
 **Sharding** - splitting up a table onto multiple DB instances (according to AWS)
 
 From hazelcast,
