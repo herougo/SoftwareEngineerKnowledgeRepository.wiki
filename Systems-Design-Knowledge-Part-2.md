@@ -321,7 +321,142 @@ When to use LSM trees
 3) Time-Series
 4) Metrics Collection
 
-### Multi-leader / Leaderless Write
+### Multi-leader / Leaderless Replication
+
+#### Multi-leader Replication
+
+**Multi-leader Replication** - can write to 1 of multiple leaders, and the leaders propogate their changes to each other
+
+- e.g. writes to North American leader DB, which propogates writes to Europe and Asia leaders
+
+Topology Attempts
+
+1) Circle (e.g. counterclockwise only propogation)
+
+    - problem: if a machine dies
+
+2) Star (i.e. middle propogates changes from itself and others to others)
+
+    - problem: if the middle dies
+
+3) All to All
+
+    - problem: causal messages may be propogated out of order (e.g. leader 1 receives write A, leader 2 receives write B dependent on A, leader 3 receives B then A)
+
+Problems
+
+1) Keeping track of who needs to see what
+
+    - solution: replication log
+
+2) Writing Conflicts
+
+    - solution attempt 1: send certain writes to a certain leader
+    - solution attempt 2: last write wins based on
+        - sender timestamp (BAD)
+        - receiver timestamp (computer clocks may differ)
+    - there isn't really a good solution for this!
+
+#### Version Vectors
+
+Example: Implementing a Counter
+
+- 3 leaders in all to all leader topology
+- use version vectors -> e.g. [2, 5, 4] which means 2 increments from leader 0, 5 increments from counter 1, etc
+- version vectors v1 and v2 are not concurrent if `np.all(v1 >= v2) or np.all(v1 <= v2)`
+
+We can use **version vectors** to determine concurrent changes!
+
+Ways to store overlapping changes.
+
+1) Store both: known as **store siblings** and user can decide which to keep later
+2) Conflict-Free Replicated Data Types (CRDTs)
+
+#### Conflict-Free Replicated Data Types (CRDTs)
+
+Used in Redis caching
+
+**Operational CRDT** - instead of sending the whole vector, just send the operation (e.g. increment, write user name is "James")
+
+**State-Based CRDT** - send the CRDT and use a merge function that is
+
+    - commutative: f(a,b) = f(b,a)
+    - associative: f(a,f(b,c)) = f(f(a,b),c) -> means order does not matter
+    - idempotent: f(a,b) = f(f(a,b),b)
+
+**Gossip protocol** - nodes propogate to neighbours, who propogate to their neighbours, until eventually all nodes see the message
+
+    - uses state-based CRDT
+
+CRDT operation examples
+
+- increment
+- increment, decrement -> store increments and decrements version vectors
+- set add & remove -> store adds and removes
+    - caveat: how re-add an element after it is removed?
+        - store tags with removes so if an (element, tag) pair is in the add but not the remove, it is not in the set
+
+#### Leaderless Replication
+
+Used in Cassandra
+
+Example
+
+- 3 servers
+- write to server 1 and 2
+- read from server 2 and 3
+    - server 2 has a later version number, so it is chosen and server 3 is updated (read repair)
+
+**Read repair** - process of updating a stale read
+
+**Anti-Entropy** - writes propogating to other nodes
+
+How can we QUICKLY tell which writes to send?
+
+##### Merkle Tree
+
+**Merkle tree** - "mostly" binary tree with leaves as the changes (and their hashes), and inner nodes being the hash of the children (see diagram).
+
+![Merkle Tree Diagram](https://upload.wikimedia.org/wikipedia/commons/9/95/Hash_Tree.svg)
+
+##### Quorum
+
+**Quorum** - denotes the minimum number of nodes or processes required to reach a consensus on a specific action or decision to validate it (i.e. when W + R > N).
+
+Problems
+
+1) If you have 2 concurrent writes to say 3 servers, servers may disagree on which writes are the latest (i.e. version numbers).
+
+2) If write to one server succeeds, but the other fails.
+
+#### Questions
+
+Isn't leaderless writing more work for the client to do since you're writing to multiple servers at once instead of 1?
+
+| Strategy | Write Coordination | Write Throughput |
+| -------- | ------------------ | ----------------------- |
+| Single Leader | Minimal (writes to one server) | Moderate |
+| Leaderless (Eventually Consistent) | Client sends to multiple nodes independently | High |
+| Leaderless (Quorum-Based) | Client sends to N nodes and waits for W acknowledgments | Moderate |
+
+- Leaderless systems trade simplicity on the server side for complexity on the client side.
+- They only outperform leader-based systems when availability and partition tolerance are more important than consistency.
+- You can tune the write quorum value (W) to be smaller and trade read performance for higher write performance
+
+
+#### Replication Comparison
+
+Replication Benefits
+
+1) Durability
+2) Throughput (multi-leader / leaderless spreads load among different servers)
+3) Geography (write to your own data centre)
+
+| Metric | Single Leader | Multi-Leader | Leaderless |
+| ------ | ------------- | ------------ | ---------- |
+| Write Conflicts | None | ⚠️ High     | ⚠️ High    |
+| Write Throughput | Low | High         | Moderate   |
+| Read Throughput | Higher | Higher     | Lower   |
 
 ### CQRS
 
@@ -409,13 +544,11 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 
 ## Questions to Answer
 
-- What is single leader / multi-leader / leaderless write?
 - Predicate locks
 - log-based message broker example
 - hdfs + spark vs flink vs spark streaming
 - write-ahead log
 - What is Flink?
-- Cassandra uses leaderless write?
 - 2 types of graph DB: native vs non-native??
 - Orchestrator?
 - AWS Steps for Orchestration?
@@ -446,3 +579,4 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 11) ZooKeeper - Jordan Has No Life: https://www.youtube.com/watch?v=F06tdYgcz_A
 12) https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-service/
 13) https://hazelcast.com/foundations/distributed-computing/sharding/
+14) (Replication videos by Jordan Has No Life)
