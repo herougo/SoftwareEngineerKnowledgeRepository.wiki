@@ -257,6 +257,10 @@ BUT, this has issues.
 
 Solution: Apache Flink!
 
+### Write-ahead Log (WAL)
+
+**write-ahead log** - append-only auxiliary disk-resident structure used for crash and transaction recovery. The changes are first recorded in the log, which must be written to stable storage, before the changes are written to the database.
+
 ### DB Index Implementations
 
 #### B-tree
@@ -547,7 +551,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 - Predicate locks
 - log-based message broker example
 - hdfs + spark vs flink vs spark streaming
-- write-ahead log
 - What is Flink?
 - 2 types of graph DB: native vs non-native??
 - Orchestrator?
@@ -580,3 +583,4 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 12) https://aws.amazon.com/blogs/database/sharding-with-amazon-relational-database-service/
 13) https://hazelcast.com/foundations/distributed-computing/sharding/
 14) (Replication videos by Jordan Has No Life)
+15) https://en.wikipedia.org/wiki/Write-ahead_logging
