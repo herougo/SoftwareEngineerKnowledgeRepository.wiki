@@ -257,6 +257,12 @@ BUT, this has issues.
 
 Solution: Apache Flink!
 
+### DB Concurrency
+
+**Phantom Read** - occurs when a transaction retrieves a set of rows twice and new rows are inserted into or removed from that set by another transaction that is committed in between                        
+
+** Predicate Lock** - a concurrency lock preventing writing to all objects that satisfy a particular search condition (i.e. a SELECT statement).
+
 ### Write-ahead Log (WAL)
 
 **write-ahead log** - append-only auxiliary disk-resident structure used for crash and transaction recovery. The changes are first recorded in the log, which must be written to stable storage, before the changes are written to the database.
@@ -548,8 +554,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 
 ## Questions to Answer
 
-- Predicate locks
-- log-based message broker example
 - hdfs + spark vs flink vs spark streaming
 - What is Flink?
 - 2 types of graph DB: native vs non-native??
