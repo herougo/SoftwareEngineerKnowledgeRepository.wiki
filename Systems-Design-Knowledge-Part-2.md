@@ -266,6 +266,14 @@ BUT, this has issues.
 
 Solution: Apache Flink!
 
+### Apache Flink
+
+**Apache Flink** - a stream processing framework which allows for stateful processing of streams (e.g. handle data joins of streams of data and put results in a sink queue)
+
+- guarantees each message only affects state once
+- declarative
+- fault tolerant
+
 ### DB Concurrency
 
 **Phantom Read** - occurs when a transaction retrieves a set of rows twice and new rows are inserted into or removed from that set by another transaction that is committed in between                        
