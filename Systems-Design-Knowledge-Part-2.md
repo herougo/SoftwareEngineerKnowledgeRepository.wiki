@@ -570,7 +570,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
     - columns: LSM, B-tree, DB type, replication type, consistency (and why) etc
 - key-value store vs document-store
 - why use a wide column store vs document store
-- backpressure means what?
 - can you horizontally scale RabbitMQ?
 
 ## Sources
