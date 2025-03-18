@@ -1,3 +1,9 @@
+## Amazon Simple Notification Service (SNS)
+
+- a pub/sub messaging service (e.g. server-to-server, server-to-user, etc)
+
+![Amazon SNS Diagram](https://docs.aws.amazon.com/images/sns/latest/dg/images/sns-delivery-protocols.png)
+
 ## Rough
 
 Source:
@@ -43,3 +49,7 @@ Create EC2 instance
 - (look for free-tier eligible)
 - ...
 $ ssh -i "TravisTestKeyPair.pem" ec2-user@....compute-1.amazonaws.com
+
+Sources
+
+1) https://stackshare.io/stackups/amazon-sns-vs-socket-io
