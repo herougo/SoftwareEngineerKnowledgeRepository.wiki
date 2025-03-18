@@ -51,6 +51,13 @@ Cache eviction policies:
 - LFU (least frequently used)
 - FIFO (first in first out)
 
+### Storing Chunks for Processing
+
+| Comparison | HDFS | S3 |
+| ---------- | ---- | -- |
+| Data Locality | Better | Worse |
+| Cost (Money) | Expensive | Cheap |
+
 ### Two-Phase Commit
 
 **Two-Phase Commit** - see the diagram
@@ -570,7 +577,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 ## Questions to Answer
 
 - hdfs + spark vs flink vs spark streaming
-- hdfs vs s3 for uploading big files
 - What is Flink?
 - native graph database
     - What is an explicit example where graph DBs are needed?
@@ -606,3 +612,4 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 15) https://en.wikipedia.org/wiki/Write-ahead_logging
 16) https://medium.com/@jayphelps/backpressure-explained-the-flow-of-data-through-software-2350b3e77ce7
 17) Graph DBs - Jordan Has No Life: https://www.youtube.com/watch?v=Sdw_D-Gllac
+18) Youtube/Netflix - Jordan Has No Life: https://www.youtube.com/watch?v=43bB7oSn190
