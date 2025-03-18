@@ -125,6 +125,8 @@ Instead of maintaining P producers and and C Consumers (PC connections), have a 
 
 If you have > 1 consumer, the events may not be consumed in the order they are produced.
 
+**Backpressure** - when the progress of turning that input to output is resisted in some way. In most cases that resistance is computational speed — trouble computing the output as fast as the input comes in — so that’s by far the easiest way to look at it.
+
 Question: How exactly does a message broker receive and send events, and acknowledge that the sending was successful?
 
 - ???
@@ -588,3 +590,4 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 13) https://hazelcast.com/foundations/distributed-computing/sharding/
 14) (Replication videos by Jordan Has No Life)
 15) https://en.wikipedia.org/wiki/Write-ahead_logging
+16) https://medium.com/@jayphelps/backpressure-explained-the-flow-of-data-through-software-2350b3e77ce7
