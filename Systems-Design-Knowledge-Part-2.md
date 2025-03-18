@@ -274,6 +274,23 @@ Solution: Apache Flink!
 - declarative
 - fault tolerant
 
+Example
+
+- producer (P), 2 middle consumers (M1, M2), 1 final consumer (C)
+- P sends messages to M1 and M2, which each send messages to C
+- What if M2 dies after passing a message? It could be sent twice to C.
+
+**Barrier Messages** - input messages that signal the consumer to back up its state (e.g. to S3) and pass the barrier message along to its output queue. 
+
+Checkpointing only occurs when all input queue barrier messages are received (called **barrier alignment**).
+
+- Why? 
+    - Consistent snapshot across all streams
+
+How is message duplication solved with Flink?
+
+    - Kafka idempotency and barrier alignment?
+
 ### DB Concurrency
 
 **Phantom Read** - occurs when a transaction retrieves a set of rows twice and new rows are inserted into or removed from that set by another transaction that is committed in between                        
@@ -585,7 +602,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 ## Questions to Answer
 
 - hdfs + spark vs flink vs spark streaming
-- What is Flink?
 - native graph database
     - What is an explicit example where graph DBs are needed?
     - index-free adjacency
