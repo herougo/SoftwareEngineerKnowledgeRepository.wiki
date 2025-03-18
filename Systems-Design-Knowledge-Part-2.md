@@ -470,9 +470,22 @@ Replication Benefits
 | Write Throughput | Low | High         | Moderate   |
 | Read Throughput | Higher | Higher     | Lower   |
 
+### Graph Databases
+
+**Native Graph DB** - a DB built from the ground up to handle graph-based data operations
+
+**Non-Native Graph DB** - a wrapper built on an existing DB (e.g. SQL, NoSQL, etc) to implement graph operations (e.g. node neighbours, etc)
+
+Examples of Native Graph DBs: Neo4j
+
+Examples Where a Native Graph DB is Recommended:
+
+- LinkedIn 2nd/3rd-degree connections
+- Shortest path
+
 ### CQRS
 
-**CQRS (Command Query Responsibility Segretation)** - a design pattern that segregates read and write operations for a data store into separate data models. This approach allows each model to be optimized independently and can improve the performance, scalability, and security of an application.
+**CQRS (Command Query Responsibility Segregation)** - a design pattern that segregates read and write operations for a data store into separate data models. This approach allows each model to be optimized independently and can improve the performance, scalability, and security of an application.
 
 ### Change Data Capture
 
@@ -558,7 +571,9 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 
 - hdfs + spark vs flink vs spark streaming
 - What is Flink?
-- 2 types of graph DB: native vs non-native??
+- native graph database
+    - What is an explicit example where graph DBs are needed?
+    - index-free adjacency
 - Orchestrator?
 - AWS Steps for Orchestration?
 - SNS Notification?
@@ -590,3 +605,4 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 14) (Replication videos by Jordan Has No Life)
 15) https://en.wikipedia.org/wiki/Write-ahead_logging
 16) https://medium.com/@jayphelps/backpressure-explained-the-flow-of-data-through-software-2350b3e77ce7
+17) Graph DBs - Jordan Has No Life: https://www.youtube.com/watch?v=Sdw_D-Gllac
