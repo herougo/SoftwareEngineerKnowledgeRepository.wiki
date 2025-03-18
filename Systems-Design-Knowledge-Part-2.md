@@ -570,6 +570,7 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 ## Questions to Answer
 
 - hdfs + spark vs flink vs spark streaming
+- hdfs vs s3 for uploading big files
 - What is Flink?
 - native graph database
     - What is an explicit example where graph DBs are needed?
