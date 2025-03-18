@@ -577,7 +577,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
     - index-free adjacency
 - Orchestrator?
 - AWS Steps for Orchestration?
-- SNS Notification?
 - OLAP?
 - AWS SQS or SNS
 - AWS DMS for CDC?
