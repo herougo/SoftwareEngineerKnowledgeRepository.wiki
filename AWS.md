@@ -4,6 +4,16 @@
 
 ![Amazon SNS Diagram](https://docs.aws.amazon.com/images/sns/latest/dg/images/sns-delivery-protocols.png)
 
+Use case
+
+- real-time notifications/messages to a client using SNS along with WebSockets
+
+## Amazon SQS (Simple Queue Service)
+
+SQS is a fully managed message queuing service provided by AWS.
+
+https://www.datacamp.com/blog/kafka-vs-sqs
+
 ## Rough
 
 Source:
