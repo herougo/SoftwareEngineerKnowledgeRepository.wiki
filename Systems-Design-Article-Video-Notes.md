@@ -8,6 +8,7 @@
 - [x] [Exponent Video: Design a Distributed LRU Cache](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#exponent-video-design-a-distributed-lru-cache)
 - [x] [System Design Fight Club: App Store](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#system-design-fight-club-app-store)
 - [x] [IGotAnOffer Video: Design Tiktok](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#igotanoffer-video-design-tiktok)
+- [x] [IGotAnOffer - Example Interview (Text Form)](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Article-Video-Notes#igotanoffer-article-design-tinyurl-text-form)
 
 ## Exponent Video: Design Tiktok
 
@@ -149,3 +150,10 @@ source: https://www.youtube.com/watch?v=NHqdG-aZxOk
 - Improvements? -> Try client side processing of the feed
 
 
+## IGotAnOffer Article: Design TinyURL Text Form
+
+source: https://igotanoffer.com/blogs/tech/system-design-interview-questions
+
+### Rough
+
+- Had slightly different design (round robin key generation with "sharding" on generated key ranges)
