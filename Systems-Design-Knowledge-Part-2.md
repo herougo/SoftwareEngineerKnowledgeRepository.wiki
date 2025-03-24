@@ -582,6 +582,30 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 
 -  I'm assuming there is functionality which handles this to guarantee proper ordering???
 
+### Column-Oriented Storage
+
+**Column-Oriented Storage** - store each column together on disk (as opposed to row data together on disk)
+
+The closer the data is on disk, the faster the retrieval
+
+Advantages
+
+- faster retrieval in some cases
+- column compression
+    - less data to send over the network
+    - can store more data in cache
+
+Disadvantages
+
+- every column must have the same sort order
+- each write needs to go to many places on disk (except for an LSM tree)
+
+Use Cases
+
+- analytics over a particular column
+
+**Predicate Pushdown** - using data group-level metadata to optimize queries (e.g. skip sections of data if we want to filter grater than 50 and the maximum in the section is 45).
+
 ### DB Technologies
 
 | Technology | Uses LSM Tree | Uses B-Tree | Database Type | Write Type       | Consistency |
@@ -614,7 +638,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
     - rows: DB technology
     - columns: LSM, B-tree, DB type, replication type, consistency (and why) etc
 - key-value store vs document-store
-- why use a wide column store vs document store
 - can you horizontally scale RabbitMQ?
 
 ## Sources
