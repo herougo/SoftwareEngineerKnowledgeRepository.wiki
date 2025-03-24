@@ -609,7 +609,6 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 - Orchestrator?
 - AWS Steps for Orchestration?
 - OLAP?
-- AWS SQS or SNS
 - AWS DMS for CDC?
 - table for
     - rows: DB technology
