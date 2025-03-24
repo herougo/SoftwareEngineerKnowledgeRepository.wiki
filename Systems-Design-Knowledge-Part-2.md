@@ -623,6 +623,7 @@ Use Cases
 3) Write-back cache
 4) Multi-leader / leaderless write
 5) Sharding
+6) Batching data together (e.g. send multiple shortURLs at a time to app from key generation service)
 
 ## Questions to Answer
 
