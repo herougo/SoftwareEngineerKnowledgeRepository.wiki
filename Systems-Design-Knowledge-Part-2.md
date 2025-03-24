@@ -660,3 +660,4 @@ Use Cases
 16) https://medium.com/@jayphelps/backpressure-explained-the-flow-of-data-through-software-2350b3e77ce7
 17) Graph DBs - Jordan Has No Life: https://www.youtube.com/watch?v=Sdw_D-Gllac
 18) Youtube/Netflix - Jordan Has No Life: https://www.youtube.com/watch?v=43bB7oSn190
+19) Column-Oriented Storage - Jordan Has No Life: https://www.youtube.com/watch?v=Zt7rqtJ3uWA
