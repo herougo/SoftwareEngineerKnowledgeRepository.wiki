@@ -598,6 +598,7 @@ Question: by using Kafka with CDC and multiple writes to a particular row, how d
 2) Cache
 3) Write-back cache
 4) Multi-leader / leaderless write
+5) Sharding
 
 ## Questions to Answer
 
