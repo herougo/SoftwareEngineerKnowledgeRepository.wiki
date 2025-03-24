@@ -289,7 +289,7 @@ Checkpointing only occurs when all input queue barrier messages are received (ca
 
 How is message duplication solved with Flink?
 
-    - Kafka idempotency and barrier alignment?
+- Kafka idempotency and barrier alignment?
 
 ### DB Concurrency
 
