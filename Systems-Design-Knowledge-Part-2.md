@@ -295,7 +295,7 @@ How is message duplication solved with Flink?
 
 **Phantom Read** - occurs when a transaction retrieves a set of rows twice and new rows are inserted into or removed from that set by another transaction that is committed in between                        
 
-** Predicate Lock** - a concurrency lock preventing writing to all objects that satisfy a particular search condition (i.e. a SELECT statement).
+**Predicate Lock** - a concurrency lock preventing writing to all objects that satisfy a particular search condition (i.e. a SELECT statement).
 
 ### Write-ahead Log (WAL)
 
