@@ -60,7 +60,7 @@ Discussion
 Challenges
 
 - trade-off with compression on client vs server (use it for desktop)
-- best way to upload big files -> use multipart uploads (use checksum too)
+- best way to upload big files -> use S3 multipart uploads (client splits file into chunks and uploads chunks in parallel); use checksum too
 - polling, long polling, or websocket for keeping files synced?
     - websocket because it's fast
 - DB for the metadata
@@ -71,3 +71,7 @@ Improvements
 
 - Scaling to multiple regions
 - encryption
+
+Sources
+
+- https://medium.com/expedia-group-tech/how-to-upload-large-files-to-aws-s3-200549da5ec1#:~:text=The%20size%20of%20an%20object,them%20manually%20as%20regular%20uploads.
