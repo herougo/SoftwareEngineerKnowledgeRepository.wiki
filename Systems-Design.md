@@ -6,3 +6,4 @@
     - Contains new results from other sources
 - [Knowledge Checklist](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Knowledge-Checklist)
 - [Examples](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Examples)
+- [Examples v2](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design-Examples-v2)
