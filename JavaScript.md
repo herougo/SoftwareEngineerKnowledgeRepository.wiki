@@ -61,6 +61,14 @@ loadScript("./one.js")
   });
 ```
 
+#### Promises vs async
+
+Source:
+
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+
+An async function always returns a promise. If the async function returns a non-promise, it is implicitly wrapped in a promise.
+
 ### ES6 Modules
 
 Source: https://www.youtube.com/watch?v=cRHQNNcYf6s
@@ -130,3 +138,4 @@ Solution:
 
 - A: (prints "3" three times) var is defined outside each for block scope (function/global scoped)
 - B: (prints "0", "1", and "2") let is defined inside each for block scope (block scoped)
+
