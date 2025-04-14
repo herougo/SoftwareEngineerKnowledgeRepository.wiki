@@ -38,7 +38,14 @@ Types of Information
 7) **Very specific knowledge**: This is knowledge that is specific to a particular problem/project and generally does not apply to job tasks.
 8) **"Best Practices"**: This is a very generic group of information (which may overlap with other areas), but useful for building scalable systems that are easy to maintain. 
 
-## Criticisms (and my Responses)
+### Personal Motivation for Doing This
+
+1) Could be a great way to meet and interact with like-minded people towards a productive goal.
+2) Bridge the gap for between being a junior/intermediate engineer and being a senior-level engineer in a direct manner that is not bounded by years of experience on the job.
+
+## Comments
+
+### Criticisms (and my Responses)
 
 1) People probably don't want to make notes
 
