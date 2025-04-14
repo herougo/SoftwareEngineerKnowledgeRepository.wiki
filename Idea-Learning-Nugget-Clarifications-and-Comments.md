@@ -46,7 +46,7 @@ Types of Information
 
 2) Might be tough to find people who want to learn for fun and contribute
 
-    - Response: Fair enough!
+    - Response: Fair enough, but this doesn't address a problem with whether it's useful or not.
 
 3) Every team has their own best practices, so learning it one way beforehand might not help since you would need to learn the new way anyway.
 
