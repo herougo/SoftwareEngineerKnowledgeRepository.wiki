@@ -6,16 +6,33 @@ See Note: [Learning Nugget](https://github.com/herougo/SoftwareEngineerKnowledge
 
 Question: What kind of knowledge will the project focus on?
 
+I'm looking for information that would help with job tasks, with a focus on knowledge that goes beyond language basics.
+
+I think it would be best to list types of information and whether I'm interested in them.
+
 | Number | Topic | Type of Knowledge | Desired? |
 | - | - | - | - |
 | 1 | DB schema (Message and Chat tables) and index design of Facebook Messenger | practice of principles | ✅ |
 | 2 | Centring a div | CSS fundamentals | ✅ |
-| 3 | BEM (CSS class naming style) | CSS fundamentals | ✅ |
-| 4 | C# boilerplate - how it works under the hood | technology under the hood | ✅ |
-| 5 | Understanding how React works under the hood and weird edge cases | technology under the hood | ✅ |
+| 3 | BEM (CSS class naming style) | CSS fundamentals | 🔥 |
+| 4 | C# boilerplate - how it works under the hood | technology under the hood | 🔥 |
+| 5 | Understanding how React works under the hood and weird edge cases | technology under the hood | 🔥 |
 | 6 | Edge cases with a piece of technology (e.g. Snapshot tests in Node.js) | technology edge cases | ✅ |
-| 7 | UI patterns (e.g. hamburger menu, product cards with text lined up, etc) | frontend application | ✅ |
+| 7 | UI patterns (e.g. hamburger menu, product cards with text lined up, etc) | frontend application | 🔥 |
+| 8 | Custom Reusable React hooks and components | frontend application | 🔥 |
+| 9 | C# Quirks (e.g. when is an argument passed by value/reference?) | technology under the hood | 🔥 |
+| 10 | Basics of TypeScript | language fundamentals | ❓ |
+| 11 | Tricky edge cases of TypeScript | practice of principles | ✅ |
+| 12 | JavaScript event loop | technology under the hood | 🔥 |
 
+Types of Information
+
+1) **Practice of principles**: These are less useful since they are basically problems you can solve on the spot when needed. However, they're good for practice and experience.
+2) **CSS fundamentals**: Definitely needed for frontend.
+3) **Technology under the hood**: very useful (especially for debugging and optimization)
+4) **Technology edge cases**: These can usually be googled when needed, but they're nice to have on hand.
+5) **Frontend Application**: 
+6) **Language fundamentals**: Not necessarily the focus of this project since there is lots to cover and I don't expect people to make their own professional-grade notes on them. However, people are welcome to cover them (maybe say, "This is a good introduction resource for X").
 
 ## Criticisms
 
