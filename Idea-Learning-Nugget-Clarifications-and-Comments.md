@@ -24,6 +24,8 @@ I think it would be best to list types of information and whether I'm interested
 | 10 | Basics of TypeScript | language fundamentals | ❓ |
 | 11 | Tricky edge cases of TypeScript | practice of principles | ✅ |
 | 12 | JavaScript event loop | technology under the hood | 🔥 |
+| 13 | How to build a chess engine | Very specific knowledge | ❌ |
+| 14 | "Best Practices" | best practices | 🔥 |
 
 Types of Information
 
@@ -31,15 +33,32 @@ Types of Information
 2) **CSS fundamentals**: Definitely needed for frontend.
 3) **Technology under the hood**: very useful (especially for debugging and optimization)
 4) **Technology edge cases**: These can usually be googled when needed, but they're nice to have on hand.
-5) **Frontend Application**: 
-6) **Language fundamentals**: Not necessarily the focus of this project since there is lots to cover and I don't expect people to make their own professional-grade notes on them. However, people are welcome to cover them (maybe say, "This is a good introduction resource for X").
+5) **Frontend Application**: This includes a lot of standard patterns in UI and how to implement them. There could be best (and worst) ways of doing them and having the implementation and reasoning behind the choices is good to have.
+6) **Language fundamentals**: Not necessarily the focus of this project since there is lots to cover and I don't expect people to make their own professional-grade notes on them. However, people are welcome to cover them (maybe say, "This is a good introduction resource for X: (link)").
+7) **Very specific knowledge**: This is knowledge that is specific to a particular problem/project and generally does not apply to job tasks.
+8) **"Best Practices"**: This is a very generic group of information (which may overlap with other areas), but useful for building scalable systems that are easy to maintain. 
 
-## Criticisms
+## Criticisms (and my Responses)
 
 1) People probably don't want to make notes
+
+    - Response: The notes can be very small like, "This is a good introduction resource for X: (link)".
+
 2) Might be tough to find people who want to learn for fun and contribute
-3) Every team has their own best practices
-4) Juniors aren't expected to know everything (it's fine to learn on the job)
+
+    - Response: Fair enough!
+
+3) Every team has their own best practices, so learning it one way beforehand might not help since you would need to learn the new way anyway.
+
+    - Response
+
+        - 1) Having some opinion is more valuable than no opinion at all.
+        - 2) There are probably many industry standards that should be learned anyway.
+
+4) Juniors aren't expected to know everything (it's fine to learn on the job).
+
+    - Response: That's fine, but I still want to learn on my own anyway.
+
 5) Why not simply join a LinkedIn python group and view the feed?
 
     - Response: LinkedIn feeds can be filled with anything. With a small group working together, they can make sure quality content gets "broadcasted" to other members of the group.
