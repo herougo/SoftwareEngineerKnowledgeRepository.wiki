@@ -510,3 +510,18 @@ Zooming
 - From personal experience, 100% -> 200% means
   - viewport dimension remain the same
   - actual pixel width is halved (affects things with px units like media queries) and "stretched up to the screen"
+
+### aspect-ratio
+
+Source:
+
+- https://css-tricks.com/almanac/properties/a/aspect-ratio/
+
+Not working?
+
+1) Are height and width defined already on the element?
+2) Does the content cause it to expand and break the aspect ratio?
+
+    - Solution: min-height: 0 (default is auto which lets the browser calculate the min-height which is the content I guess?)
+
+3) Is it “losing” to min-* and max-* properties?
