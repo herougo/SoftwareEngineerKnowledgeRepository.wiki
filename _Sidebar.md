@@ -22,4 +22,4 @@
 - [Unanswered Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unanswered-Questions)
 - [Things to Do on the Job](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Things-to-Do-on-the-Job)
 - [Various Ideas](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Various-Ideas)
-- [Resource-Links](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Resource-Links)
+- [Resource Links](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Resource-Links)
