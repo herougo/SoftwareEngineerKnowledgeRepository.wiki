@@ -1,2 +1,3 @@
 - [Learning Nugget](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Idea-Learning-Nugget)
 - [Learning Nugget Clarifications and Comments](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Idea-Learning-Nugget-Clarifications-and-Comments)
+- [Learning Nugget Starter Topic List](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Idea-Learning-Nugget-Starter-Topic-List)
