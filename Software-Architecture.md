@@ -90,6 +90,8 @@ His project structure
   - ValueObjects
 - Web UI
 
+Related Article for making this work in C#: https://scottsauber.com/2016/04/25/feature-folder-structure-in-asp-net-core/
+
 ### My Thoughts
 
 Cons
