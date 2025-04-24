@@ -23,3 +23,5 @@
 - [Things to Do on the Job](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Things-to-Do-on-the-Job)
 - [Various Ideas](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Various-Ideas)
 - [Resource Links](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Resource-Links)
+- [Question Investigations](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigations)
+
