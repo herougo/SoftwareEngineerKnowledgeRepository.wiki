@@ -1,4 +1,4 @@
-**Question Investigations**: A section for open-ended questions that require investigation to answer in a satisfying way
+**Question Investigations**: A section for open-ended questions that require investigation to answer in a satisfying way (❓ means unresolved and ✅ means resolved)
 
-1) [How does one network through LinkedIn from 0 activity to referrals?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-1-LinkedIn-Networking)
-2) [How should one organize a Django project and why?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-2-Django-Folder-Structure)
+1) [❓ How does one network through LinkedIn from 0 activity to referrals?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-1-LinkedIn-Networking)
+2) [❓ How should one organize a Django project and why?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-2-Django-Folder-Structure)
