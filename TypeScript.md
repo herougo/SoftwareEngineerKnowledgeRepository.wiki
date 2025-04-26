@@ -227,7 +227,7 @@ let pointPart: Required<NamedPoint> = {x: 1, y: 2, name: "my_point"};
 let pointPart: Omit<NamedPoint, 'x' | 'y'> = {name: 'hello'};
 
 // Pick removes all but the specified keys from an object type.
-let pointPart: Omit<NamedPoint, 'x' | 'y'> = {x: 1, y: 2};
+let pointPart: Pick<NamedPoint, 'x' | 'y'> = {x: 1, y: 2};
 
 // Exclude removes types from a union.
 type Primitive = string | number | boolean
