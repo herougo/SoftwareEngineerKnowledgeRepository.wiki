@@ -268,3 +268,112 @@ NULL
 
 - By default null and undefined handling is disabled, and can be enabled by setting strictNullChecks to true.
 - When strictNullChecks is enabled, TypeScript requires values to be set unless undefined is explicitly added to the type.
+
+## TypeScript Exercises
+
+Source: http://typescript-exercises.github.io/
+
+### Question 4 - Type Predicates
+```TypeScript
+function isAdmin(person: Person): person is Admin {
+    return person.type === 'admin';
+}
+```
+https://www.typescriptlang.org/docs/handbook/2/narrowing.html#using-type-predicates
+
+### Question 6 - Function Overloads
+https://www.typescriptlang.org/docs/handbook/2/functions.html#function-overloads
+
+Remember the last signature is the implementation and must match the previous signatures (e.g. use ?).
+```TypeScript
+function makeDate(timestamp: number): Date;
+function makeDate(m: number, d: number, y: number): Date;
+function makeDate(mOrTimestamp: number, d?: number, y?: number): Date
+```
+
+### Combine Keys of N Types
+
+```TypeScript
+type ColorfulPowerfulCircle = Colorful & Circle & {type: 'powerful'};
+```
+
+### Arrow Function Typing
+
+```TypeScript
+const fn = (x: number): string => { return "hi" };
+```
+
+### 11 - Modules
+
+Learn modules???
+
+```TypeScript
+declare module 'str-utils' {
+    type StrToStr = (input: string) => string;
+    export const strReverse: StrToStr;
+    export function strConcat(v1: string, v2: string): string;
+}
+```
+### 12 - Type Alias vs Generic
+???
+
+```TypeScript
+export type IndexFn = <T>(input: T[], comparator: Comparator<T>) => number;
+```
+### 13 - Namespace
+
+Namespace???
+
+### 14 - Challenging!
+
+```
+interface MapperFunc<I, O> {
+    (): MapperFunc<I, O>;
+    (input: I[]): O[];
+}
+```
+This is an interface for a function that can be called in two different ways.
+
+
+When to use export in module and when to not???
+
+In TypeScript, the protected keyword in constructor parameters serves two purposes simultaneously: it declares a class property and defines the constructor parameter.
+```TypeScript
+class Hello {
+    constructor(protected hi) { }
+}
+```
+
+### 15 - Challenging!
+
+`T[K]` is a type???
+
+`K extends keyof T`???
+
+`export type ObjectWithNewProp<K extends string, T, V> = T  & {[NK in K]: V};`???
+
+```
+type ObjectWithNewProp<T, K extends string, V> = T & {[NK in K]: V};
+
+export class ObjectManipulator<T> {
+    constructor(protected obj: T) {}
+
+    public set<K extends string, V>(key: K, value: V): ObjectManipulator<ObjectWithNewProp<T, K, V>> {
+        return new ObjectManipulator({...this.obj, [key]: value} as ObjectWithNewProp<T, K, V>);
+    }
+
+    public get<K extends keyof T>(key: K): T[K] {
+        return this.obj[key];
+    }
+
+    public delete<K extends keyof T>(key: K): ObjectManipulator<Omit<T, K>> {
+        const newObj = {...this.obj};
+        delete newObj[key];
+        return new ObjectManipulator(newObj);
+    }
+
+    public getObject(): T {
+        return this.obj;
+    }
+}
+```
