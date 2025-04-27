@@ -6,3 +6,7 @@ Code Reading
 Article Reading
 
 - Small articles of knowledge: https://daily.dev
+
+AI Learning
+
+- https://www.linkedin.com/posts/brijpandeyji_when-youre-building-agentic-ai-systems-activity-7321922385966739456-JJqB?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbB3e0BPEJ_PtzC6PhQzjF5qUrc44q07Qk
