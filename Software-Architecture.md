@@ -69,6 +69,13 @@ Questions:
 - What are the behaviours, interfaces, mappings, and models folders about?
 - How would I build this from scratch (how is the code set up from a high level)?
 
+### My Thoughts
+
+Cons
+
+- Can make coding more difficult (especially in python). Let's say you want to use Datadog to do some logging. Traditionally, you would create a datadog_logging.py file and write your logger wrapper, create a global variable as an instance of that wrapper class, then import that global variable whenever you need to log something. However, this goes against the clean architecture paradigm (I think) because you're depending on something from the outermost layer. Furthermore, if you try dependency injection, well now you need to pass around this logger everywhere in the arguments.
+  - I think this is mainly done for Java, and in python, which has much more flexibility, this makes coding more difficult.
+
 ### Derek Comartin (CodeOpinion) Modified Architecture
 
 Basic idea:
@@ -91,13 +98,6 @@ His project structure
 - Web UI
 
 Related Article for making this work in C#: https://scottsauber.com/2016/04/25/feature-folder-structure-in-asp-net-core/
-
-### My Thoughts
-
-Cons
-
-- Can make coding more difficult (especially in python). Let's say you want to use Datadog to do some logging. Traditionally, you would create a datadog_logging.py file and write your logger wrapper, create a global variable as an instance of that wrapper class, then import that global variable whenever you need to log something. However, this goes against the clean architecture paradigm (I think) because you're depending on something from the outermost layer. Furthermore, if you try dependency injection, well now you need to pass around this logger everywhere in the arguments.
-  - I think this is mainly done for Java, and in python, which has much more flexibility, this makes coding more difficult.
 
 
 ## Model-View-Controller
