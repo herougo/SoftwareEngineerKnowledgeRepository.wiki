@@ -29,7 +29,7 @@ var x, y;
 [x, y] = [10, 20];                                 // destructuring assignment
 ```
 
-### Hello World
+### Hello World (Deprecated as of February 2025)
 
 ```
 npx create-react-app <project_name>
@@ -48,11 +48,15 @@ Creates a project with the following (and more):
 
 ### Alternate Hello World
 
+Vite is a frontend build tool and development server designed for speed and simplicity in modern web development.
+
 ```
-npm create vite .
-$ Package name: hello-world
+npm create vite@latest my-react-ts-app -- --template react-ts
+npm install
 npm run dev
 ```
+
+### Updated 
 
 ### Components
 
