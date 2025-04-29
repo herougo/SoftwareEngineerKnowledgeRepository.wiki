@@ -377,3 +377,8 @@ export class ObjectManipulator<T> {
     }
 }
 ```
+
+### .ts files vs .tsx files
+
+- Use .ts for pure TypeScript files.
+- Use .tsx for files which contain JSX.
