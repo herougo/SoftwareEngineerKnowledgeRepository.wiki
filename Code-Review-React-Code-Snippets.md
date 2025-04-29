@@ -1,3 +1,5 @@
+### 1: Wrappers Around Logic Involving Redux Dispatch
+
 ```Javascript
 import { useDispatch } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
