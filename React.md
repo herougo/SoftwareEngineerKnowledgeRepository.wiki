@@ -56,6 +56,12 @@ npm install
 npm run dev
 ```
 
+Explanations of Boilerplate Files
+
+- `vite-env.d.ts`: helps TypeScript recognize the custom environment variables prefixed with VITE_ that you define in your .env file
+- `tsconfig.node.json`: used by vite itself
+- `tsconfig.app.json`: used by your app in the `src` folder
+
 ### Updated 
 
 ### Components
