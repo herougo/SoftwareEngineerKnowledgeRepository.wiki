@@ -4,7 +4,6 @@
 - [Back-End](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Back-End)
 - [Systems Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design)
 - [AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AWS)
-- [Stress/Load Testing](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Stress-Load-Testing)
 - [Automation Details](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Automation-Details)
 - [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
 - [How to Improve as a Software Engineer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/How-to-Improve-as-a-Software-Engineer)
