@@ -7,3 +7,4 @@
 - [Backend Overview on AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Backend-Overview-on-AWS)
 - [API Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Backend-API-Design)
 - [C#](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp)
+- [Python](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Python)
