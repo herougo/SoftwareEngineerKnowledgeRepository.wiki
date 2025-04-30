@@ -1,0 +1,5 @@
+- [Systems Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Systems-Design)
+- [Good Coding Practices](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Good-Coding-Practices)
+- [Software Architecture](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Software-Architecture)
+- [Official Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Official-Design-Patterns)
+- [Other Design Patterns](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/)
