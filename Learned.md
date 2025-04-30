@@ -9,7 +9,6 @@
 ### Other Topics
 
 - [Automation Details](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Automation-Details)
-- [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
 - [Code Reviews](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Reviews)
 - [Books](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Books-Learned)
 - [Algorithms Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Algorithms-Questions)
