@@ -382,3 +382,54 @@ export class ObjectManipulator<T> {
 
 - Use .ts for pure TypeScript files.
 - Use .tsx for files which contain JSX.
+
+## Practical TypeScript
+
+### 1: TypeScript Compiler is Smart Sometimes
+
+TypeScript compiler is smart enough to recognize the types based on the type key.
+
+```TypeScript
+export type User = {
+    type: "user"
+};
+export type Admin = {
+    type: "admin"
+};
+export type Person = User | Admin;
+
+function hi(person: Person): string {
+    switch(person.type) {
+        case 'admin':
+            return person.role;
+        case 'user':
+            return person.occupation;
+    }
+}
+```
+
+### 2: Be Careful When Dealing With the Union Type
+
+Be careful when dealing with a union type (e.g. `A|B`) as an input (and the output is dependent on the type of the input).
+
+Wrong
+```TypeScript
+export type Person = User | Admin;
+export type Criteria = Partial<Omit<User, 'type'>> | Partial<Omit<Admin, 'type'>>;
+
+export function filterPersons(persons: Person[], personType: string, criteria: Criteria): Person[] {
+    ...
+}
+```
+
+Right
+```TypeScript
+export type Person = User | Admin;
+export type Criteria = Partial<Omit<User, 'type'>> | Partial<Omit<Admin, 'type'>>;
+
+export function filterPersons(persons: Person[], personType: User['type'], criteria: Partial<Omit<User, 'type'>>): User[];
+export function filterPersons(persons: Person[], personType: Admin['type'], criteria: Partial<Omit<Admin, 'type'>>): Admin[];
+export function filterPersons(persons: Person[], personType: string, criteria: Criteria): Person[] {
+    ...
+}
+```
