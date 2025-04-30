@@ -2,3 +2,4 @@
 
 1) ❓ [How does one network through LinkedIn from 0 activity to referrals?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-1-LinkedIn-Networking)
 2) ❓ [How should one organize a Django project and why?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-2-Django-Folder-Structure)
+3) ❓ [React Under the Hood](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-3-React-Under-the-Hood)
