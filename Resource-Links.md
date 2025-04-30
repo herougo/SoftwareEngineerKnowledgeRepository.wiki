@@ -7,6 +7,12 @@ Article Reading
 
 - Small articles of knowledge: https://daily.dev
 
+JavaScript Learning
+
+- React Optimization Techniques: https://www.linkedin.com/feed/update/urn:li:activity:7320984061353627648
+- Hoisting in JavaScript: https://www.linkedin.com/feed/update/urn:li:activity:7320983061569970176
+- React Optimization: https://www.linkedin.com/feed/update/urn:li:activity:7320982917197819905
+
 AI Learning
 
 - https://www.linkedin.com/posts/brijpandeyji_when-youre-building-agentic-ai-systems-activity-7321922385966739456-JJqB?utm_source=share&utm_medium=member_desktop&rcm=ACoAABbB3e0BPEJ_PtzC6PhQzjF5qUrc44q07Qk
