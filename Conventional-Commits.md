@@ -60,7 +60,7 @@ Changes compared to Conventional Commits
     - **types**: e.g. for commits that just add typescript types such as `types: added types for DependencyInjectionContainer`
         - idea: instead use feat(types)?
 - generally avoid scoped types such as `fix(database)` since you want to have a one-word description for the scope, and it is not standardized and may be inconsistent from commit to commit. Maybe I can standardize it in the future, but for now, I avoid it for simplicity.
-    - scoped type examples that should be fine: `fix(tests)`, `fix(logic)`, `fix(tests|logic)`
+    - scoped type examples that should be fine: `fix(tests)`, `fix(logic)`, `fix(logic,tests)`
 - use aliases: gc-___, where ___ is e.g. gc-snap (avoid naming conflicts)
 - optional: add branch ticket name to beginning of commits (via a script)
   - e.g. [tool-5867] feat: work in progress
