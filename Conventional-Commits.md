@@ -33,6 +33,10 @@ The commit contains the following structural elements, to communicate intent to 
 
 Additionally, you can add an ! at the end of the type to indicate a breaking change (e.g. `feat!: restructured payment logic`).
 
+Example code bases which use it:
+
+- https://github.com/angular/angular
+
 ### My Personal Thoughts
 
 I like keeping things organized, so the idea of an organized commit system appeals to me. However, when a colleague showed me this, at first, I was skeptical because of the following reasons.
