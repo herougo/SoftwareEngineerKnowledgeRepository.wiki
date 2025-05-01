@@ -97,7 +97,7 @@ alias gc-pr1='git commit -am "fix: addressing PR round 1 comments"'
 alias gc-draft1='git commit -am "feat: feature code complete (draft 1)"'
 ```
 
-Example commit message history
+### Example commit message history
 
 ```
 feat: work in progress
