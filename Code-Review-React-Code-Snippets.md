@@ -42,7 +42,7 @@ Why list dispatch and navigate as dependencies?
 
 Problem: you have a Tab Control and a TabAContent component and you want the state of the TabAContent to persist while on another tab.
 
-Solution: extract the state into a hook.
+- Solution: extract the state into a hook.
 
 Folder structure:
 
