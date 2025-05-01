@@ -54,7 +54,7 @@ Changes compared to Conventional Commits
     - **chore** -> **misc**
 - add
     - **migrate**: when simply moving code (e.g. renaming files)
-    - | for unioning multiple commit types (e.g. `feat|docs: added payment module, updated README`)
+    - | for unioning multiple commit types (e.g. `feat | docs: added payment module, updated README`)
     - | for unioning multiple scopes for types (if you must use scopes)
 - maybe add
     - **types**: e.g. for commits that just add typescript types such as `types: added types for DependencyInjectionContainer`
