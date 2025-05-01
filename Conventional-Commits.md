@@ -119,3 +119,4 @@ Criticism
 
 1) Use 4 spaces after the : maybe?
 2) Should I use scope in the types? -> Just simple ones like fix(test)?
+3) Maybe extract "pr" (for addressing pr comments) into its own type?
