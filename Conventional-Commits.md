@@ -117,7 +117,7 @@ misc: small change
 Criticism
 
 - What if a PR comment asks for some extra documentation? The addressing commit message only uses the "fix" type.
-    - solution: instead of using an alias, use dedicated scripts for each command which allows for overriding the type and message
+    - possible solution: instead of using an alias, use dedicated scripts for each command which allows for overriding the type and message
 
 ### Further Decisions
 
