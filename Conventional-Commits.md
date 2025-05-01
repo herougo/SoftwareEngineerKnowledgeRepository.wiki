@@ -112,5 +112,10 @@ misc: small change
 
 Criticism
 
-- What if a PR comment asks for some documentation? The addressing commit message only uses the "fix" type.
+- What if a PR comment asks for some extra documentation? The addressing commit message only uses the "fix" type.
     - solution: instead of using an alias, use dedicated scripts for each command which allows for overriding the type and message
+
+### Further Decisions
+
+1) Use 4 spaces after the : maybe?
+2) Should I use scope in the types? -> Just simple ones like fix(test)?
