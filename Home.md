@@ -17,3 +17,4 @@ Core pages:
 - [Various Ideas](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Various-Ideas)
 - [Resource Links](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Resource-Links)
 - [Question Investigations](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigations)
+- [Scrap Notes](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Scrap-Notes)
