@@ -113,11 +113,11 @@ Example Code
 const HomePageContainer = () => {
   const { data, error, status } = useFetch('https://api.example.com/data');
 
-  return <HomePage propsData={{ data, error, status }}></HomePage>
+  return <HomePage apiData={{ data, error, status }}></HomePage>
 };
 
-const HomePage = ({propsData}) => {
-  const { data, error, status } = propsData;
+const HomePage = ({apiData}) => {
+  const { data, error, status } = apiData;
 
   if (status === 'idle' || status === 'loading') {
     return <div>Loading...</div>;
