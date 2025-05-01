@@ -1,3 +1,8 @@
+Table of Contents
+
+- 1: Wrappers Around Logic Involving Redux Dispatch
+- 2: Extract Prop Data into a Hook
+
 ### 1: Wrappers Around Logic Involving Redux Dispatch
 
 ```Javascript
@@ -32,3 +37,59 @@ Why list dispatch and navigate as dependencies?
     - source: https://stackoverflow.com/questions/56795607/what-are-the-cases-where-redux-dispatch-could-change
 - navigation: The useNavigate() hook depends on useLocation().pathname + (a few other things).
     - source: https://stackoverflow.com/questions/73721043/react-router-usenavigate-with-a-useeffect-hook-proper-way-to-use
+
+### 2: Extract Prop Data into a Hook
+
+Problem: you have a Tab Control and a TabAContent component and you want the state of the TabAContent to persist while on another tab.
+
+Solution: extract the state into a hook.
+
+Folder structure:
+
+- HomePageContent.js
+- tabs
+    - TabAContent
+        - index.js
+        - hooks.js: contains useTabAContentPropData
+        - TabAContent.js
+        - (types.ts for typescript)
+    - TabBContent
+        - ...
+
+```JavaScript
+// HomePageContent.js
+
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs"; // shadcn
+import { TabAContent, useTabAContentPropData } from './tabs/TabAContent';
+import { TabBContent, useTabBContentPropData } from './tabs/TabBContent';
+import { useState } from 'react';
+
+const HomePageContent = () => {
+    const [tab, setTab] = useState("A");
+    const tabAContentPropData = useRawJSONTabContentPropData();
+
+    const onTabValueChange = (value: string): void => {
+        setTab(value);
+    };
+
+    return (
+        <div className='home-content'>
+            <Tabs 
+                value={tab}
+                onValueChange={onTabValueChange}
+            >
+                <TabsList className=''>
+                    <TabsTrigger value="A"> A </TabsTrigger>
+                    <TabsTrigger value="B"> B </TabsTrigger>
+                </TabsList>
+                <TabsContent value="A">
+                    <TabAContent propData={tabAContentPropData} />
+                </TabsContent>
+                <TabsContent value="A">
+                    <TabBContent />
+                </TabsContent>
+            </Tabs>
+        </div>
+    );
+}
+```
