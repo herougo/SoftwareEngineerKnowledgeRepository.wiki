@@ -93,3 +93,43 @@ const HomePageContent = () => {
     );
 }
 ```
+
+### 3: Separate Components into Display Components from Containers
+
+From reading [this article](https://dev.to/serifcolakel/best-practices-for-writing-clean-react-code-with-examples-4b90), I came across the good idea to separate a proposed component into the following components.
+
+1) **Display Component**: a "dumb" component, which simply renders the UI based on the props. It can receive, for example, an onClick function as a prop.
+2) **Container**: Contains the Display Component, as well as hook usage, state, etc which gets passed as props to the display component.
+
+Advantages
+
+- makes components more testable
+- separation of concerns
+
+Example Code
+
+```JavaScript
+const HomePageContainer = () => {
+  const { data, error, status } = useFetch('https://api.example.com/data');
+
+  return <HomePage propsData={{ data, error, status }}></HomePage>
+};
+
+const HomePage = ({propsData}) => {
+  const { data, error, status } = propsData;
+
+  if (status === 'idle' || status === 'loading') {
+    return <div>Loading...</div>;
+  }
+
+  if (status === 'error') {
+    return <div>{error}</div>;
+  }
+
+  if (status === 'success') {
+    return <div>{data}</div>;
+  }
+};
+```
+
+To add to Web Dev Simplified's folder structure, separate the "components" folder into "containers" and "components" folders.
