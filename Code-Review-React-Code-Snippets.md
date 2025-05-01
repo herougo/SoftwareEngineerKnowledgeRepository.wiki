@@ -2,7 +2,7 @@ Table of Contents
 
 - [1: Wrappers Around Logic Involving Redux Dispatch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#1-wrappers-around-logic-involving-redux-dispatch)
 - [2: Extract Prop Data into a Hook](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#2-extract-prop-data-into-a-hook)
-- [3: Separate Components into Display Components from Containers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#3-separate-components-into-display-components-from-containers)
+- [3: Separate Components into Display Components and Containers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#3-separate-components-into-display-components-and-containers)
 
 ### 1: Wrappers Around Logic Involving Redux Dispatch
 
@@ -95,7 +95,7 @@ const HomePageContent = () => {
 }
 ```
 
-### 3: Separate Components into Display Components from Containers
+### 3: Separate Components into Display Components and Containers
 
 From reading [this article](https://dev.to/serifcolakel/best-practices-for-writing-clean-react-code-with-examples-4b90), I came across the good idea to separate a proposed component into the following components.
 
