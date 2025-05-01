@@ -96,6 +96,8 @@ See https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Software
 
 ### React
 
+Source: Web Dev Simplified ( https://www.youtube.com/watch?v=UUga4-z7b6s )
+
 Beginner
 
 - src
@@ -126,11 +128,13 @@ Advanced
 - public
 - src
   - assets
+  - containers (NEW)
   - components
   - context
   - data
   - features
     - authentication (folder structure is same as src minus what you don't need)
+      - containers (NEW)
       - components
       - hooks
       - services
@@ -143,6 +147,11 @@ Advanced
   - pages (Home.js, Login.js, Settings.js, Signup.js)
   - services (i.e. API integration such as logging analytics)
   - utils
+
+Comments
+
+- Change(s) to the advanced folder structure
+    - added containers (see [this article](https://dev.to/serifcolakel/best-practices-for-writing-clean-react-code-with-examples-4b90))
 
 ## My Git Commit Style (Inspired by Conventional Commits)
 
