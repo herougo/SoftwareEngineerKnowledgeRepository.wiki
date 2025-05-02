@@ -69,7 +69,7 @@ import { useState } from 'react';
 
 const HomePageContent = () => {
     const [tab, setTab] = useState("A");
-    const tabAContentPropData = useRawJSONTabContentPropData();
+    const tabAContentPropData = useTabAContentPropData();
 
     const onTabValueChange = (value) => {
         setTab(value);
