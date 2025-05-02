@@ -231,12 +231,11 @@ const picTailwindClasses = {
     'other': 'overflow-hidden'
 };
 
+// (flatten the object before using)
 const circularPicTailwindClasses = {
     'base': picTailwindClasses,
     'shape': 'aspect-square rounded-full'
 };
-
-// (flatten the object before using)
 ```
 
 Questions
