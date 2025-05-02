@@ -143,3 +143,84 @@ To add to Web Dev Simplified's folder structure, searate a component file into a
 4) hooks.ts (if necessary)
 5) index.ts
 6) types.ts
+
+### 4: Making Tailwind More Modular
+
+```TypeScript
+import { DetailedHTMLProps, ButtonHTMLAttributes } from 'react';
+
+export type ButtonProps = DetailedHTMLProps<
+    ButtonHTMLAttributes<HTMLButtonElement>,
+    HTMLButtonElement
+>;
+
+const IntrinsicButton = (props: ButtonProps) => {
+    return (
+        <button {...props} />
+    );
+}
+
+export type WithStylePropsBase = React.JSX.IntrinsicAttributes & {
+    className?: string
+};
+
+const concatClassNames = (
+    classNames1: string | undefined,
+    classNames2: string | undefined
+): string | undefined => {
+    if (!classNames1) {
+        return classNames2;
+    } else if (!classNames2) {
+        return classNames1;
+    } else {
+        return `${classNames1} ${classNames2}`;
+    }
+};
+
+const withStyle = <P extends WithStylePropsBase>(
+    WrappedComponent: React.ComponentType<P>,
+    extraClassName: string
+) => {
+    return (props: P) => {
+        const newProps = {
+            ...props,
+            className: concatClassNames(props.className, extraClassName)
+        };
+        
+        return (
+            <WrappedComponent {...newProps} />
+        );
+    };
+};
+
+const tailwindClasses = {
+    'colour': 'bg-blue-500 text-white hover:bg-blue-300 active:bg-blue-500',
+    'border': 'border-0 rounded-full',
+    'other': 'text-base whitespace-nowrap cursor-pointer'
+};
+
+const BlueButton = withStyle(
+    IntrinsicButton,
+    Object.values(tailwindClasses).join(' ')
+);
+```
+
+Advantages
+
+- tailwind classes are grouped by function
+- shorter BlueButton code (makes use of Higher-Order Components)
+- the tailwind compiler should still recognize these classes (even when inside an object)
+
+Comments
+
+- Requires the creation of IntrinsicButton, since `button` is not a component.
+
+Possible Recommendations
+
+- use withStyle around once for a particular component
+    - (no withStyle) component-specific classes should go in the display component itself
+    - (withStyle) generic class should be added with withStyle
+
+Questions
+
+- Is there anything wrong with this that I can't think of?
