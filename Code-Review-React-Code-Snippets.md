@@ -229,7 +229,7 @@ Possible Recommendations
     - (no withStyle) component-specific classes should go in the display component itself
     - (withStyle) generic class should be added with withStyle
 - You can name the keys in the tailwind class object based on aggregate behaviour of the classes (e.g. `for_two_children_with_maximal_gap`).
-- When grouping tailwind classes into objects, avoid creating a hierarchy of objects in an attempt to avoid repeating code. They're just classes. Instead, you can probably just add simple test suite which checks implied hierarchies programmatically.
+- When grouping tailwind classes into objects, avoid creating a hierarchy of objects in an attempt to avoid repeating code. They're just classes. You shouldn't need to track down multiple files to get the full context. Instead, you can probably just add simple test suite which checks implied hierarchies programmatically.
 
 ```JavaScript
 // BAD (probably)
@@ -240,7 +240,18 @@ const picTailwindClasses = {
 
 // (flatten the object before using)
 const circularPicTailwindClasses = {
-    'base': picTailwindClasses,
+    'pic': picTailwindClasses,
+    'shape': 'aspect-square rounded-full'
+};
+
+// BETTER
+const circularPicTailwindClasses2 = {
+    'reuse': {
+        'pic': {
+            'flex': 'flex justify-center items-center',
+            'other': 'overflow-hidden'
+        },
+    },
     'shape': 'aspect-square rounded-full'
 };
 ```
