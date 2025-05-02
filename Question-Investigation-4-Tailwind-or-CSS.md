@@ -1,16 +1,32 @@
 # Should a team use Tailwind or Vanilla CSS?
 
+source: sources listed here as well as ChatGPT
+
 Tailwind Pros
 
 - **Speed of Development**: no utility classes to learn, which means you can contribute right away.
 - **Styling and Component Together in 1 File**: This means you don't have to keep switching between files (personal preference to some people).
 - **Automatically Exclude Unused Styles**
 - **Easy Style Deletion**
+- **Autocomplete Support**
+- **Smaller CSS Bundle**: Only the used classes are included in production, resulting in a small final CSS bundle.
 
 Tailwind Cons
 
 - **Bloated Class Name Lists**: When you have className='...', the '...' section can get really long and hard to read
+- **Not Great for Non-Component-Based Code**
+- **Learning Curve**: Requires learning Tailwind's naming conventions and config system.
 
+Vanilla CSS Pros
+
+- **Full Control & Customization**: You can style elements exactly how you want without being constrained by a framework’s utility classes.
+- **No Dependencies**: No build tools or frameworks required. Works out of the box in the browser.
+- **Separation of Concerns**: Keeps your HTML clean and styles in separate .css files, aligning with traditional best practices.
+
+Vanilla CSS Cons
+
+- **Slower Development**: harder to onboard to a new project (especially without a strategy like BEM).
+- **Style Duplication**: Without a strategy like BEM or CSS Modules, duplication and specificity issues can build up.
 
 ## Sources
 
@@ -61,60 +77,16 @@ These are handled by Tailwind.
 
 ### ✅ Question 1: What if you want a tailwind equivalent of a "btn" CSS class for all of your buttons?
 
-```TypeScript
-import { DetailedHTMLProps, ButtonHTMLAttributes } from 'react';
-
-export type ButtonProps = DetailedHTMLProps<
-    ButtonHTMLAttributes<HTMLButtonElement>,
-    HTMLButtonElement
->;
-
-const IntrinsicButton = (props: ButtonProps) => {
-    return (
-        <button {...props} />
-    );
-}
-
-export type WithStylePropsBase = React.JSX.IntrinsicAttributes & {
-    className?: string
-};
-
-
-const withStyle = <P extends WithStylePropsBase>(
-    WrappedComponent: React.ComponentType<P>,
-    extraClassName: string
-) => {
-    return (props: P) => {
-        const newProps = {
-            ...props,
-            className: concatClassNames(props.className, extraClassName)
-        };
-        
-        return (
-            <WrappedComponent {...newProps} />
-        );
-    };
-};
-
-const tailwindClasses = {
-    'colour': 'bg-blue-500 text-white hover:bg-blue-300 active:bg-blue-500',
-    'border': 'border-0 rounded-full',
-    'other': 'text-base whitespace-nowrap cursor-pointer '
-};
-
-const BlueButton = withStyle(
-    IntrinsicButton,
-    Object.values(tailwindClasses).join(' ')
-);
-```
+See https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#4-making-tailwind-more-modular
 
 ### ✅ Question 2: What if you put tailwind classes into an object (for organization) that gets turned into a className string at runtime?
 
-(see above)
+See https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#4-making-tailwind-more-modular
 
-### ❓ Question 3: The code in the answer to question 1 looks good, but how do you combine tailwind class groups together?
+### ❓ Question 3: The code referenced in the answer to question 1 looks good, but how do you combine tailwind class groups together?
 
 
 
 ## Conclusion
 
+You should use what your team prefers. 
