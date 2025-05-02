@@ -8,3 +8,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 6. [Wrapping Tangled Logic in a Function (e.g. Attempter Class)](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Wrapping-Tangled-Logic-in-a-Function)
 7. [Understanding RPC vs REST](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/REST-vs-RPC-Example-1)
 8. [React Code Snippets](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets)
+9. [React Code Snippets Sequels](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets-Sequels)
