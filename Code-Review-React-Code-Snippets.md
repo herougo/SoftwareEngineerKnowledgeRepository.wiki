@@ -3,6 +3,7 @@ Table of Contents
 - [1: Wrappers Around Logic Involving Redux Dispatch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#1-wrappers-around-logic-involving-redux-dispatch)
 - [2: Extract Prop Data into a Hook](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#2-extract-prop-data-into-a-hook)
 - [3: Separate Components into Display Components and Containers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#3-separate-components-into-display-components-and-containers)
+- [4: Making Tailwind More Modular](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets#4-making-tailwind-more-modular)
 
 ### 1: Wrappers Around Logic Involving Redux Dispatch
 
