@@ -71,7 +71,7 @@ const HomePageContent = () => {
     const [tab, setTab] = useState("A");
     const tabAContentPropData = useRawJSONTabContentPropData();
 
-    const onTabValueChange = (value: string): void => {
+    const onTabValueChange = (value) => {
         setTab(value);
     };
 
