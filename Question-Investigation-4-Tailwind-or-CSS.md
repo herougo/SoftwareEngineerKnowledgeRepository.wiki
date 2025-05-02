@@ -59,7 +59,7 @@ These are handled by Tailwind.
 
 ## Personal Thoughts
 
-### ✅ Question: What if you want a tailwind equivalent of a "btn" CSS class for all of your buttons?
+### ✅ Question 1: What if you want a tailwind equivalent of a "btn" CSS class for all of your buttons?
 
 ```TypeScript
 import { DetailedHTMLProps, ButtonHTMLAttributes } from 'react';
@@ -108,9 +108,13 @@ const BlueButton = withStyle(
 );
 ```
 
-### ✅ Question: What if you put tailwind classes into an object (for organization) that gets turned into a className string at runtime?
+### ✅ Question 2: What if you put tailwind classes into an object (for organization) that gets turned into a className string at runtime?
 
 (see above)
+
+### ❓ Question 3: The code in the answer to question 1 looks good, but how do you combine tailwind class groups together?
+
+
 
 ## Conclusion
 
