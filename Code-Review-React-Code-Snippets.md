@@ -6,6 +6,8 @@ Table of Contents
 
 ### 1: Wrappers Around Logic Involving Redux Dispatch
 
+Recommendation: extract reusable flows into their own hooks
+
 ```Javascript
 import { useDispatch } from 'react-redux';
 import { useNavigate } from 'react-router-dom';
