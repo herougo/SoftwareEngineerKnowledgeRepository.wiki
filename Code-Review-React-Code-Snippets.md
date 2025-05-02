@@ -16,7 +16,7 @@ import { logout } from './userSlice';
 import { axiosLogout } from './userService';
 import { useCallback } from 'react';
 
-const useLogoutFlow = () => {
+const useLogoutFlow = (afterLogoutCallback) => {
   const dispatch = useDispatch();
   const navigate = useNavigate();
 
@@ -25,6 +25,7 @@ const useLogoutFlow = () => {
       await axiosLogout();
       dispatch(logout());
       navigate('/');
+      afterLogoutCallback();
     } catch (error) {
       console.error('Logout failed:', error);
       // Optional: show a notification or retry
