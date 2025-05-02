@@ -135,4 +135,10 @@ const HomePage = ({apiData}) => {
 };
 ```
 
-To add to Web Dev Simplified's folder structure, separate the "components" folder into "containers" and "components" folders.
+To add to Web Dev Simplified's folder structure, searate a component file into a folder with the following files.
+
+1) ComponentA.ts
+2) ComponentAContainer.ts
+3) ComponentA.css
+4) hooks.ts (if necessary)
+5) types.ts
