@@ -147,6 +147,13 @@ To add to Web Dev Simplified's folder structure, searate a component file into a
 
 ### 4: Making Tailwind More Modular
 
+Problem: Using Tailwind naively can lead to Components cluttered with many classes.
+
+Proposed Solution:
+
+- Use a withStyle HOC, which separates the generic styling from the styling specific to that component.
+- Store tailwind classes in objects (mapping categories to tailwind classes), then aggregate and convert to string when desired.
+
 ```TypeScript
 import { DetailedHTMLProps, ButtonHTMLAttributes } from 'react';
 
