@@ -207,9 +207,9 @@ const BlueButton = withStyle(
 
 Advantages
 
-- tailwind classes are grouped by function
+- tailwind classes are grouped by function using an object
+    - the tailwind compiler should still recognize these classes (even when inside an object)
 - shorter BlueButton code (makes use of Higher-Order Components)
-- the tailwind compiler should still recognize these classes (even when inside an object)
 
 Comments
 
