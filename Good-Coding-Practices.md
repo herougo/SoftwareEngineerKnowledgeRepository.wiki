@@ -128,18 +128,24 @@ Advanced
 - public
 - src
   - assets
-  - containers (NEW)
   - components
   - context
   - data
   - features
     - authentication (folder structure is same as src minus what you don't need)
-      - containers (NEW)
       - components
       - hooks
       - services
       - index.js (when importing from src/features/authentication/..., import from this file instead)
     - todos
+      - components
+        - tab-component1 (NEW: folder per component group)
+          - tabs
+            - ...
+          - TabComponent1Container.ts
+          - TabComponent1.ts
+          - types.ts
+          - TabComponent1.css
       - ...
   - hooks
   - layouts (e.g. navbar, page container, sidebar, etc)
@@ -150,8 +156,8 @@ Advanced
 
 Comments
 
-- Change(s) to the advanced folder structure
-    - added containers (see [this article](https://dev.to/serifcolakel/best-practices-for-writing-clean-react-code-with-examples-4b90))
+- Addition(s) to the advanced folder structure
+    - components should be broken into display components and container components, at which point you should create a folder per component pair
 
 ## Rejected
 
