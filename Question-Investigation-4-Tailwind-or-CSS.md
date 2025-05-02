@@ -59,14 +59,58 @@ These are handled by Tailwind.
 
 ## Personal Thoughts
 
-### ❓ Question: What if you want a tailwind equivalent of a "btn" CSS class for all of your buttons?
+### ✅ Question: What if you want a tailwind equivalent of a "btn" CSS class for all of your buttons?
 
-```JavaScript
+```TypeScript
+import { DetailedHTMLProps, ButtonHTMLAttributes } from 'react';
 
+export type ButtonProps = DetailedHTMLProps<
+    ButtonHTMLAttributes<HTMLButtonElement>,
+    HTMLButtonElement
+>;
+
+const IntrinsicButton = (props: ButtonProps) => {
+    return (
+        <button {...props} />
+    );
+}
+
+export type WithStylePropsBase = React.JSX.IntrinsicAttributes & {
+    className?: string
+};
+
+
+const withStyle = <P extends WithStylePropsBase>(
+    WrappedComponent: React.ComponentType<P>,
+    extraClassName: string
+) => {
+    return (props: P) => {
+        const newProps = {
+            ...props,
+            className: concatClassNames(props.className, extraClassName)
+        };
+        
+        return (
+            <WrappedComponent {...newProps} />
+        );
+    };
+};
+
+const tailwindClasses = {
+    'colour': 'bg-blue-500 text-white hover:bg-blue-300 active:bg-blue-500',
+    'border': 'border-0 rounded-full',
+    'other': 'text-base whitespace-nowrap cursor-pointer '
+};
+
+const BlueButton = withStyle(
+    IntrinsicButton,
+    Object.values(tailwindClasses).join(' ')
+);
 ```
 
-### ❓ Question: What if you put tailwind classes into an object (for organization) that gets turned into a className string at runtime?
+### ✅ Question: What if you put tailwind classes into an object (for organization) that gets turned into a className string at runtime?
 
-```JavaScript
+(see above)
 
-```
+## Conclusion
+
