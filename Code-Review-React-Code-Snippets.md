@@ -244,7 +244,7 @@ const circularPicTailwindClasses = {
     'shape': 'aspect-square rounded-full'
 };
 
-// BETTER
+// BETTER?
 const circularPicTailwindClasses2 = {
     'reuse': {
         'pic': {
