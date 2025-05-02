@@ -141,4 +141,5 @@ To add to Web Dev Simplified's folder structure, searate a component file into a
 2) ComponentAContainer.ts
 3) ComponentA.css
 4) hooks.ts (if necessary)
-5) types.ts
+5) index.ts
+6) types.ts
