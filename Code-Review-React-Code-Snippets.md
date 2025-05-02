@@ -217,9 +217,26 @@ Comments
 
 Possible Recommendations
 
-- use withStyle around once for a particular component
+- Use withStyle around once for a particular component.
     - (no withStyle) component-specific classes should go in the display component itself
     - (withStyle) generic class should be added with withStyle
+- You can name the keys in the tailwind class object based on aggregate behaviour of the classes (e.g. `for_two_children_with_maximal_gap`).
+- When grouping tailwind classes into objects, avoid creating a hierarchy of objects in an attempt to avoid repeating code. They're just classes. Instead, you can probably just add simple test suite which checks implied hierarchies programmatically.
+
+```JavaScript
+// BAD (probably)
+const picTailwindClasses = {
+    'flex': 'flex justify-center items-center',
+    'other': 'overflow-hidden'
+};
+
+const circularPicTailwindClasses = {
+    'base': picTailwindClasses,
+    'shape': 'aspect-square rounded-full'
+};
+
+// (flatten the object before using)
+```
 
 Questions
 
