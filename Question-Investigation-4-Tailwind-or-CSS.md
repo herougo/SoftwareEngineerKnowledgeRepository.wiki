@@ -55,7 +55,7 @@ These are handled by Tailwind.
 
 ### Other Reddit
 
-https://www.reddit.com/r/webdev/comments/1f89fap/is_tailwind_better_than_using_pure_css/
+[x] https://www.reddit.com/r/webdev/comments/1f89fap/is_tailwind_better_than_using_pure_css/
 
 ## Personal Thoughts
 
