@@ -220,6 +220,10 @@ Advantages
     - the tailwind compiler should still recognize these classes (even when inside an object)
 - shorter BlueButton code (makes use of Higher-Order Components)
 
+Further Improvement
+
+- current implementation cannot handle dynamic tailwind class use (e.g. replacing `left-nav__btn left-nav__btn--active`.
+
 Comments
 
 - Requires the creation of IntrinsicButton, since `button` is not a component.
