@@ -7,8 +7,7 @@
 Recommendations
 
 - Keep in touch past colleagues, etc
-
-    - e.g. every 6 months or a year you get lunch with the people you used to eat lunch with.
+  - e.g. every 6 months or a year you get lunch with the people you used to eat lunch with.
 
 ### Source 2-4: Other Reddit Threads
 
@@ -24,3 +23,8 @@ Noteworthy Advice
 
 - anecdotal advice: write blog posts, which can attract
 - "networking is just about creating and developing mutually beneficial relationships"
+
+### Personal Ideas
+
+- Use their GitHub projects as a way to start the conversation (ask about future projects).
+  - "Hi ___, I stumbled onto your github page and I really liked your ___ project. I was wondering if you'd like to connect and possibly collaborate in the future. Thanks."
