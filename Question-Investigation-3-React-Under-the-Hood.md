@@ -5,6 +5,16 @@
 3) ❓ How exactly is react component state handled?
 4) ❓ How does a state set function work?
 
+## Resources
+
+- https://www.reddit.com/r/reactjs/comments/18vh7ul/how_to_understand_react_under_the_hood/?rdt=39772
+  - Only first six hours, but excellent resource https://www.youtube.com/watch?v=-XKvVyC6si0
+  - https://pomb.us/build-your-own-react/
+  - https://jser.dev/series/react-source-code-walkthrough/
+  - https://overreacted.io/a-complete-guide-to-useeffect/
+  - https://blog.isquaredsoftware.com/2020/05/blogged-answers-a-mostly-complete-guide-to-react-rendering-behavior/
+  - https://advanced-react.com/
+
 ## Question 1: Strict Mode and why Renders Happen Twice
 
 ## Question 2: How exactly is react code compiled?
