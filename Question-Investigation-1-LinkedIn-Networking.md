@@ -20,5 +20,7 @@ Recommendations
 
 - [x] https://www.reddit.com/r/cscareerquestions/comments/i95nar/is_there_a_proper_way_of_networking_in_linkedin/
 
+Noteworthy Advice
+
 - anecdotal advice: write blog posts, which can attract
 - "networking is just about creating and developing mutually beneficial relationships"
