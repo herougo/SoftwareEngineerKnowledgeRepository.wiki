@@ -146,6 +146,8 @@ To add to Web Dev Simplified's folder structure, searate a component file into a
 5) index.ts
 6) types.ts
 
+Alternatively, you can group the container (named ComponentAContainer) and display (named ComponentADisplay) components in one ComponentA.ts file, and give ComponentAContainer an alternate name of ComponentA. That way, outside users of the component only know about the full component (without knowing it has been split up), but the display component can still be tested.
+
 ### 4: Making Tailwind More Modular
 
 Problem: Using Tailwind naively can lead to Components cluttered with many classes.
