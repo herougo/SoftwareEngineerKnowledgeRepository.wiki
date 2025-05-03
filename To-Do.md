@@ -1,4 +1,4 @@
-### General Goals
+## General Goals
 
 - systems design
 - AWS
@@ -6,6 +6,12 @@
 - automation details (e.g. deployment, git test, etc)
 - build code base X from scratch
 - what questions should I ask to get better at software engineering?
+
+## 2025 Tasks
+
+- [ ] read advanced React patterns: https://github.com/epicweb-dev/advanced-react-patterns/tree/main/exercises
+
+## Pre-2025 Tasks
 
 ### More Specific Tasks
 
