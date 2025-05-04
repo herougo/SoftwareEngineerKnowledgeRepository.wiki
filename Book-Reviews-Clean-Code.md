@@ -58,3 +58,24 @@ catch (Exception e) {
 ```
 - page 103: Listing 4-8 PrimeGenerator.java
   - Took single function 40ish line function and split it into 8 functions. I see what he's going for (this definitely applies to much longer functions). But, in this example, I'd much rather read one complete function top to bottom. Furthermore, those 7 private functions are only used for that one public function, so we're bloating the function count and scattering the logic across the file.
+
+### Internet of Bugs Video on Criticizing Clean Code
+
+source: https://www.youtube.com/watch?v=8ncQrGuunHY&t=515s
+
+"The point of code maintainability is to make the code easier to work on for someone who is unfamiliar with it, not making it easier for you to write it in the first place."
+
+It's not about some hypothetical change in the future, it's about how to find where in the code changes need to be made in a way that's isolated from other components.
+
+Developers tend to learn code bases bottom up (find a specific place in the code, then go up levels to get a sense of what's happening) instead of top down (the way clean code seams to do it).
+
+Write code so that changes in one "slice" does not affect other slices.
+- What does this mean???
+
+Design code to avoid the bug whack-a-mole situation (whrn fixing one bug over here leads to a new different bug over there).
+
+The value of maintainable code is not to write perfect code (that's basically impossible). It's to allow people to easily find bugs, and fix them in a way so that they don't come up again.
+
+Examples if bad advice from the book
+- abstracting with too many functions
+- swallowing exceptions without the function caller knowing (for "abstraction simplification" purposes)
