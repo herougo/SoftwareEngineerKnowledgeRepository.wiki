@@ -433,3 +433,56 @@ export function filterPersons(persons: Person[], personType: string, criteria: C
     ...
 }
 ```
+
+## Tips from a Youtube Video (Josh Tried Coding)
+
+source: https://www.youtube.com/watch?v=q5DFpyIN5Xs
+
+### Using typeof
+
+Useful for having the IDE look up types for you, or if you simply want to be lazy.
+
+```TypeScript
+const person = {
+	age: 29,
+	name: "Joe"
+};
+
+type Person = typeof person;
+type Person = keyof typeof person; // "age" | "name"
+```
+
+### Using Return Type (With and Without Aync)
+
+```TypeScript
+const func = () => { return 'val'; }
+const asyncFunc = async () => { return 'val'; }
+
+type FuncReturn = ReturnType<typeof func> // string
+type AsyncFuncReturn = Awaited<ReturnType<typeof asyncFunc>> // string
+```
+
+### Prettify Object Types
+
+Problem: See below. NestedType, when hovered over, simply says it is "MainType & {isDeveloper: boolean}", but you want to see ALL of the fields at once.
+
+- Solution: Use Prettify!
+
+```TypeScript
+interface MainType = {
+	name: string,
+	age: number
+};
+
+type NestedType = MainType & {
+	isDeveloper: boolean	
+};
+
+type Prettify<T> = {
+	[K in keyof T]: T[K]
+} & {}
+
+type PrettifiedNestedType = Prettify<NestedType>
+// { name: string, age: number, isDeveloper: boolean }
+
+```
