@@ -10,6 +10,7 @@
 ## 2025 Tasks
 
 - [ ] read advanced React patterns: https://github.com/epicweb-dev/advanced-react-patterns/tree/main/exercises
+- [ ] https://www.12factor.net/
 
 ## Pre-2025 Tasks
 
