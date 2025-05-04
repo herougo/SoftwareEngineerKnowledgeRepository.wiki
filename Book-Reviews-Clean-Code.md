@@ -76,6 +76,6 @@ Design code to avoid the bug whack-a-mole situation (whrn fixing one bug over he
 
 The value of maintainable code is not to write perfect code (that's basically impossible). It's to allow people to easily find bugs, and fix them in a way so that they don't come up again.
 
-Examples if bad advice from the book
+Examples of bad advice from the book
 - abstracting with too many functions
 - swallowing exceptions without the function caller knowing (for "abstraction simplification" purposes)
