@@ -7,6 +7,7 @@
 5) ❓ How does React associate the state with the function?
 6) ❓ How are async functions handled?
 7) ❓ How does useEffect work?
+8) ❓ Can a partially-finished tree be rendered?
 
 ## Resources
 
@@ -32,3 +33,5 @@
 ## Question 6: How are async functions handled?
 
 ## Question 7: How does useEffect work?
+
+## Question 8: Can a partially-finished tree be rendered?
