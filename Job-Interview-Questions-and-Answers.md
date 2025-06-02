@@ -180,6 +180,14 @@ Examples:
 - **Unit Tests** - (testing a particular module)
 - **Regression Tests** - tests that ensure no regression (e.g. tests for bug fixes)
 
+### What Happens When You Type a URL and Press Enter?
+
+When you type a URL into a web browser and press Enter, the browser initiates a sequence of events to connect to the server and retrieve the requested webpage. First, the browser uses the Domain Name System (DNS) to translate the domain name into an IP address, which is a unique numerical address for the server. Then, a TCP connection is established with the server, and the browser sends an HTTP request to retrieve the page. Finally, the server processes the request and sends back the webpage content, which the browser then renders and displays. 
+
+Source: Google AI Overview
+
+Addition: cache is checked before DNS
+
 ## React
 
 1) What do you like/dislike about react?
