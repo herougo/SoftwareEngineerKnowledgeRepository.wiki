@@ -27,14 +27,7 @@ public partial class MainWindow : Window
     private void Button_Click_1(object sender, RoutedEventArgs e)
     {
         // Not Responsive!
-        try
-        {
-            _ = AsyncMethod();
-        }
-        catch (Exception ex)
-        {
-            tbLog.Text += "Exception: " + ex.ToString() + "\n";
-        }
+        _ = AsyncMethod();
     }
 
     private async Task AsyncMethod2()
