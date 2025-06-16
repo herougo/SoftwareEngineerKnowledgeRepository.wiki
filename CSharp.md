@@ -209,8 +209,9 @@ Source:
 
 ## Record
 
-1) `record class` and `record` mean the same thing
-2) **positional record type** (short form).
+1) **Record** - basically classes (without methods) with built-in immutability, tostring, and equality
+2) `record class` and `record` mean the same thing
+3) **positional record type** (short form).
 
 ```C#
 record CarRecord(string Make, string Model, string Color);
@@ -219,8 +220,8 @@ CarRecord car = new CarRecord("Ford", "First", "Blue");
 string make = car.Make; // can access properties like this
 ```
 
-3) Non-destructive mutation: `CarRecord ourOtherCar = myCarRecord with {Model = "Odyssey"};`
-4) record structs vs records: One major difference between record structs and records is that a record struct is mutable by default. To make a record struct immutable, you must use add the readonly modifier (e.g. `public readonly record struct ReadOnlyPoint(double X, double Y, double Z);`).
+4) Non-destructive mutation: `CarRecord ourOtherCar = myCarRecord with {Model = "Odyssey"};`
+5) record structs vs records: One major difference between record structs and records is that a record struct is mutable by default. To make a record struct immutable, you must use add the readonly modifier (e.g. `public readonly record struct ReadOnlyPoint(double X, double Y, double Z);`).
 
 ## Unsorted
 
