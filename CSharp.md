@@ -207,6 +207,21 @@ Source:
 
 - https://www.pluralsight.com/guides/csharp-in-out-ref-parameters
 
+## Record
+
+1) `record class` and `record` mean the same thing
+2) **positional record type** (short form).
+
+```C#
+record CarRecord(string Make, string Model, string Color);
+...
+CarRecord car = new CarRecord("Ford", "First", "Blue");
+string make = car.Make; // can access properties like this
+```
+
+3) Non-destructive mutation: `CarRecord ourOtherCar = myCarRecord with {Model = "Odyssey"};`
+4) record structs vs records: One major difference between record structs and records is that a record struct is mutable by default. To make a record struct immutable, you must use add the readonly modifier (e.g. `public readonly record struct ReadOnlyPoint(double X, double Y, double Z);`).
+
 ## Unsorted
 
 - C# extension methods all you to add functions like i.GreaterThan(0);
