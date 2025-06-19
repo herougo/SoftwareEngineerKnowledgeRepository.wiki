@@ -7,4 +7,5 @@
 - [Backend Overview on AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Backend-Overview-on-AWS)
 - [API Design](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Backend-API-Design)
 - [C#](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp)
+- [C# WPF](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-WPF)
 - [Python](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Python)
