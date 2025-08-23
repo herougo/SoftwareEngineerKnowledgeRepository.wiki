@@ -54,4 +54,9 @@ Answers
 
 4) I would like to implement a vertical slice architecture for my JIRA clone dashboard application. What if I have queries/commands in feature X and Y, and they need to be used as dependencies for a new feature Z?
 
+Possible Solutions:
 
+- User a Mediator pattern (preferred)
+- Extract Shared Logic into a Lower-Level Service/Library
+- Duplication (e.g. small queries like GetUserById)
+- Move sequential logic higher up (e.g. to a controller)
