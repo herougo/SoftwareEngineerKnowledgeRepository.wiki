@@ -6,4 +6,4 @@
 4) ✅ [Should a team use Tailwind or CSS?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-4-Tailwind-or-CSS)
 5) ❓ [How can I get into open-source contribution?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-5-Open-Source-Contribution)
 6) ❓ [C# Under the Hood](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-6-CSharp-Under-the-Hood)
-7) ❓ [What exactly is Vertical Slice Architecture?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-7-What-exactly-us-Vertical-Slice-Architecture)
+7) ❓ [What exactly is Vertical Slice Architecture?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-7-What-exactly-is-Vertical-Slice-Architecture)
