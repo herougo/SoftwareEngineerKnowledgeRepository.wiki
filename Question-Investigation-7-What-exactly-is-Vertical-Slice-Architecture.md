@@ -60,3 +60,13 @@ Possible Solutions:
 - Extract Shared Logic into a Lower-Level Service/Library
 - Duplication (e.g. small queries like GetUserById)
 - Move sequential logic higher up (e.g. to a controller)
+
+5) From my understanding of vertical slice architecture, individual slices should correspond 1:1 to use cases. However, real software and requirements are not this clean. There are dependencies all across different areas of code. So, why try to be so fine-grained with how we define slices? Am I misunderstanding vertical slice architecture?
+
+- the slice is the primary unit of organization.
+  - The slice says: “Here is the complete flow for Reset Password.”
+  - Even if 75% of the code is in shared abstractions, the orchestration logic (the what and when) stays in the slice.
+
+6) In vertical slice architecture, do you split a UserRepository into UserCreateRepository and UserUpdateRepository?
+
+- Short answer: yes
