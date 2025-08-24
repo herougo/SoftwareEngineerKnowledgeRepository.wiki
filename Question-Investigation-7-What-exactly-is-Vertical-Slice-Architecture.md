@@ -75,3 +75,7 @@ Possible Solutions:
 
 - The MessageRepository should handle simple CRUD of its own model (i.e. not use channelRepository.addLastMessage)
 - The slice handler should handle the co-ordination of both repositories
+
+8) I was told that in vertical slice architecture, UserRepository should be broken up into UserCreateRepository, UserUpdateRepository, etc. Doesn't this bloat the amount of dependencies in dependency injection?
+
+- Not really, DI frameworks are designed to handle many registrations cheaply.
