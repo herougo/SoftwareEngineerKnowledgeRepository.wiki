@@ -70,3 +70,8 @@ Possible Solutions:
 6) In vertical slice architecture, do you split a UserRepository into UserCreateRepository and UserUpdateRepository?
 
 - Short answer: yes
+
+7) Code Review of https://github.com/herougo/twitter-clone/blob/main/twitter-backend/src/persistence/repositories/MessageRepository.js
+
+- The MessageRepository should handle simple CRUD of its own model (i.e. not use channelRepository.addLastMessage)
+- The slice handler should handle the co-ordination of both repositories
