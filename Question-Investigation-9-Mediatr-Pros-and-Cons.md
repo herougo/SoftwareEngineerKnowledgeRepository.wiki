@@ -1,5 +1,7 @@
 ### Source 1: Google Search AI Response
 
+1) What are the Pros and Cons of Mediatr?
+
     - Pros of MediatR:
         - **Loose Coupling**: Promotes a decoupled architecture by centralizing communication through a mediator, reducing direct dependencies between components.
         - **Clear Separation of Concerns**: Encourages placing request-specific logic into dedicated handlers, improving code organization and maintainability, especially in Command Query Responsibility Segregation (CQRS) patterns.
