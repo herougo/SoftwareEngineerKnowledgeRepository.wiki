@@ -10,3 +10,4 @@
 8) ❓ [What exactly is CQRS?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-8-What-exactly-is-CQRS)
 9) ❓ [Mediatr Pros and Cons?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-9-Mediatr-Pros-and-Cons)
 10) ❓ [Why use GraphQL or tRPC?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-10-Why-use-GraphQL-or-tRPC)
+11) ❓ [How to Structure a C# API Code Base](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-11-How-to-Structure-a-CSharp-API-Code-Base)
