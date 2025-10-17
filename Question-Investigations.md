@@ -11,3 +11,4 @@
 9) ❓ [Mediatr Pros and Cons?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-9-Mediatr-Pros-and-Cons)
 10) ❓ [Why use GraphQL or tRPC?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-10-Why-use-GraphQL-or-tRPC)
 11) ❓ [How to Structure a C# API Code Base](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-11-How-to-Structure-a-CSharp-API-Code-Base)
+12) ❓ [How to Migrate a JQuery Web Forms App](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-12-How-to-Migrate-a-JQuery-Web-Forms-App)
