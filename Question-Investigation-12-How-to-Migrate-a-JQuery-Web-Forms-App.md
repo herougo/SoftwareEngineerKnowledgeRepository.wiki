@@ -1,0 +1,25 @@
+### 1) Google Query: jquery to react migration site:www.reddit.com
+
+- https://www.reddit.com/r/react/comments/1ai9hj0/best_resource_to_go_from_jquery_to_react/
+    - rebuild in react
+- https://www.reddit.com/r/reactjs/comments/11zmtwb/transitioning_from_vanilla_js_and_jquery_to/
+- https://www.reddit.com/r/reactjs/comments/q8dd8k/question_about_migrating_from_jquery_to_react/
+- https://www.reddit.com/r/react/comments/1idtff5/how_to_use_jquery_libraries_in_a_react_standalone/
+    - separate projects
+- https://www.reddit.com/r/reactjs/comments/tgdgvc/tips_to_migrate_from_sphaghetti_aspnet_mvc_jquery/
+- https://www.reddit.com/r/dotnet/comments/1ac72i9/best_approach_for_migrating_a_large_aspnet/
+  - I have never seen any successful migration that choose the path of "part of the site will use React and part of it will use whatever-old-technology", they always create a bigger mess
+- https://www.reddit.com/r/dotnet/comments/19f9gwh/advice_on_migrating_large_net_framework_monolith/
+
+
+### 2) 2022 engineering blog: https://www.druva.com/blog/key-takeaways-migrating-our-webui-from-jquery-to-react
+
+- We brainstormed quite a few ideas about how to plug in React in our existing jQuery code, such as:
+    - Keeping two separate apps for jQuery and React.
+    - iFrame-based approach — An iFrame (short for inline frame) is an HTML element that allows an external webpage to be embedded in an HTML document. Unlike traditional frames, which were used to create the structure of a webpage, iFrames can be inserted anywhere within a webpage layout. In an iFrame-based approach, the parent page could still be in jQuery, but individual components within the page could be created in the separate react app. For example, an existing user details page that is in jQuery could have child sections like basic user details, charts, etc. These child sections could be built using React and injected as an iFrame in the parent user details page.
+    - Keeping a single app for both React and jQuery and rendering corresponding pages based on routes. Routes are the paths to navigate to a page in an application. For example — if you are in /home currently, which can be an existing jQuery page or route, and if you click on a link to navigate to /home/details, it can be a new React page or route.
+
+### TO READ
+
+- https://www.jimmybogard.com/tales-from-the-net-migration-trenches/
+- https://devblogs.microsoft.com/dotnet/incremental-asp-net-to-asp-net-core-migration/
