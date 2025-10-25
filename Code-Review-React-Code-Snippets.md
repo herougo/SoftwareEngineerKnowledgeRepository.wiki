@@ -266,3 +266,7 @@ const circularPicTailwindClasses2 = {
 Questions
 
 - Is there anything wrong with this that I can't think of?
+
+Updates
+
+- October 25, 2025: this looks a lot like class variance authority
