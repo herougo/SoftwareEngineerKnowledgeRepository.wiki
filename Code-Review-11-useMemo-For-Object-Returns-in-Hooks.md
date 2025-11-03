@@ -1,4 +1,4 @@
-Summary: this code uses useMemo and React.memo to make sure different instances of Child aren't both rendered when one of the counts changes.
+Summary: this code uses useMemo and React.memo to make sure different instances of Child aren't both rendered when one of the counts changes. Note that both useMemo and React.memo are needed to achieve this goal!
 
 ```JavaScript
 import React from 'react';
@@ -59,4 +59,44 @@ function App() {
 }
 
 export default App
+```
+
+Similarly, you can do this with React Redux to abstract away Redux.
+
+```JavaScript
+import React from 'react'
+import { useSelector, useDispatch } from 'react-redux'
+import { decrement, increment } from './counterSlice'
+
+export function Counter() {
+  const dispatch = useDispatch()
+
+const useCountGlobalState = () => {
+  // abstracts away Redux useSelector and useDispatch
+  const dispatch = useDispatch();
+  const count = useSelector((state) => state.counter.value);
+
+  const dispatchIncrement = () => dispatch(increment());
+  const dispatchDecrement = () => dispatch(decrement());
+
+  return useMemo(() => {
+    return {count, increment: dispatchIncrement, decrement: dispatchDecrement};
+  }, [count]);
+}
+
+function Child() {
+  let data = useCountGlobalState();
+
+  return (
+    <div>
+      <h1>Hello, World!</h1>
+      <div>
+        <button onClick={data.increment}>
+          count {data.count}
+        </button>
+      </div>
+    </div>
+  );
+}
+
 ```
