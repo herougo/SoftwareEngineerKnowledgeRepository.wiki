@@ -9,3 +9,5 @@
 3) In CQRS, what if you want to log to the database every time you query a user. Does this break CQRS?
     - Strict CQRS: A query should never mutate domain state.
     - Pragmatic CQRS: Logging, telemetry, and metrics are acceptable side effects as long as they don’t alter the domain model.
+
+4) In CQRS, can commands return outputs?
