@@ -64,12 +64,9 @@ export default App
 Similarly, you can do this with React Redux to abstract away Redux.
 
 ```JavaScript
-import React from 'react'
+import React, { useMemo } from 'react'
 import { useSelector, useDispatch } from 'react-redux'
 import { decrement, increment } from './counterSlice'
-
-export function Counter() {
-  const dispatch = useDispatch()
 
 const useCountGlobalState = () => {
   // abstracts away Redux useSelector and useDispatch
@@ -84,9 +81,7 @@ const useCountGlobalState = () => {
   }, [count]);
 }
 
-function Child() {
-  let data = useCountGlobalState();
-
+function Child({data}) {
   return (
     <div>
       <h1>Hello, World!</h1>
@@ -99,4 +94,31 @@ function Child() {
   );
 }
 
+function Parent() {
+  let data = useCountGlobalState();
+
+  return (
+    <Child data={data}/>
+  );
+}
+```
+
+### Review
+
+Improvement (from ChatGPT): useCallback
+
+```JavaScript
+const useCountGlobalState = () => {
+  const dispatch = useDispatch();
+  const count = useSelector((state) => state.counter.value);
+
+  const dispatchIncrement = useCallback(() => dispatch(increment()), [dispatch]);
+  const dispatchDecrement = useCallback(() => dispatch(decrement()), [dispatch]);
+
+  return useMemo(() => ({
+    count,
+    increment: dispatchIncrement,
+    decrement: dispatchDecrement
+  }), [count, dispatchIncrement, dispatchDecrement]);
+};
 ```
