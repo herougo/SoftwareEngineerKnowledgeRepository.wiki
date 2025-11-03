@@ -10,3 +10,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 8. [React Code Snippets](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets)
 9. [React Code Snippets Sequels](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets-Sequels)
 10. [C# Async Button Click Handlers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-CSharp-Async-Button-Click-Handlers)
+11. [React](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-11-useMemo-For-Object-Returns-in-Hooks)
