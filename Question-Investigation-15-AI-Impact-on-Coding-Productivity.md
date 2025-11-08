@@ -18,13 +18,13 @@ https://www.cerbos.dev/blog/productivity-paradox-of-ai-coding-assistants#dopamin
 
 ## My On Personal Experience
 
-AI strengths
+Productivity Speedups
 
 - Google replacement: "How do I do X with technology Y?"
 - Code Base Exploration: "Implement feature X" then use the results to explore the code base
 - Can Sometimes Solve Tickets
 
-AI weaknesses
+Productivity Slowdowns
 
 - complexity
 - Code Review: developer needs to understand the code before a PR or code review
