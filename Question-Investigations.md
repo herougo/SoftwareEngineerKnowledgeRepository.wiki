@@ -14,3 +14,4 @@
 12) ❓ [How to Migrate a JQuery Web Forms App](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-12-How-to-Migrate-a-JQuery-Web-Forms-App)
 13) ❓ [React Application Best Practices](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-13-React-Application-Best-Practices)
 14) ✅ [Next.js Tradeoffs](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-14-Next-js-Tradeoffs)
+15) ✅ [AI Impact on Coding Productivity](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-15-AI-Impact-on-Coding-Productivity)
