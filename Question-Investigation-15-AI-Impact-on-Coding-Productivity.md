@@ -26,5 +26,6 @@ Productivity Speedups
 
 Productivity Slowdowns
 
-- complexity
-- Code Review: developer needs to understand the code before a PR or code review
+- Codebase complecity: AI struggles with larger codebases and tangled logic
+- Refactoring: AI-Generated code usually needs refactoring
+- Author Code Review: developer needs to understand the code before a PR or code review
