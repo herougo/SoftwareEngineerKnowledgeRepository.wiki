@@ -1,0 +1,17 @@
+
+https://www.softwareseni.com/why-ai-coding-speed-gains-disappear-in-code-reviews/
+
+https://www.faros.ai/blog/ai-software-engineering
+
+- Draws on telemetry from over 10,000 developers across 1,255 teams,
+- Developers on teams with high AI adoption complete 21% more tasks and merge 98% more pull requests, but PR review time increases 91%, revealing a critical bottleneck: human approval.
+
+https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+
+- AI slows down developers (study uses open-source developer familiar with their code bases working on small tasks)
+
+https://www.cerbos.dev/blog/productivity-paradox-of-ai-coding-assistants#dopamine-vs.-reality
+
+- "The bottlenecks are not typing speed. They are design reviews, PR queues, test failures, context switching, and waiting on deployments."
+- "you’re just trading less typing for more time reading and untangling code"
+- "I loved Addy Osmani’s piece in Pragmatic Engineer because it nailed what many developers see. AI can get you 70% of the way, but the last 30% is the hard part. The assistant scaffolds a feature, but production readiness means edge cases, architecture fixes, tests, and cleanup:"
