@@ -1,10 +1,9 @@
 
 https://www.softwareseni.com/why-ai-coding-speed-gains-disappear-in-code-reviews/
 
-https://www.faros.ai/blog/ai-software-engineering
-
-- Draws on telemetry from over 10,000 developers across 1,255 teams,
-- Developers on teams with high AI adoption complete 21% more tasks and merge 98% more pull requests, but PR review time increases 91%, revealing a critical bottleneck: human approval.
+- https://www.faros.ai/blog/ai-software-engineering
+  - Draws on telemetry from over 10,000 developers across 1,255 teams,
+  - Developers on teams with high AI adoption complete 21% more tasks and merge 98% more pull requests, but PR review time increases 91%, revealing a critical bottleneck: human approval.
 
 https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
 
