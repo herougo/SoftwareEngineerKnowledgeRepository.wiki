@@ -1,3 +1,4 @@
+## Articles / Studies
 
 https://www.softwareseni.com/why-ai-coding-speed-gains-disappear-in-code-reviews/
 
@@ -14,3 +15,16 @@ https://www.cerbos.dev/blog/productivity-paradox-of-ai-coding-assistants#dopamin
 - "The bottlenecks are not typing speed. They are design reviews, PR queues, test failures, context switching, and waiting on deployments."
 - "you’re just trading less typing for more time reading and untangling code"
 - "I loved Addy Osmani’s piece in Pragmatic Engineer because it nailed what many developers see. AI can get you 70% of the way, but the last 30% is the hard part. The assistant scaffolds a feature, but production readiness means edge cases, architecture fixes, tests, and cleanup:"
+
+### My On Personal Experience
+
+AI strengths
+
+- Google replacement: "How do I do X with technology Y?"
+- Code Base Exploration: "Implement feature X" then use the results to explore the code base
+- Can Sometimes Solve Tickets
+
+AI weaknesses
+
+- complexity
+- Code Review: developer needs to understand the code before a PR or code review
