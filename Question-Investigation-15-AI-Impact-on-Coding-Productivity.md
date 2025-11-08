@@ -16,7 +16,7 @@ https://www.cerbos.dev/blog/productivity-paradox-of-ai-coding-assistants#dopamin
 - "you’re just trading less typing for more time reading and untangling code"
 - "I loved Addy Osmani’s piece in Pragmatic Engineer because it nailed what many developers see. AI can get you 70% of the way, but the last 30% is the hard part. The assistant scaffolds a feature, but production readiness means edge cases, architecture fixes, tests, and cleanup:"
 
-### My On Personal Experience
+## My On Personal Experience
 
 AI strengths
 
