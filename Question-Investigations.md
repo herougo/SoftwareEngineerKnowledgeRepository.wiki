@@ -16,3 +16,4 @@
 14) ✅ [Next.js Tradeoffs](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-14-Next-js-Tradeoffs)
 15) ✅ [AI Impact on Coding Productivity](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-15-AI-Impact-on-Coding-Productivity)
 16) ❓ [AI Coding Projects](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-16-AI-Coding-Projects)
+17) ❓ [Migrating Static Methods](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-17-Migrating-Static-Methods)
