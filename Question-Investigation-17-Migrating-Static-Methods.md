@@ -166,3 +166,16 @@ public class TokenGenerator
     }
 }
 ```
+
+## Resource 4: ChatGPT
+
+May need to use a temporary adapter
+
+```csharp
+public static class LegacyAdapter {
+    public static IMyService Instance { get; set; }
+    public static void DoWork() => Instance.DoWork();
+}
+```
+
+Register Instance from DI at startup. Gradually remove the adapter when callers are migrated.
