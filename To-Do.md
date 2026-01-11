@@ -11,10 +11,14 @@
 
 - [ ] read advanced React patterns: https://github.com/epicweb-dev/advanced-react-patterns/tree/main/exercises
 - [ ] https://www.12factor.net/
-- [ ] https://yosua-halim.medium.com/10-react-anti-patterns-you-should-know-300256bfb007
-- [ ] https://www.reddit.com/r/ExperiencedDevs/comments/1pyjkuf/i_find_the_conversation_around_ai_and_software/
-- [ ] https://www.reddit.com/r/ExperiencedDevs/comments/1on84au/ai_wont_make_coding_obsolete_coding_isnt_the_hard/
-- [ ] https://antondevtips.com/blog/building-a-modular-monolith-with-vertical-slice-architecture-in-dotnet
+
+## 2026 Tasks
+
+- write notes on
+    - [ ] https://yosua-halim.medium.com/10-react-anti-patterns-you-should-know-300256bfb007
+    - [x] https://www.reddit.com/r/ExperiencedDevs/comments/1pyjkuf/i_find_the_conversation_around_ai_and_software/
+    - [x] https://www.reddit.com/r/ExperiencedDevs/comments/1on84au/ai_wont_make_coding_obsolete_coding_isnt_the_hard/
+    - [ ] https://antondevtips.com/blog/building-a-modular-monolith-with-vertical-slice-architecture-in-dotnet
 
 ## Pre-2025 Tasks
 
