@@ -10,7 +10,7 @@ There are 2 approaches that I found.
 1) Mediatr / CQRS
 2) Pure services
 
-### CreateOrder Example
+### Simple CreateOrder Example
 
 Consider the following operation.
 ```
@@ -27,7 +27,19 @@ Approaches
 
 See the [Appendix](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-11-How-to-Structure-a-CSharp-API-Code-Base#Appendix) for code
 
+### Where should helper functions of core functionality go?
 
+Consider the following options.
+
+(Situation -> Recommended Approach)
+
+1) Business rule shared -> Extract dedicated service (e.g. OrderPricingService)
+2) Order behavior -> Move into Order entity (e.g. ApplyPaymentResult)
+3) Pure computation -> Static helper
+4) Migration / time-boxed -> Temporary shared service (e.g. SharedOrderService)
+5) “We don’t know yet” -> Extract smallest meaningful service
+
+If your in a time-boxed situation, you can put it in a SharedOrderService, with the intention of splitting it up into smaller services later (separation of concerns).
 
 ## Appendix
 
