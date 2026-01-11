@@ -1,4 +1,8 @@
+## Question
+
 What are use cases where AI speeds up programming productivity?
+
+## Response
 
 https://www.reddit.com/r/ExperiencedDevs/comments/1pyjkuf/i_find_the_conversation_around_ai_and_software/
 
