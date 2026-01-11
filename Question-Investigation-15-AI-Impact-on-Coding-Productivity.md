@@ -26,6 +26,8 @@ Productivity Speedups
 
 Productivity Slowdowns
 
-- Codebase complecity: AI struggles with larger codebases and tangled logic
+- Codebase complexity: AI struggles with larger codebases and tangled logic
 - Refactoring: AI-Generated code usually needs refactoring
 - Author Code Review: developer needs to understand the code before a PR or code review
+- Complex/Long Requirements: time to write down the amount of instruction required takes longer than it takes to do it by hand
+- Tons of Required Instructions: e.g. 100 compiler errors
