@@ -35,9 +35,11 @@ Source: ChatGPT
 ### Prompt
 
 I'm doing a modernization of a website built with Web Forms + JQuery. There are about 200k lines of code and 1 developer working on it. I'm considering the following options.
+
 1) Vanilla javascript frontend + session-based backend
 2) React + REST backend
 3) Vanilla javascript frontend + REST backend
+
 Compare these approaches in terms of expected completion time, and other important metrics.
 
 ### Response (ChatGPT)
