@@ -1,3 +1,9 @@
+# Prompt
+
+I have a .Net 9 C# REST backend solution for a faxing platform. Please give a checklist for security features that should be implemented.
+
+# Answer
+
 Below is a **practical, production-oriented security checklist** tailored to a **.NET 9 C# REST backend for a faxing platform**. Fax systems are **high-risk** because they handle **PII, PHI (HIPAA), financial documents**, and often integrate with telecom providers—so this checklist assumes a **high-assurance environment**.
 
 I’ve grouped items by layer and marked **⚠️ Fax-specific / high-risk** items where especially important.
