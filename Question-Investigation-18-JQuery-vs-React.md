@@ -29,3 +29,34 @@ Source: ChatGPT
 2) (Client) On the DOM (hidden elements, CSS classes like is-active, etc)
 3) (Client) localStorage, sessionStorage, and cookies
 4) (Server) Session
+
+## 3) Comparison of Different Migration Strategies of a Web Forms + JQuery Website
+
+### Prompt
+
+I'm doing a modernization of a website built with Web Forms + JQuery. There are about 200k lines of code and 1 developer working on it. I'm considering the following options.
+1) Vanilla javascript frontend + session-based backend
+2) React + REST backend
+3) Vanilla javascript frontend + REST backend
+Compare these approaches in terms of expected completion time, and other important metrics.
+
+### Response (ChatGPT)
+
+## Executive summary (solo dev reality)
+
+| Option                              | Expected Completion Time | Risk Level | Long-Term Maintainability | Cognitive Load | When it wins                                  |
+| ----------------------------------- | ------------------------ | ---------- | ------------------------- | -------------- | --------------------------------------------- |
+| **1. Vanilla JS + session backend** | **Fastest (baseline)**   | Low        | Medium-Low                | **Lowest**     | Incremental modernization, minimal disruption |
+| **2. React + REST**                 | **Slowest (2–3×)**       | High       | **High (if finished)**    | **Highest**    | True re-architecture, future team growth      |
+| **3. Vanilla JS + REST**            | Medium                   | Medium     | Medium-High               | Medium         | Hybrid path, API future-proofing              |
+
+If your top priority is **finishing successfully as one developer**, Option **1 or 3** is dramatically safer than Option 2.
+
+## Risk comparison (most important for 1 dev)
+
+| Risk                                | Option 1 | Option 2 | Option 3 |
+| ----------------------------------- | -------- | -------- | -------- |
+| Never finishing                     | **Low**  | **High** | Medium   |
+| Rewrites due to bad early decisions | Medium   | **High** | Medium   |
+| Tech regret in 5 years              | Medium   | Low      | Low      |
+| Burnout                             | Low      | **High** | Medium   |
