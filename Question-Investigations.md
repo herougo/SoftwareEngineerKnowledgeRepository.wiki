@@ -20,3 +20,4 @@
 18) ❓ [JQuery vs React](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-18-JQuery-vs-React)
 19) ✅ [AI Use Cases for Programming](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-19-AI-Use-Cases-for-Programming)
 20) ❓ [Session-based vs Stateless Backend](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-20-Sessions-vs-Stateless-Backend)
+21) ✅ [Choosing Height for Toolbar](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-21-Choosing-Height-for-Toolbar)
