@@ -70,7 +70,14 @@ If your top priority is **finishing successfully as one developer**, Option **1 
 
 Why is keeping Jquery tech debt?
 
-### Answer (ChatGPT)
+### Highlights/Summary of Response (ChatGPT)
+
+- Encourages fragile code (state and lifecycle are hard to manage)
+- Doesn't integrate well with modern tooling (
+- Doesn't scale well with the size of the code base
+- New developers (slow onboarding, beginner mistakes occur)
+
+### Response (ChatGPT)
 
 #### 1) jQuery solves problems the web platform already solved
 
