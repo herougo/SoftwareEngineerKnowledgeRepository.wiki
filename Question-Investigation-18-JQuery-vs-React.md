@@ -63,3 +63,54 @@ If your top priority is **finishing successfully as one developer**, Option **1 
 | Rewrites due to bad early decisions | Medium   | **High** | Medium   |
 | Tech regret in 5 years              | Medium   | Low      | Low      |
 | Burnout                             | Low      | **High** | Medium   |
+
+## 4) JQuery is tech debt
+
+### Prompt
+
+Why is keeping Jquery tech debt?
+
+### Answer (ChatGPT)
+
+#### 1) jQuery solves problems the web platform already solved
+
+#### 2) jQuery encourages tightly coupled, stateful DOM code
+
+Typical jQuery patterns:
+
+- Global selectors ($('.btn'))
+- Implicit state stored in the DOM
+- Side effects everywhere
+- Code that assumes elements already exist
+
+This leads to:
+
+- Hidden dependencies
+- Order-of-execution bugs
+- Fragile changes (small HTML edits break JS)
+- Hard-to-test behavior
+
+In contrast, modern component-based systems:
+
+- Make state explicit
+- Scope behavior to components
+- Enforce predictable lifecycles
+
+#### 3) jQuery does not scale well for large or long-lived applications
+
+#### 4) Poor alignment with modern frontend tooling
+
+#### 5) Knowledge and hiring risk
+
+jQuery is no longer the default skillset for frontend engineers.
+
+New developers:
+
+- Expect React/Vue/Svelte patterns
+- Are unfamiliar with large-scale jQuery systems
+- Often misuse jQuery in modern codebases
+
+**Debt effect:** onboarding slows, mistakes increase, and hiring becomes harder.
+
+## 6) Migration cost grows the longer you wait (new features)
+
