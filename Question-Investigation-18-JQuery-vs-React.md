@@ -119,5 +119,5 @@ New developers:
 
 **Debt effect:** onboarding slows, mistakes increase, and hiring becomes harder.
 
-## 6) Migration cost grows the longer you wait (new features)
+#### 6) Migration cost grows the longer you wait (new features)
 
