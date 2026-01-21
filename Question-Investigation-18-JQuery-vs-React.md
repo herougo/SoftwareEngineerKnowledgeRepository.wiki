@@ -48,9 +48,10 @@ Compare these approaches in terms of expected completion time, and other importa
 
 | Option                              | Expected Completion Time | Risk Level | Long-Term Maintainability | Cognitive Load | When it wins                                  |
 | ----------------------------------- | ------------------------ | ---------- | ------------------------- | -------------- | --------------------------------------------- |
-| **1. Vanilla JS + session backend** | **Fastest (baseline)**   | Low        | Medium-Low                | **Lowest**     | Incremental modernization, minimal disruption |
+| **1. Vanilla JS + session backend** | **baseline (1.0x)**   | Low        | Medium-Low                | **Lowest**     | Incremental modernization, minimal disruption |
 | **2. React + REST**                 | **Slowest (2–3×)**       | High       | **High (if finished)**    | **Highest**    | True re-architecture, future team growth      |
 | **3. Vanilla JS + REST**            | Medium                   | Medium     | Medium-High               | Medium         | Hybrid path, API future-proofing              |
+| **4. JQuery + session backend**            | Fastest (0.6–0.8×)                  | Lowest     |                |          |                |
 
 If your top priority is **finishing successfully as one developer**, Option **1 or 3** is dramatically safer than Option 2.
 
