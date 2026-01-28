@@ -19,6 +19,7 @@ Examples from Web Dev Simplified: https://www.youtube.com/watch?v=fNcJuPIZ2WE
 Note:
 
 - "for" attribute references the id of an element
+- "for" attribute use cases
   - allows for Screen Reader Compatibility
   - when label is clicked, it brings you to the correct input
 - gender radio buttons all have the same name
