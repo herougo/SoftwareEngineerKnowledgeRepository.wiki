@@ -1,3 +1,10 @@
+## Questions
+
+a) How proportion of the shipped PRs can be created with AI?
+b) What proportion of JIRA tasks can receive a significant productivity boost from AI?
+c) How can I maximize productivity using AI in my workflow?
+d) I hear claims like an Anthropic employee doesn't type code anymore and only uses AI. What is hype and what is truth?
+
 ## Articles / Studies
 
 https://www.softwareseni.com/why-ai-coding-speed-gains-disappear-in-code-reviews/
