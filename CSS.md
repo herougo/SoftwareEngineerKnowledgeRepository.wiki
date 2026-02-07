@@ -525,3 +525,19 @@ Not working?
     - Solution: min-height: 0 (default is auto which lets the browser calculate the min-height which is the content I guess?)
 
 3) Is it “losing” to min-* and max-* properties?
+
+### Float Right
+
+```CSS
+.float-right {
+  Float: right;
+}
+```
+
+Source
+
+- https://css-tricks.com/is-css-float-deprecated/
+
+Advice
+
+- Use float for embedding images in text, but not for layout.
