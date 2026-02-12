@@ -52,7 +52,7 @@ If you're starting fresh in 2026:
 
 ## Question 2: Is MVC with jQuery a good idea?
 
-#### Why MVC doesn’t fit jQuery well
+### Why MVC doesn’t fit jQuery well
 
 Classic MVC assumes **clear separation of responsibilities**:
 
@@ -62,7 +62,7 @@ Classic MVC assumes **clear separation of responsibilities**:
 
 In practice, **jQuery blurs these boundaries badly**:
 
-##### 1) jQuery mixes View + Controller by nature
+#### 1) jQuery mixes View + Controller by nature
 
 Typical jQuery code:
 
@@ -88,7 +88,7 @@ As the app grows:
 
 ---
 
-##### 2) jQuery encourages implicit architecture
+#### 2) jQuery encourages implicit architecture
 
 jQuery promotes:
 
@@ -107,7 +107,7 @@ MVC requires **intentional structure**, which jQuery does not naturally enforce.
 
 ---
 
-##### 3) jQuery MVC implementations tend to rot
+#### 3) jQuery MVC implementations tend to rot
 
 You *can* implement MVC manually in jQuery, but:
 
