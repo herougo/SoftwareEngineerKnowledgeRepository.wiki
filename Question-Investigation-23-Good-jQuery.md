@@ -121,7 +121,7 @@ This is why older jQuery projects often become **massive technical debt**.
 
 ## 3: Code Review of Root-based Approach
 
-```
+```javascript
 class KanbanBoardRoot {
     constructor() {
         this.components = {
@@ -139,7 +139,7 @@ class KanbanBoardRoot {
 Big problem: registerOnClicks passing this
 
 What about this?
-```
+```javascript
 init() {
     const boardDependencies = this.components.board.extractDependencies(root);
     this.components.board.registerOnClicks(boardDependencies); 
