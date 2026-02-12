@@ -1,7 +1,9 @@
 ## Table of Contents
 
-1) https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#no-mvc
-2) https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#mvc
+1) [No MVC](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#no-mvc)
+    - [Comments](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#no-mvc-comments)
+2) [MVC](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#mvc)
+    - [Comments](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#mvc-comments)
 
 
 ## Content
@@ -96,6 +98,10 @@
 </html>
 
 ```
+
+### No MVC Comments
+
+
 
 ### MVC
 
@@ -266,3 +272,7 @@
 </html>
 
 ```
+
+### MVC Comments
+
+
