@@ -50,7 +50,7 @@ If you're starting fresh in 2026:
 ✅ Export only what is needed
 ❌ Avoid global namespace objects
 
-### Question 2: Is MVC with jQuery a good idea?
+## Question 2: Is MVC with jQuery a good idea?
 
 #### Why MVC doesn’t fit jQuery well
 
