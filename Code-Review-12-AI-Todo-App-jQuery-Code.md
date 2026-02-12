@@ -101,6 +101,13 @@
 
 ### No MVC Comments
 
+Pros
+
+- simple
+
+Cons
+
+- doesn't scale well with the size of the code
 
 
 ### MVC
@@ -275,4 +282,11 @@
 
 ### MVC Comments
 
+Pros
 
+- 
+
+Cons
+
+- code is complex (even for a simple todo example)
+- list is re-rendered each time
