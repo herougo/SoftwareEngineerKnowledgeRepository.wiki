@@ -152,4 +152,6 @@ Pass this | Everyone | Very High | ❌
 extractDependencies(root) | Board | High | ⚠️
 Root builds dependency object | Only Root | Low | ✅
 
+Personal comments
 
+- You should really limit the amount of dependencies KanbanBoardBoard has outside its scope, which you can do with the 3rd approach.
