@@ -1,5 +1,7 @@
 ## Table of Contents
 
+1) https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#no-mvc
+2) https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code#mvc
 
 
 ## Content
