@@ -118,3 +118,38 @@ You *can* implement MVC manually in jQuery, but:
   > "Some event handler that modifies the DOM and does logic"
 
 This is why older jQuery projects often become **massive technical debt**.
+
+## 3: Code Review of Root-based Approach
+
+```
+class KanbanBoardRoot {
+    constructor() {
+        this.components = {
+            board: new KanbanBoardBoard()
+        };
+        this.state = new KanbanBoardState();
+    }
+
+    init() {
+        this.components.board.registerOnClicks(this);
+    }
+}
+```
+
+Big problem: registerOnClicks passing this
+
+What about this?
+```
+init() {
+    const boardDependencies = this.components.board.extractDependencies(root);
+    this.components.board.registerOnClicks(boardDependencies); 
+}
+```
+
+Pattern | Who Knows About Root? | Coupling | Good?
+-- | -- | -- | --
+Pass this | Everyone | Very High | ❌
+extractDependencies(root) | Board | High | ⚠️
+Root builds dependency object | Only Root | Low | ✅
+
+
