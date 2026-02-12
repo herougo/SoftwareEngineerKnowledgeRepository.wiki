@@ -11,4 +11,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 9. ❓ [React Code Snippets Sequels](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-React-Code-Snippets-Sequels)
 10. ✅ [C# Async Button Click Handlers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-CSharp-Async-Button-Click-Handlers)
 11. ❓ [useMemo For Object Returns in Hooks](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-11-useMemo-For-Object-Returns-in-Hooks)
-12. ❓ [AI Todo App jQuery Code](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code)
+12. ✅ [AI Todo App jQuery Code](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-12-AI-Todo-App-jQuery-Code)
