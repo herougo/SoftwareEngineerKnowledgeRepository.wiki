@@ -50,3 +50,71 @@ If you're starting fresh in 2026:
 ✅ Export only what is needed
 ❌ Avoid global namespace objects
 
+### Question 2: Is MVC with jQuery a good idea?
+
+#### Why MVC doesn’t fit jQuery well
+
+Classic MVC assumes **clear separation of responsibilities**:
+
+* **Model** → data + business logic
+* **View** → rendering UI
+* **Controller** → handles input and coordinates between model and view
+
+In practice, **jQuery blurs these boundaries badly**:
+
+##### 1) jQuery mixes View + Controller by nature
+
+Typical jQuery code:
+
+```js
+$('#saveBtn').click(function () {
+    const name = $('#name').val();
+    model.save(name);
+    $('#status').text('Saved!');
+});
+```
+
+This mixes:
+
+* DOM querying (View)
+* Event handling (Controller)
+* Application logic (Controller/Model coordination)
+
+As the app grows:
+
+* Logic becomes scattered across event handlers
+* Behavior becomes **tightly coupled to DOM structure**
+* Testing becomes painful
+
+---
+
+##### 2) jQuery encourages implicit architecture
+
+jQuery promotes:
+
+```js
+$(...).doStuff(...)
+```
+
+This leads to:
+
+* No clear component boundaries
+* Hard-to-trace dependencies
+* Large monolithic script files
+* Tight coupling between UI and logic
+
+MVC requires **intentional structure**, which jQuery does not naturally enforce.
+
+---
+
+##### 3) jQuery MVC implementations tend to rot
+
+You *can* implement MVC manually in jQuery, but:
+
+* It takes constant discipline
+* The abstraction usually erodes over time
+* Eventually everything becomes:
+
+  > "Some event handler that modifies the DOM and does logic"
+
+This is why older jQuery projects often become **massive technical debt**.
