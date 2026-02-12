@@ -290,3 +290,5 @@ Cons
 
 - code is complex (even for a simple todo example)
 - list is re-rendered each time
+
+I see. You can define actions in the controller, which changes the model and view and keeps everything in sync. Can we use composition with these MVC packages?
