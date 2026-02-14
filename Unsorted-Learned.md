@@ -13,7 +13,7 @@ Inline onclick is a bad practice because
 
 ## Other
 
-Why Spaghetti Code Beat Clean Architecture ([link](https://www.youtube.com/watch?v=zZW1ZaYxi8M))
+Youtube Video: Why Spaghetti Code Beat Clean Architecture ([link](https://www.youtube.com/watch?v=zZW1ZaYxi8M))
 
 - This video told a story of a messy spaghetti code base was rewritten to use clean architecture, which failed spectacularly
 - Root cause of the problem: a dismissive, overconfident lead who prioritized clean code quality over other things like metrics and caching (scalability concerns)
@@ -21,3 +21,4 @@ Why Spaghetti Code Beat Clean Architecture ([link](https://www.youtube.com/watch
     - observability (metrics I think?)
     - database design
     - infrastructure
+- youtube comment: "This is not clean vs spaghetti. This is ego vs scalability testing."
