@@ -9,7 +9,7 @@
 
 Inline onclick is a bad practice because
 
-1) It forces you to define globally-accessible functions to work, which then usually require introducing global variables.
+1) (According to me) It forces you to define globally-accessible functions to work, which then usually require introducing global variables.
 
 ## Other
 
