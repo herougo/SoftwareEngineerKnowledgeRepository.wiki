@@ -10,3 +10,14 @@
 Inline onclick is a bad practice because
 
 1) It forces you to define globally-accessible functions to work, which then usually require introducing global variables.
+
+## Other
+
+Why Spaghetti Code Beat Clean Architecture ([link](https://www.youtube.com/watch?v=zZW1ZaYxi8M))
+
+- This video told a story of a messy spaghetti code base was rewritten to use clean architecture, which failed spectacularly
+- Root cause of the problem: a dismissive, overconfident lead who prioritized clean code quality over other things like metrics and caching (scalability concerns)
+- Code quality is only 1 pillar in good software. Other pillars include the following.
+    - observability (metrics I think?)
+    - database design
+    - infrastructure
