@@ -22,3 +22,15 @@ Youtube Video: Why Spaghetti Code Beat Clean Architecture ([link](https://www.yo
     - database design
     - infrastructure
 - youtube comment: "This is not clean vs spaghetti. This is ego vs scalability testing."
+
+Say we have the src (typescript) and dist folders for webpack. Does it make sense to have an intermediate folder called "intermediate", where the build script translates typescript into javascript in the intermediate folder, then webpack only looks at the intermediate folder?
+
+- ChatGPT: Not usually, you now have:
+    - Extra build step
+    - Slower builds
+    - Two copies of JS
+    - More configuration complexity
+
+## Questions
+
+1) What does import "./styles.css" actually do?
