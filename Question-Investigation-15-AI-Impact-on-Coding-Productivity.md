@@ -1,6 +1,6 @@
 ## Questions
 
-1) How proportion of the shipped PRs can be created with AI?
+1) What proportion of the shipped PRs can be created with AI?
 2) What proportion of JIRA tasks can receive a significant productivity boost from AI?
 3) How can I maximize productivity using AI in my workflow?
 4) I hear claims like an Anthropic employee doesn't type code anymore and only uses AI. What is hype and what is truth?
@@ -43,3 +43,10 @@ Productivity Slowdowns
 - Author Code Review: developer needs to understand the code before a PR or code review
 - Complex/Long Requirements: time to write down the amount of instruction required takes longer than it takes to do it by hand
 - Tons of Required Instructions: e.g. 100 compiler errors
+
+Reasons I Avoid AI for X
+
+- I don't trust the AI to understand the problem and its complexity/nuance/requirements
+- I'm working on a critical component requiring perfection, and I anticipate AI + review to be too risky in terms of correctness
+- I don't know the code well and reading + understanding it is the bulk of the work (not the required changes)
+- I anticipate AI prompting + review to be on par or slower than manually writing the code myself
