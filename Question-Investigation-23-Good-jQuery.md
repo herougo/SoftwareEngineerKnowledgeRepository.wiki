@@ -44,11 +44,11 @@ Organize your project using **files as modules**.
 
 If you're starting fresh in 2026:
 
-✅ Use ES modules
-✅ Organize by feature if possible
-✅ Keep modules small
-✅ Export only what is needed
-❌ Avoid global namespace objects
+- ✅ Use ES modules
+- ✅ Organize by feature if possible
+- ✅ Keep modules small
+- ✅ Export only what is needed
+- ❌ Avoid global namespace objects
 
 ## Question 2: Is MVC with jQuery a good idea?
 
