@@ -41,7 +41,7 @@ You now have:
 
 Everything still depends on everything.
 
-# The Core Architectural Question
+#### The Core Architectural Question
 
 The real question isn’t:
 
@@ -59,7 +59,7 @@ That’s a design problem, not a file problem.
 
 Instead of grouping by *method type*, group by *responsibility*.
 
-##### Step 1 — Identify Real Responsibilities
+##### Identify Real Responsibilities
 
 Example responsibilities:
 
