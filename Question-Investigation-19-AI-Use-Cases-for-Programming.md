@@ -32,3 +32,4 @@ Level 2 AI
 - [ ] test suite validation feedback loop
 - [ ] AI code review
 - [ ] generating test cases
+- [ ] custom MCP servers
