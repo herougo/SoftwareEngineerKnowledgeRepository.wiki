@@ -6,6 +6,8 @@ What are use cases where AI speeds up programming productivity?
 
 https://www.reddit.com/r/ExperiencedDevs/comments/1pyjkuf/i_find_the_conversation_around_ai_and_software/
 
+Use Cases
+
 - writing DB models given a JSON object or SQL table
 - reviewing code
 - using a new library (e.g. using Roslyn syntax to do X)
@@ -13,3 +15,16 @@ https://www.reddit.com/r/ExperiencedDevs/comments/1pyjkuf/i_find_the_conversatio
 - first pass at debugging a bug
 - feature I can visualize in my head but don't want to type myself
 - creating test cases
+
+### Personal Levels of AI Usage (Some Repeating From Above)
+
+Level 1 AI
+- [x] autocomplete
+- [x] e.g. write me a Roslyn-based function that does X
+- [x] google replacement
+
+Level 2 AI
+- [x] tracing fullstack code
+- [ ] test suite validation feedback loop
+- [ ] AI code review
+- [ ] generating test cases
