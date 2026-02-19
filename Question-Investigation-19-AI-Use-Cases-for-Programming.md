@@ -18,12 +18,16 @@ Use Cases
 
 ### Personal Levels of AI Usage (Some Repeating From Above)
 
+Section created: February 18, 2026
+
 Level 1 AI
+
 - [x] autocomplete
 - [x] e.g. write me a Roslyn-based function that does X
 - [x] google replacement
 
 Level 2 AI
+
 - [x] tracing fullstack code
 - [ ] test suite validation feedback loop
 - [ ] AI code review
