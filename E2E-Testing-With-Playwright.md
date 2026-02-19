@@ -1,0 +1,6 @@
+Questions
+
+1) What exactly is a fixture? Why use them?
+2) How can I run multiple tests over the same browser session?
+3) How can I test a chatting application with 2 browser sessions in parallel?
+4) What are HAR files?
