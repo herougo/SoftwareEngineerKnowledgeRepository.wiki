@@ -13,3 +13,4 @@ While Front-End isn't my main goal for what I want to work on, it is valuable an
 - [React Material UI](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/React-Material-UI)
 - [React Redux](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/React-Redux)
 - [HTML Forms](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/HTML-Forms)
+- [Playwright](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/E2E-Testing-With-Playwright)
