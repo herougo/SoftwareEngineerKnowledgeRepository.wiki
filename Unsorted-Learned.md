@@ -1,3 +1,16 @@
+## Career Development
+
+Source: 7 Signs You're Silently Destroying Your Dev Career ( https://www.youtube.com/watch?v=13Z1i0U-O4k )
+
+1) Coincidence Coding (Code happens to pass testing but you're not sure what it does)
+2) Clever code no one can read
+3) Ego vs feedback
+4) Overengineering for LinkedIn
+5) Tech debt is a loan
+6) Building the wrong thing
+7) Comfortable = stagnant
+
+
 ## Job Hunting
 
 - aspects of a good portfolio project (https://www.youtube.com/watch?v=oC483DTjRXU)
