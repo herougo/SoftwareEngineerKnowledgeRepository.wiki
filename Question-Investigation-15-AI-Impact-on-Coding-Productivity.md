@@ -50,3 +50,4 @@ Reasons I Avoid AI for X
 - I'm working on a critical component requiring perfection, and I anticipate AI + review to be too risky in terms of correctness
 - I don't know the code well and reading + understanding it is the bulk of the work (not the required changes)
 - I anticipate AI prompting + review to be on par or slower than manually writing the code myself
+- There are too many helper functions to be aware of and I don't want to include them all with the prompt
