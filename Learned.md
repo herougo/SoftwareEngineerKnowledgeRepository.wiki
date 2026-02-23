@@ -5,6 +5,7 @@
 - [Security](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Security)
 - [Software Design and Conventions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Software-Design-and-Conventions)
 - [AWS](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AWS)
+- [AI Coding](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AI-Coding)
 - [How to Improve as a Software Engineer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/How-to-Improve-as-a-Software-Engineer)
 
 ### Other Topics
