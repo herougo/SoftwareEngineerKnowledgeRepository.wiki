@@ -44,13 +44,6 @@ Say we have the src (typescript) and dist folders for webpack. Does it make sens
     - Two copies of JS
     - More configuration complexity
 
-## Microfrontends
-
-Questions
-
-1) How does it work in code?
-2) What is Module Federation?
-
 ## Questions
 
 1) What does import "./styles.css" actually do?
