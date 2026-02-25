@@ -25,5 +25,5 @@ Questions
 
 1) How does it work in code?
 2) What is Module Federation?
-3) how does a react app get served to the browser?
-4) how does jsx and react code get compiled into old javascript
+3) How does a react app get served to the browser?
+4) How does jsx and react code get compiled into old javascript
