@@ -19,6 +19,8 @@
     - [x] https://www.reddit.com/r/ExperiencedDevs/comments/1pyjkuf/i_find_the_conversation_around_ai_and_software/
     - [x] https://www.reddit.com/r/ExperiencedDevs/comments/1on84au/ai_wont_make_coding_obsolete_coding_isnt_the_hard/
     - [ ] https://antondevtips.com/blog/building-a-modular-monolith-with-vertical-slice-architecture-in-dotnet
+- [ ] investigate Datadog and helper functions
+- [ ] investigate more DB stuff (e.g. dynamic DB index creation)
 
 ## Pre-2025 Tasks
 
