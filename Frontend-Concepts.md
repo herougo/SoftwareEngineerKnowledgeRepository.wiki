@@ -18,3 +18,10 @@ Some Benefits
 Follow-up Questions
 
 1) BFF vs GraphQL tradeoffs
+
+## Microfrontends
+
+Questions
+
+1) How does it work in code?
+2) What is Module Federation?
