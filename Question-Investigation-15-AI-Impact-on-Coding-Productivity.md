@@ -43,6 +43,7 @@ Productivity Slowdowns
 - Author Code Review: developer needs to understand the code before a PR or code review
 - Complex/Long Requirements: time to write down the amount of instruction required takes longer than it takes to do it by hand
 - Tons of Required Instructions: e.g. 100 compiler errors
+- Tons of Edge Cases: need to build a mental model of the code to understand all of the edge cases and what needs to be done
 
 Reasons I Avoid AI for X
 
