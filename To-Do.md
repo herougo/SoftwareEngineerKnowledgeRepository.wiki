@@ -7,11 +7,6 @@
 - build code base X from scratch
 - what questions should I ask to get better at software engineering?
 
-## 2025 Tasks
-
-- [ ] read advanced React patterns: https://github.com/epicweb-dev/advanced-react-patterns/tree/main/exercises
-- [ ] https://www.12factor.net/
-
 ## 2026 Tasks
 
 - write notes on
@@ -26,6 +21,11 @@
 - investigate
     - [ ] investigate Datadog and helper functions
     - [ ] investigate more DB stuff (e.g. dynamic DB index creation)
+
+## 2025 Tasks
+
+- [ ] read advanced React patterns: https://github.com/epicweb-dev/advanced-react-patterns/tree/main/exercises
+- [ ] https://www.12factor.net/
 
 ## Pre-2025 Tasks
 
