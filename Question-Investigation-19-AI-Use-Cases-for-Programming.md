@@ -51,4 +51,12 @@ Level 4 AI
 
 Level T1 AI
 
-- [ ] having 80%-100% of code being written by AI
+- [ ] being able to have 40%-60% of code written by AI
+
+Level T2 AI
+
+- [ ] being able to have 60%-80% of code written by AI
+
+Level T3 AI
+
+- [ ] being able to have 80%-100% of code written by AI
