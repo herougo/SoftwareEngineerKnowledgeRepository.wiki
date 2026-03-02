@@ -1,6 +1,6 @@
 **Question Investigations**: A section for open-ended questions that require investigation to answer in a satisfying way (❓ means unresolved and ✅ means resolved in a satisfying way)
 
-Future emojis: 🚧 means WIP, ⚠️ means "resolved in an unsatisfying way", 🔄 means ongoing, ❓ should mean no clue how to proceed, 🪦 means abandoned
+Future emojis: 🚧 means WIP, ☑️ means "resolved in an unsatisfying way", 🔄 means ongoing, ❓ should mean no clue how to proceed, 🪦 means abandoned
 
 TODO: maybe group by topic as this list is getting long
 
@@ -10,17 +10,17 @@ TODO: maybe group by topic as this list is getting long
 4) ✅ [Should a team use Tailwind or CSS?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-4-Tailwind-or-CSS)
 5) ❓ [How can I get into open-source contribution?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-5-Open-Source-Contribution)
 6) 🚧 [C# Under the Hood](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-6-CSharp-Under-the-Hood)
-7) ⚠️ [What exactly is Vertical Slice Architecture?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-7-What-exactly-is-Vertical-Slice-Architecture)
-8) ⚠️ [What exactly is CQRS?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-8-What-exactly-is-CQRS)
-9) ❓ [Mediatr Pros and Cons?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-9-Mediatr-Pros-and-Cons)
+7) ☑️ [What exactly is Vertical Slice Architecture?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-7-What-exactly-is-Vertical-Slice-Architecture)
+8) ☑️ [What exactly is CQRS?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-8-What-exactly-is-CQRS)
+9) ☑️ [Mediatr Pros and Cons?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-9-Mediatr-Pros-and-Cons)
 10) ❓ [Why use GraphQL or tRPC?](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-10-Why-use-GraphQL-or-tRPC)
-11) ❓ [How to Structure a C# API Code Base](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-11-How-to-Structure-a-CSharp-API-Code-Base)
+11) 🚧 [How to Structure a C# API Code Base](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-11-How-to-Structure-a-CSharp-API-Code-Base)
 12) ❓ [How to Migrate a JQuery Web Forms App](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-12-How-to-Migrate-a-JQuery-Web-Forms-App)
 13) 🚧 [React Application Best Practices](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-13-React-Application-Best-Practices)
 14) ✅ [Next.js Tradeoffs](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-14-Next-js-Tradeoffs)
 15) 🔄 [AI Impact on Coding Productivity](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-15-AI-Impact-on-Coding-Productivity)
 16) 🔄 [AI Coding Projects](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-16-AI-Coding-Projects)
-17) ⚠️ [Migrating Static Methods](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-17-Migrating-Static-Methods)
+17) ☑️ [Migrating Static Methods](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-17-Migrating-Static-Methods)
 18) ✅ [JQuery vs React](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-18-JQuery-vs-React)
 19) 🔄 [AI Use Cases for Programming](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-19-AI-Use-Cases-for-Programming)
 20) ❓ [Session-based vs Stateless Backend](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Question-Investigation-20-Sessions-vs-Stateless-Backend)
