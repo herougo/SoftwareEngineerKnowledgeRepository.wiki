@@ -22,6 +22,7 @@
     - [ ] https://carlrannaberg.medium.com/my-current-ai-coding-workflow-f6bdc449df7f
     - [ ] https://github.com/obra/superpowers/tree/main
     - [ ] https://medium.com/c-sharp-programming/the-basics-of-net-integration-testing-2ad1a0de54ed
+    - [ ] https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path
 - investigate
     - [ ] investigate Datadog and helper functions
     - [ ] investigate more DB stuff (e.g. dynamic DB index creation)
