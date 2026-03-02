@@ -20,6 +20,8 @@ Use Cases
 
 Section created: February 18, 2026
 
+**Practical**
+
 Level 1 AI
 
 - [x] autocomplete
@@ -44,3 +46,9 @@ Level 3 AI
 Level 4 AI
 
 - [ ] multitasking with multiple parallel agents working on independent JIRA tickets
+
+**Theoretical**
+
+Level T1 AI
+
+- [ ] having 80%-100% of code being written by AI
