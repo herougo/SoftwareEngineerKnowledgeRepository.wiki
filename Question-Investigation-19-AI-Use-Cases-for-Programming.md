@@ -40,3 +40,7 @@ Level 3 AI
 
 - [ ] custom MCP servers
 - [ ] using graph-based pipelines (e.g. langgraph)
+
+Level 4 AI
+
+- [ ] multitasking with multiple parallel agents working on independent JIRA tickets
