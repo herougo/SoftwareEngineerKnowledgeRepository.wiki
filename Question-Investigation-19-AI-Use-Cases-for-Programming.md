@@ -29,7 +29,14 @@ Level 1 AI
 Level 2 AI
 
 - [x] tracing fullstack code
+- [x] using skills
 - [ ] test suite validation feedback loop
 - [ ] AI code review
 - [ ] generating test cases
+- [ ] using sub-agents
+- [ ] handling commands involving command running (e.g. Django)
+
+Level 3 AI
+
 - [ ] custom MCP servers
+- [ ] using graph-based pipelines (e.g. langgraph)
