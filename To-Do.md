@@ -18,6 +18,7 @@
     - [ ] https://github.com/obra/superpowers/tree/main
     - [ ] https://medium.com/c-sharp-programming/the-basics-of-net-integration-testing-2ad1a0de54ed
     - [ ] https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path
+    - [ ] https://github.com/darcyegb/ClaudeCodeAgents
 - investigate
     - [ ] investigate Datadog and helper functions
     - [ ] investigate more DB stuff (e.g. dynamic DB index creation)
