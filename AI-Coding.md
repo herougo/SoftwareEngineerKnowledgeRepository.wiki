@@ -1,2 +1,3 @@
 - [General AI Tips](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/General-AI-Tips)
 - [Claude Code](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Claude-Code)
+- [Example Workflows](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/AI-Coding-Example-Workflows)
