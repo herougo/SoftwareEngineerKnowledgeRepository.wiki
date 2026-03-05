@@ -1,0 +1,3 @@
+- https://github.com/darraghh1/my-claude-setup
+- https://carlrannaberg.medium.com/my-current-ai-coding-workflow-f6bdc449df7f
+    - https://github.com/carlrannaberg/ai-coding
