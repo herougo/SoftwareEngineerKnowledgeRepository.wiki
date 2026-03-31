@@ -1,4 +1,6 @@
-## Caching### Feature Comparison
+## Caching
+
+### Feature Comparison
 
 | Feature            | HttpRuntime.Cache / System.Web.Cache | MemoryCache       |
 | ------------------ | ------------------------------------ | ----------------- |
