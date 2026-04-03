@@ -74,3 +74,7 @@ public class PdfToTiffFnFactory : VoidFunctionRunnerFactory<PdfToTiffFn>
 Why do this? The point is that we can take 1 giant method and break logic down into smaller private sub-methods. When you look at a function runner class, you can be sure that it's self-contained and does "1 thing".
 
 TODO: review this approach.
+
+Personal Thoughts
+
+- What's wrong with having a PdfToTiffService and making most methods private? As you implemented it, it doesn't prevent anyone from adding many public methods.
