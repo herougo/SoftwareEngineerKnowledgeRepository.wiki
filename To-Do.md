@@ -19,6 +19,7 @@
     - [ ] https://medium.com/c-sharp-programming/the-basics-of-net-integration-testing-2ad1a0de54ed
     - [ ] https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/Critical_rendering_path
     - [ ] https://github.com/darcyegb/ClaudeCodeAgents
+    - [ ] https://medium.com/@victor.ronin/should-you-test-only-expected-software-behaviors-vs-implementation-details-6a925c510f7b
 - investigate
     - [ ] investigate Datadog and helper functions
     - [ ] investigate more DB stuff (e.g. dynamic DB index creation)
