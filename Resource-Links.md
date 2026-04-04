@@ -20,4 +20,8 @@ AI Learning
 
 Senior Dev Training
 
-- (Paid) training examples for senior dev work: https://irreplaceable.engineer/lab/
+- (Paid $50/month) training examples for senior dev work: https://irreplaceable.engineer/lab/
+
+ProgrammingBuddies alternatives
+
+- https://www.chingu.io
