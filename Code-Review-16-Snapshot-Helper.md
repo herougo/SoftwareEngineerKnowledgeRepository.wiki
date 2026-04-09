@@ -1,7 +1,9 @@
 We have a low budget for creating automated tests. I was thinking we could do the following.
+
 - Have AI write test inputs for all API endpoints
 - Write a generic, widely-used helper function which constructs multiple checks (3rd-party API calls, file system writes, db writes, etc) to use with the snapshot assertion
 - Use that helper function basically everywhere
+
 Is this a good approach?
 
 ## AI Response
