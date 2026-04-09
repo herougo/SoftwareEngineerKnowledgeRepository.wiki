@@ -6,7 +6,7 @@ Is this a good approach?
 
 ## AI Response
 
-### **2. Major risks**
+### Major risks
 
 1. **False confidence**
 
