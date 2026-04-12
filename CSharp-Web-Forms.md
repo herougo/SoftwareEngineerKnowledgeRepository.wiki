@@ -13,6 +13,8 @@
 
 ## Page Flow
 
+*(Verified with testing)*
+
 1) Page constructor
 2) Page_Load
 3) Aspx code
