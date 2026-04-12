@@ -119,11 +119,11 @@ Further Improvements
 1) Rename `Utility.Core` -> `Website.Core`, `Utility.WebForms` -> `Website.WebForms`, etc.
 2) PageLoaders follow the following flow.
 
-    a) Extract non-webforms context from WebFormsPageContext (e.g. ContextExtractor)
+    a) Extract non-webforms context from WebFormsPageContext (e.g. `ContextToApiInputConverter`)
 
-    b) Pass that context as input to "public API" method from `Utility.Core`
+    b) Pass that context as input to "public API" method from `Utility.Core` (Takes in an input and gives a "result" output)
 
-    c) Pass output to converter which can create a PageLoadResult and update the AboutPageState
+    c) Pass output to converter which can create a PageLoadResult and update the AboutPageState (e.g. `ApiOutputProcessor`)
 
 Open Questions
 
