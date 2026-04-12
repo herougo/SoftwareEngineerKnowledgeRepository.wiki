@@ -23,6 +23,10 @@ For every request:
 
 If `Response.Redirect` or `Response.End` are called in Page_Load, an exception is thrown and the aspx code is skipped.
 
+Further reading (doesn't seem necessary)
+
+- https://learn.microsoft.com/en-us/previous-versions/aspnet/ms178472(v=vs.100)
+
 ### Follow-up Questions
 
 1) [ ] What about ajax calls?
