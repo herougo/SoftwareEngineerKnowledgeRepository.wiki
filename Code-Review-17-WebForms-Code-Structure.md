@@ -104,7 +104,9 @@ Note the following
 1) We turn the unstructured flow of the WebForms Page_Load into the following abstraction.
 
     a) Extract a WebFormsPageContext from the page
+
     b) pass the singular context variable as an input to PageLoadImpl, which returns a PageLoadResult
+
     c) PageLoad takes this PageLoadResult and performs redirects, etc if necessary.
 
 2) Code-behind code is very small (shouldn't contain more than what is provided).
@@ -116,7 +118,9 @@ Further Improvements
 2) PageLoaders follow the following flow.
 
     a) Extract non-webforms context from WebFormsPageContext (e.g. ContextExtractor)
+
     b) Pass that context as input to "public API" method from `Utility.Core`
+
     c) Pass output to converter which can create a PageLoadResult and update the AboutPageState
 
 Open Questions
