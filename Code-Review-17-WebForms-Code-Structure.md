@@ -102,9 +102,11 @@ public partial class About : AboutPage
 Note the following
 
 1) We turn the unstructured flow of the WebForms Page_Load into the following abstraction.
+
     a) Extract a WebFormsPageContext from the page
     b) pass the singular context variable as an input to PageLoadImpl, which returns a PageLoadResult
     c) PageLoad takes this PageLoadResult and performs redirects, etc if necessary.
+
 2) Code-behind code is very small (shouldn't contain more than what is provided).
 3) Page state is kept and managed in a custom AboutPageState class.
 
@@ -112,6 +114,7 @@ Further Improvements
 
 1) Rename `Utility.Core` -> `Website.Core`, `Utility.WebForms` -> `Website.WebForms`, etc.
 2) PageLoaders follow the following flow.
+
     a) Extract non-webforms context from WebFormsPageContext (e.g. ContextExtractor)
     b) Pass that context as input to "public API" method from `Utility.Core`
     c) Pass output to converter which can create a PageLoadResult and update the AboutPageState
@@ -123,5 +126,7 @@ Open Questions
 Potential Issues
 
 1) Because we use the context to pageresult flow, we can't access Response directly and iteratively send json back (e.g. send json, sleep for 1 second, send more json, etc).
+
     - Idea: provide a service that's injected into "public API" constructor
+
 2) There's a fair amount of boilerplate (but it should be scalable now?).
