@@ -45,7 +45,7 @@
 
 ### Obvious Best Practices
 
-- **Control non-determinism**: Dates, IDs, etc can change with different runs of the test, so they should omitted from the snapshot comparison.
+- **Control non-determinism**: Dates, IDs, etc can change with different runs of the test, so they should be omitted from the snapshot comparison.
 - **Use explicit serialization (JsonSerializer) instead of ToString**
 - **Review diffs carefully (never auto-accept)**: It can be tempting to auto-accept snapshot updates, but this can let bugs into the application.
 - **Account for JSON whitespace**: The test should not fail because the JSON gets formatted differently.
@@ -53,7 +53,7 @@
 
 ### Key Best Practices
 
-1. **Snapshot stable, meaningful outputs**: Using snapshots for frequently changing behvaiour can lead to more work fixing tests, slowing development. Furthermore, snapshots should test what's important instead of just everything.
+1. **Snapshot stable, meaningful outputs**: Using snapshots for frequently changing behaviour can lead to more work fixing tests, slowing development. Furthermore, snapshots should test what's important instead of just everything.
 2. **Keep snapshots small and focused**: Large snapshots become unreadable and get blindly approved.
 3. **Be careful with overuse**
 4. **Combine with behavioral assertions**: For example, include a line like `Assert.Equal(expected.Id, result.Id);` before the snapshot match to communicate intent.
