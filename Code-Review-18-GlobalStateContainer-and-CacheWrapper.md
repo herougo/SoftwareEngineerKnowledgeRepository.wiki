@@ -63,6 +63,17 @@ internal class CacheWrapper : ICacheWrapper
 }
 ```
 
+## Summarized Review (By ChatGPT)
+
+Improvements
+
+1) CacheWrapper: Replace type casting with generic `T? Get<T>(string key);`
+2) CountryGlobalState: save `ImmutableList<string>` over the mutable kind.
+3) (Ignored) NeverRemove is almost always a smell
+4) (Ignored) Missing cache population strategy
+5) Rename cache key `"country_codes"` -> `"nameof(CountryGlobalState) + ":" + nameof(CountryCodes)`
+6) (Ignored) Small improvement to be more DI-compliant `GlobalStateContainer(ICountryGlobalState country)`.
+
 ## Review (By ChatGPT)
 
 This is a solid start—clean, readable, and clearly moving legacy “global state” into something DI-friendly. That said, there are a few important design and safety concerns worth addressing.
@@ -88,7 +99,7 @@ That aligns nicely with clean architecture principles.
 
 ---
 
-# ⚠️ Key Issues & Improvements
+### ⚠️ Key Issues & Improvements
 
 #### 1. ❗ Type safety problem (biggest issue)
 
