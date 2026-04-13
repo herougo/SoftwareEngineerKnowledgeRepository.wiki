@@ -74,6 +74,10 @@ Improvements
 5) Rename cache key `"country_codes"` -> `"nameof(CountryGlobalState) + ":" + nameof(CountryCodes)`
 6) (Ignored) Small improvement to be more DI-compliant `GlobalStateContainer(ICountryGlobalState country)`.
 
+Later Prompt
+
+- This may be overengineered. Try a singleton with locks first.
+
 ## Review (By ChatGPT)
 
 This is a solid start—clean, readable, and clearly moving legacy “global state” into something DI-friendly. That said, there are a few important design and safety concerns worth addressing.
