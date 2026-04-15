@@ -18,3 +18,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 16. ✅ [Snapshot Helper](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-16-Snapshot-Helper)
 17. ❓ [WebForms Code Structure](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-17-WebForms-Code-Structure)
 18. ✅ [GlobalStateContainer and CacheWrapper](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-18-GlobalStateContainer-and-CacheWrapper)
+19. ❓ [Attempt 1 at Claude Code Context Management and Skills](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-19-Attempt-1-at-Claude-Code-Context-Management-and-Skills)
