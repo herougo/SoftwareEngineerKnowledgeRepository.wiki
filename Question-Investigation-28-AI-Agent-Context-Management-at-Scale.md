@@ -1,6 +1,6 @@
 ## Main Question
 
-Suppose we had a massive monorepo with millions of lines of code. How should we store, retrieve, and update context for AI agents?
+Suppose we had a massive monorepo with millions of lines of code. How should we store, retrieve, and update context for AI agents when they work on coding tasks?
 
 ## Follow-up Questions
 
