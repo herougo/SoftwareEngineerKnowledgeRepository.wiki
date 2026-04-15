@@ -78,6 +78,10 @@ Later Prompt
 
 - This may be overengineered. Try a singleton with locks first.
 
+## Personal Thoughts
+
+- You may want to rethink the container class here. You should limit the amount of global state a service has access to.
+
 ## Review (By ChatGPT)
 
 This is a solid start—clean, readable, and clearly moving legacy “global state” into something DI-friendly. That said, there are a few important design and safety concerns worth addressing.
