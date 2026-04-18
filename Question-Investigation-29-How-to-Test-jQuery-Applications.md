@@ -9,3 +9,26 @@
 2) (Most Important IMO) Use a headless DOM (e.g. JSDOM)
 3) Inject jQuery as a dependency
 4) Wrap DOM access behind an interface (e.g. class)
+
+```javascript
+const { JSDOM } = require('jsdom');
+const jquery = require('jquery');
+
+const dom = new JSDOM(`
+    <button id="btn"></button>
+    <input id="input" />
+    <div id="result"></div>
+`);
+
+const $ = jquery(dom.window);
+
+// call your wiring function
+wireUp($);
+
+// simulate user interaction
+$('#input').val('hello world');
+$('#btn').click();
+
+// assert result
+console.log($('#result').text()); // "Valid"
+```
