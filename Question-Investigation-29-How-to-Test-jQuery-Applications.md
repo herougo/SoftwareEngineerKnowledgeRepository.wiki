@@ -32,3 +32,7 @@ $('#btn').click();
 // assert result
 console.log($('#result').text()); // "Valid"
 ```
+
+## Answer to #1 (Google AI Results)
+
+1) QUnit
