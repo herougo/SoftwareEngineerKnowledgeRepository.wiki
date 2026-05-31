@@ -16,7 +16,7 @@ This is not actually a Planner Creator. I created this repo for the purpose of t
 5) I should maybe do vertical slice architecture with tests which verify proper dependency references (i.e. no domain depending on infrastructure).
 ```
 
-## Question
+## Question: How do I deal with helper functions which depend on PdfDocument objects?
 
 ### Prompt
 
@@ -63,7 +63,7 @@ public class CoverPageAdder : ICoverPageAdder
 }
 ```
 
-### Question: What about creating a context variable (with the PdfWriter, PdfDocument, etc) that keeps all context variables in one DTO object?
+## Question: What about creating a context variable (with the PdfWriter, PdfDocument, etc) that keeps all context variables in one DTO object?
 
 My opinion: There might be many different context variables that are needed to make this work. At the end of the day, I think it makes sense to start with individual arguments (all context variables first followed by all config variables), then create grouped DTOs if necessary.
 
