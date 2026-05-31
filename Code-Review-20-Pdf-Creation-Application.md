@@ -63,4 +63,7 @@ public class CoverPageAdder : ICoverPageAdder
 }
 ```
 
+### Question: What about creating a context variable (with the PdfWriter, PdfDocument, etc) that keeps all context variables in one DTO object?
+
+My opinion: There might be many different context variables that are needed to make this work. At the end of the day, I think it makes sense to start with individual arguments (all context variables first followed by all config variables), then create grouped DTOs if necessary.
 
