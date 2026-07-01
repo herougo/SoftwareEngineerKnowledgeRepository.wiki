@@ -14,6 +14,7 @@
     - [Books](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Books-Learned)
     - [Algorithms Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Algorithms-Questions)
     - [Unsorted](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unsorted-Learned)
+    - [Job Hunting Advice](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Hunting-Advice)
 - [Job Interview Questions and Answers](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Job-Interview-Questions-and-Answers)
 - [Unanswered Questions](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Unanswered-Questions)
 - [Things to Do on the Job](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Things-to-Do-on-the-Job)
