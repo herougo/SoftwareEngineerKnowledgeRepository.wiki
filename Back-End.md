@@ -10,3 +10,4 @@
 - [C# WPF](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-WPF)
 - [Python](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Python)
 - [C# Web Forms](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Web-Forms)
+- [C# Razor Pages](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages)
