@@ -16,7 +16,7 @@ A good resource to start (warning: the popup ads are very annoying):
 
 ### 2) How do you add POST REST endpoints?
 
-(Missing) [Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q2-Answer)
+[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q2-Answer)
 
 ### 3) How does the URL path correspondence with the Pages folder structure work?
 
