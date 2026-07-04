@@ -1,3 +1,9 @@
+# Prompt
+
+Consider Razor Pages. What are the steps the server takes when rendering a page?
+
+# Answer (ChatGPT)
+
 When a request arrives for an ASP.NET Core Razor Page, there is a well-defined pipeline from the web server to the generated HTML. At a high level, the process looks like this:
 
 ```text
