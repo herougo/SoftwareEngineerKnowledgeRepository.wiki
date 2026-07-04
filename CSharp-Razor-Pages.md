@@ -14,7 +14,7 @@ A good resource to start (warning: the popup ads are very annoying):
 
 [Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q1-Answer)
 
-### 2) IHow do you add POST REST endpoints?
+### 2) How do you add POST REST endpoints?
 
 [Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q2-Answer)
 
