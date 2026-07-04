@@ -12,27 +12,27 @@ A good resource to start (warning: the popup ads are very annoying):
 
 (include page model constructor, `_Layout.cshtml`, `_ViewStart.cshtml`, `_ViewImports.cshtml`)
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q1-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q1-Answer)
 
 ### 2) How do you add POST REST endpoints?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q2-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q2-Answer)
 
 ### 3) How does the URL path correspondence with the Pages folder structure work?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q3-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q3-Answer)
 
 ### 4) How can you write reusable subcomponents for a page?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q4-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q4-Answer)
 
 ### 5) How can you avoid using Razor Pages-specific attributes (e.g. asp-area) in a tags?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q5-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q5-Answer)
 
 ### 6) Suppose I want to write my application so that it is maximally decoupled from the Razor Pages technology so that a migration to a new technology in 10 years is easy. What guidelines should I follow?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q6-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q6-Answer)
 
 ### 7) What is OnPost used for in Razor Pages?
 
@@ -40,7 +40,7 @@ A good resource to start (warning: the popup ads are very annoying):
 
 ### 8) How does Razor Pages know to look in wwwroot for js and css files?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q8-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q8-Answer)
 
 ### 9) Is it a good idea to extract all of a page's state into its own class?
 
@@ -78,8 +78,8 @@ public class PrivacyModel : PageModel
 }
 ```
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q9-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q9-Answer)
 
 ### 10) How can I use different layouts based on the URL path?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q10-Answer)
+[Full ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q10-Answer)
