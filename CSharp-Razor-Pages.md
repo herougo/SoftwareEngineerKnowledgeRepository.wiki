@@ -36,7 +36,7 @@ A good resource to start (warning: the popup ads are very annoying):
 
 ### 7) What is OnPost used for in Razor Pages?
 
-[Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/CSharp-Razor-Pages-Q7-Answer)
+(Not asked as it is redundant)
 
 ### 8) How does Razor Pages know to look in wwwroot for js and css files?
 
