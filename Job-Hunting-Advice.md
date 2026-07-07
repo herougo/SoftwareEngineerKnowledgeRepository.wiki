@@ -47,4 +47,12 @@ Source: https://www.youtube.com/watch?v=3gC7ORVfJsQ
 - Builtin
 - Idealist
 
+### Youtube: If I Were Looking For A Tech Job in 2026 - A Life Engineered
+
+Source: https://www.youtube.com/watch?v=hKpY693YUo8
+
+1) Look for 2nd connections and ask connections to introduce you.
+2) He recommends going deep instead of wide (e.g. writing blogs about the latest features of a framework)
+3) Start a business
+
 
