@@ -93,7 +93,7 @@ Source
 - Stop Overusing Classes in Python - ArjanCodes
 - https://www.youtube.com/watch?v=yFLY0SVutgM
 
-1) A function masqueraiding as a class
+1) A function masquerading as a class
 2) A module masquerading as a class
 3) Complex inheritance structures
 4) Not relying on abstractions
