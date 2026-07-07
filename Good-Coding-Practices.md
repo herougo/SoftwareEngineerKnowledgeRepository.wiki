@@ -187,6 +187,14 @@ def process_order(order, save_fn, log_fn):
     save_fn()
 ```
 
+## DB Schema Advice
+
+### 1) Avoid "God Objects/Tables"
+
+Suppose you have Billing and Dispatch functionality for Shipment. You could add all of the columns to the Shipment, but creates a massive shipment entity of mixed behaviours. Split it up into Dispatch and billing entities that reference that shipment ID.
+
+Inspired by: Stop Building 'God Objects': Use Shared Identity Instead - CodeOpinion ( https://www.youtube.com/watch?v=d4Lk1DYbeSs )
+
 ## Folder Structure
 
 ### Django
