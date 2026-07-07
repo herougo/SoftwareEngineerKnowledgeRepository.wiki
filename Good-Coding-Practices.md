@@ -84,6 +84,109 @@ Nick Chapsas guidelines (C#) (https://www.youtube.com/watch?v=gyrSiY4SHxI)
 - Interface segregation principle: "Many client-specific interfaces are better than one general-purpose interface."
 - Dependency inversion principle: "Depend upon abstractions, [not] concretions."
 
+## General Code Design Guidelines
+
+### 7 Python Examples of Misusing Classes
+
+Source
+
+- Stop Overusing Classes in Python - ArjanCodes
+- https://www.youtube.com/watch?v=yFLY0SVutgM
+
+1) A function masqueraiding as a class
+2) A module masquerading as a class
+3) Complex inheritance structures
+4) Not relying on abstractions
+5) Ignoring encapsulation (i.e. public vs private)
+6) Excessive use of getters and setters
+7) Heavily relying on Mixins
+
+### 1) A function masqueraiding as a class
+
+```python
+class DataLoader:
+    def __init__(self, file_path):
+        self.file_path
+
+    def load(self):
+        ...
+```
+
+BECOMES
+
+```python
+def load_data(file_path):
+    ...
+```
+
+### 2) A module masquerading as a class
+
+```python
+class StringProcessing:
+    @staticmethod
+    def reverse(self, s):
+        ...
+```
+
+BECOMES
+
+```python
+def reverse_string(s):
+    ...
+```
+
+### 3) Complex inheritance structures
+
+```python
+class Employee:
+    def get_details(self):
+        ...
+
+class Manager(Employee):
+    def get_details(self):
+        ...
+```
+Note: I don't like his updated example, so skipping for now.
+
+### 4) Not relying on abstractions
+
+```python
+def process_order(order):
+    email_service = SmtpEmailService()
+    email_service.connect_to_smtp_server()
+    email_service.send_email(order.email, "Order Processed")
+```
+Note: Again, I don't like his updated example, so skipping for now.
+
+### 5) Ignoring encapsulation (i.e. public vs private)
+
+```python
+class BankAccount:
+    def __init__(self, balance):
+        self.balance = balanace
+```
+
+### 6) Excessive use of getters and setters
+
+(use dataclasses for dumb DTOs)
+
+### 7) Heavily relying on Mixins
+
+```python
+class ProcessOrder(LogMixin, SaveMixin):
+    def process(self, order):
+        self.log("...")
+        self.save()
+```
+
+BECOMES
+
+```python
+def process_order(order, save_fn, log_fn):
+    log_fn(...)
+    save_fn()
+```
+
 ## Folder Structure
 
 ### Django
