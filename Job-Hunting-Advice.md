@@ -10,6 +10,16 @@ Source: 7 Signs You're Silently Destroying Your Dev Career ( https://www.youtube
 6) Building the wrong thing
 7) Comfortable = stagnant
 
+### It Took Me 40 Years To Learn What I’ll Tell You In 13 Minutes - A Life Engineered
+
+Youtuber: "Things I needed to unlearn before anything changed"
+
+1) "Someone will notice if I work hard enough" -> (i.e. no one will notice how hard you work if they don't see it, but they will notice significant reduction of pain points in their workflow)
+2) "I'll get ahead if I am the best" -> (past a certain threshold, technical skills aren't the thing holding back your career; Ask yourself if people WANT you in the room due to be easier to work with, helping others, etc; For senior roles and above, your impact is measured by how much you help others do)
+3) "Good work is self-evident. Quality speaks for itself." (Your manager is probably focused on their own stuff and not paying attention to everything you do. Also, volunteer status updates.)
+4) "I treated my manager just like everyone else" (ask your manager what metric they are being measured on and help them with that metric; when they're promoted, they'll remember who got them that)
+5) "I should wait for directions before acting (e.g. to get good project opportunities)."
+
 
 ## Job Hunting
 
