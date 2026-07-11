@@ -20,3 +20,4 @@ Here is a list of personal reviews for various pieces of code for the purpose of
 18. ✅ [GlobalStateContainer and CacheWrapper](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-18-GlobalStateContainer-and-CacheWrapper)
 19. ❓ [Attempt 1 at Claude Code Context Management and Skills](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-19-Attempt-1-at-Claude-Code-Context-Management-and-Skills)
 20. ✅ [Pdf Creation Application](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-20-Pdf-Creation-Application)
+21. ✅ [DTO Code Generation Idea](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-21-DTO-Code-Generation-Idea)
