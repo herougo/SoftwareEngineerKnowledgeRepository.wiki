@@ -186,6 +186,6 @@ internal class Program
 
 # ChatGPT Answer
 
-
+[ChatGPT Answer](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Code-Review-22-Handling-Background-Work-with-Progress-ChatGPT-Answer)
 
 # Updated Prompt
