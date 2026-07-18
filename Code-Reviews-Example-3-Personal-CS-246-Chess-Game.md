@@ -522,3 +522,7 @@ Further Considerations (February 22, 2026)
 2) Maybe use an "ActionGetter" class (currently Human player class uses cin and cout)?
 
 Note: these might be overengineering it.
+
+Further Considerations (July 18, 2026)
+
+3) ChessGame should not have public methods like setSquare, it should have a simple interface like (loadGameConfig, etc).
