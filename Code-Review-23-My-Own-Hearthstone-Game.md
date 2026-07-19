@@ -10,7 +10,7 @@ Cons
 After pondering OOP, I thought game functionality should be implemented using the following.
 
 - state classes (minimal logic)
-- static methods methods (no state)
+- static class methods (no state)
 
 For example, HearthstoneGame would be the root, nested, and serializable object, and passed along to any effect as an argument. Effect implementation classes have some methods to implement the effects, but HearthstoneGame should basically be a dumb container of state.
 
