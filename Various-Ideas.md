@@ -3,3 +3,4 @@
     - [Learning Nugget Starter Topic List](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Idea-Learning-Nugget-Starter-Topic-List)
     - [Learning Nugget Specific Topic List](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Idea-Learning-Nugget-Specific-Topic-List)
 - [Build Code Base X From Scratch](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Build-Code-Base-X-From-Scratch)
+- [Algorithmic Job Hunting](https://github.com/herougo/SoftwareEngineerKnowledgeRepository/wiki/Idea-Algorithmic-Job-Hunting)
