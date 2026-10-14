@@ -26,6 +26,13 @@ Say we have the src (typescript) and dist folders for webpack. Does it make sens
     - Two copies of JS
     - More configuration complexity
 
+## Sublime Text
+
+1) Tools > Developer > New Plugin
+2) Save like "hello_world.py" matching "HelloWorldCommand"
+3) Preferences > Key Bindings
+4) `{ "keys": ["ctrl+enter"], "command": "hello_world" }`
+
 ## Questions
 
 1) What does import "./styles.css" actually do?
